@@ -33,8 +33,8 @@
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="../"><img src="../../media/icon.png" alt="" width="34" height="34">Orbiroad</a>
-  <nav class="main" aria-label="Główne">
+  <a class="brand" href="../"><img src="../../media/icon.png" alt="" width="34" height="34"><span translate="no">Orbiroad</span></a>
+  <nav class="main" aria-label="Menu główne">
     <a href="../">Aplikacja</a>
     <a href="./" aria-current="page">Program na komputer</a>
     <a href="../support/">Pomoc</a>
@@ -48,7 +48,7 @@
   <section class="hero page"><div class="wrap split">
     <div>
       <h1>Kliknij miejsce i zobacz, co się tam nagrało</h1>
-      <p class="lead">Orbiroad Viewer to darmowy program na Windows dla użytkowników Orbiroad. Zbiera nagrania z telefonu i pokazuje je na mapie.</p>
+      <p class="lead"><span translate="no">Orbiroad Viewer</span> to darmowy program na Windows dla użytkowników <span translate="no">Orbiroad</span>. Zbiera nagrania z telefonu i pokazuje je na mapie.</p>
       <div class="actions" id="download">
         <a class="btn" href="https://github.com/spiscom-apps/orbiroad-viewer/releases/latest/download/OrbiroadViewer-setup.exe"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 9 10 13.5 14.5 9M3.5 17h13"/></svg>Pobierz na Windows</a>
         <a class="btn quiet" href="#film">Zobacz film</a>
@@ -66,7 +66,7 @@
   <section class="band"><div class="wrap">
     <div class="head"><h2>Jak zacząć</h2></div>
     <ol class="steps">
-      <li><h3>Zainstaluj program</h3><p>Uruchom pobrany plik. Nie potrzebujesz konta administratora, a program od razu działa w języku komputera, jeśli jest wśród 13 dostępnych.</p></li>
+      <li><h3>Zainstaluj program</h3><p>Uruchom pobrany plik. Nie potrzebujesz konta administratora, a program uruchomi się w języku Twojego komputera, jeśli to jeden z 13 dostępnych.</p></li>
       <li><h3>Podłącz telefon</h3><p>Użyj kabla USB, odblokuj telefon i w powiadomieniu o USB wybierz przesyłanie plików.</p></li>
       <li><h3>Skopiuj i oglądaj</h3><p>Kliknij „Skopiuj z telefonu”. Trasy pojawią się na mapie, a nagrania zostaną na dysku.</p></li>
     </ol>
@@ -78,7 +78,7 @@
       <button class="play" type="button"><img src="../../media/film-pl.webp" alt="Kadr z filmu: mapa przejazdu i nagranie z klikniętego miejsca" width="1600" height="900" loading="lazy"><span><svg viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M5 2.8v16.4c0 .8.9 1.3 1.6.9l13-8.2c.6-.4.6-1.4 0-1.8l-13-8.2C5.9 1.5 5 2 5 2.8z"/></svg>Odtwórz film</span></button>
       <noscript><video src="../../media/film-pl.mp4" poster="../../media/film-pl.webp" controls preload="none"></video></noscript>
     </div>
-    <div class="filmnote"><span>43 sekundy, z muzyką. Ekran telefonu, instalacja i podłączanie kabla są odtworzone.</span>
+    <div class="filmnote"><span>43 sekundy, z muzyką. Ekran telefonu, instalacja i podłączanie kabla to rekonstrukcja.</span>
       <span hidden><a data-youtube-link href="https://www.youtube.com/">Obejrzyj na YouTube</a></span></div>
   </div></section>
 
@@ -94,9 +94,9 @@
         <p class="lead" style="margin-top:18px;color:var(--ink-soft)">Program sam znajduje nagrania w telefonie i pomija te, które już masz. Skopiujesz wszystkie nowe, z ostatnich dni albo tylko zdarzenia.</p></div>
     </div>
     <div class="features two">
-      <div><h3>Trasy na mapie</h3><p>Przejazdy z listą dat, długością i prędkością. Możesz pokazać tylko te ze zdarzeniami albo z wybranych dni.</p></div>
+      <div><h3>Trasy na mapie</h3><p>Twoje przejazdy z datą, długością trasy i prędkością. Możesz pokazać tylko te ze zdarzeniami albo z wybranych dni.</p></div>
       <div><h3>Film i miejsce razem</h3><p>W czasie odtwarzania widzisz położenie auta, prędkość, ograniczenie i przeciążenie z tej samej chwili.</p></div>
-      <div><h3>Zapis tego, co potrzebne</h3><p>Pojedyncza klatka, fragment filmu bez utraty jakości albo trasa GPX. Fragment domyślnie nie zawiera danych trasy.</p></div>
+      <div><h3>Zapisz tylko to, co potrzebne</h3><p>Pojedyncza klatka, fragment filmu bez utraty jakości albo trasa GPX. Fragment domyślnie nie zawiera danych trasy.</p></div>
       <div><h3>Porządek w telefonie i na komputerze</h3><p>Usuniesz z telefonu skopiowane nagrania, gdy program sprawdzi ich kopie. Te na komputerze skopiujesz na inny dysk albo przeniesiesz do Kosza.</p></div>
     </div>
   </div></section>
@@ -115,16 +115,16 @@
       <li>Windows 11 albo Windows 10 w wersji 1809 lub nowszej, 64-bitowy</li>
       <li>około 160 MB na program i miejsce na nagrania</li>
       <li>bezpłatny składnik Microsoft Edge WebView2 do wyświetlania mapy; w Windows 11 jest już zainstalowany</li>
-      <li>do obrazu z nagrań H.265: karta graficzna, która dekoduje ten format, albo rozszerzenie HEVC w Windows (<a href="#codec">wyjaśnienie niżej</a>)</li>
-      <li>nagrania z aplikacji Orbiroad</li>
+      <li>do odtwarzania nagrań H.265: karta graficzna, która dekoduje ten format, albo rozszerzenie HEVC w Windows (<a href="#codec">wyjaśnienie niżej</a>)</li>
+      <li>nagrania z aplikacji <span translate="no">Orbiroad</span></li>
     </ul>
 
-    <h2 id="codec" style="margin-top:56px">Obraz z nagrań H.265 (HEVC)</h2>
-    <p style="margin-top:18px">Nowsze telefony zwykle nagrywają w formacie H.265. Orbiroad Viewer odtwarza takie nagrania kodekiem Windows, a jeśli go nie ma, wprost kartą graficzną. Na większości komputerów z ostatnich lat niczego nie trzeba instalować. Jeśli komputer nie ma ani kodeka, ani odpowiedniej karty, program sam o tym powie i pokaże, co zrobić:</p>
+    <h2 id="codec" style="margin-top:56px">Odtwarzanie nagrań H.265 (HEVC)</h2>
+    <p style="margin-top:18px">Nowsze telefony zwykle nagrywają w formacie H.265. <span translate="no">Orbiroad Viewer</span> odtwarza takie nagrania kodekiem Windows, a jeśli go nie ma, wprost kartą graficzną. Na większości komputerów z ostatnich lat niczego nie trzeba instalować. Jeśli komputer nie ma ani kodeka, ani odpowiedniej karty, program sam o tym powie i pokaże, co zrobić:</p>
     <ul>
-      <li>obejrzyj nagranie w darmowym odtwarzaczu <a href="https://www.videolan.org/vlc/" rel="noopener">VLC</a>; program otworzy je tam jednym przyciskiem</li>
+      <li>obejrzyj nagranie w darmowym odtwarzaczu <a href="https://www.videolan.org/vlc/" rel="noopener">VLC</a>; program otworzy je tam jednym kliknięciem</li>
       <li>albo ustaw w telefonie nagrywanie w H.264, które Windows odtwarza bez rozszerzeń: <strong>Obraz i dźwięk → Kodek → H.264 / AVC</strong>; pliki będą większe, a dotychczasowe nagrania zostaną w H.265</li>
-      <li>albo zainstaluj <a href="https://apps.microsoft.com/detail/9NMZLZ57R3T7" rel="noopener">Rozszerzenia wideo HEVC</a> z Microsoft Store; kosztują niewiele, płaci się raz, firmie Microsoft</li>
+      <li>albo zainstaluj <a href="https://apps.microsoft.com/detail/9NMZLZ57R3T7" rel="noopener">Rozszerzenia wideo HEVC</a> z Microsoft Store; to niewielka, jednorazowa opłata dla firmy Microsoft</li>
     </ul>
     <p>Nawet bez obrazu działają trasy na mapie, szukanie miejsca, zapisywanie fragmentów i tras oraz kopiowanie z telefonu.</p>
 
@@ -137,13 +137,13 @@
 
 <footer class="site"><div class="wrap">
   <nav aria-label="Stopka">
-    <a href="../">Orbiroad</a>
-    <a href="./">Orbiroad Viewer</a>
+    <a href="../"><span translate="no">Orbiroad</span></a>
+    <a href="./"><span translate="no">Orbiroad Viewer</span></a>
     <a href="../privacy/">Polityka prywatności</a>
     <a href="../terms/">Zasady korzystania</a>
     <a href="../support/">Pomoc i kontakt</a>
   </nav>
-  <p>© 2026 <a href="../../../pl/">Spiscom</a>. Dane mapy © <a href="https://www.openstreetmap.org/copyright">autorzy OpenStreetMap</a> (ODbL), podkład mapy: OpenFreeMap, © OpenMapTiles.</p>
+  <p>© 2026 <a href="../../../pl/"><span translate="no">Spiscom</span></a>. Dane mapy © <a href="https://www.openstreetmap.org/copyright">autorzy OpenStreetMap</a> (ODbL), podkład mapy: OpenFreeMap, © OpenMapTiles.</p>
   <p>Google Play i YouTube są znakami towarowymi Google LLC, a Windows – Microsoft Corporation.</p>
 </div></footer>
 <script src="../../../assets/site.js" defer></script>

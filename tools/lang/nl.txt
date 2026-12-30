@@ -74,7 +74,7 @@ Orbiroad Viewer: opnamen van een plek, een kaart met de route en de video
 Voettekst
 
 = <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
-<a>App</a> <a>Pc-programma</a> <a>Hulp</a> <a>Privacy</a> <a>Regels</a>
+<a>App</a> <a>Pc-programma</a> <a>Hulp</a> <a>Privacy</a> <a>Voorwaarden</a>
 
 = Turn your old phone into a dashcam
 Maak van je oude telefoon een dashcam
@@ -128,13 +128,13 @@ Houdt in de gaten wat belangrijk is
 Belangrijke momenten blijven bewaard
 
 = The phone detects impacts by itself. You can also save an event with a button, a widget or a volume key. Footage from before and after is not overwritten.
-De telefoon herkent een botsing vanzelf. Je kunt een gebeurtenis ook opslaan met een knop, een widget of een volumetoets. De beelden van ervoor en erna worden niet overschreven.
+De telefoon merkt een botsing zelf op. Je kunt een gebeurtenis ook opslaan met een knop, een widget of een volumetoets. De beelden van ervoor en erna worden niet overschreven.
 
 = Speed limits and speed cameras
 Snelheidslimieten en flitspalen
 
 = Limits from signs read by the camera and from OpenStreetMap, offline too once you download your area. Speed camera warnings switch off automatically in countries where they are banned.
-Limieten van borden die de camera leest en uit OpenStreetMap, ook offline zodra je je gebied hebt gedownload. Flitspaalwaarschuwingen gaan vanzelf uit in landen waar ze verboden zijn.
+Limieten van borden die de camera herkent en uit OpenStreetMap, ook offline zodra je je gebied hebt gedownload. Flitspaalwaarschuwingen gaan vanzelf uit in landen waar ze verboden zijn.
 
 = Loop recording
 Lusopname
@@ -161,10 +161,10 @@ Beelden met gegevens
 Elk bestand bevat de datum, snelheid en gps-positie. Met een SHA-256-controlegetal kun je nagaan dat het bestand niet is gewijzigd.
 
 = Live view
-Live beeld
+Livebeeld
 
 = See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
-Bekijk de camera van de telefoon in een browser, op je thuisnetwerk of via een VPN, beveiligd met een wachtwoord.
+Bekijk het camerabeeld van de telefoon in een browser, op je thuisnetwerk of via een VPN, beveiligd met een wachtwoord.
 
 = Looks after an old phone
 Zuinig op een oude telefoon
@@ -191,7 +191,7 @@ Windows 10 en 11 (64-bits)
 Downloads: <b></b>
 
 = Free and Orbiroad Pro
-Gratis en Orbiroad Pro
+Gratis versie en Orbiroad Pro
 
 = Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.
 Pro is een eenmalige aankoop in Google Play, zonder abonnement. De eerste 7 dagen na de installatie is Pro gratis.
@@ -239,7 +239,7 @@ Limieten, borden en flitspalen in de app zijn alleen ter informatie. Verkeersbor
 Je opnamen blijven bij jou
 
 = We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
-We hebben geen servers, accounts of analyse. Via internet gaan alleen kaartverzoeken voor je omgeving, die je kunt uitzetten, en de aankoop van Pro via Google Play. <a>Lees het privacybeleid</a>
+We hebben geen servers, vragen geen account en verzamelen geen gebruiksgegevens. Via internet gaan alleen kaartverzoeken voor je omgeving, die je kunt uitzetten, en de aankoop van Pro via Google Play. <a>Lees het privacybeleid</a>
 
 = The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
 De app is beschikbaar in het Nederlands, Engels, Pools, Duits, Frans, Spaans, Italiaans, Oekraïens, Russisch, Portugees, Tsjechisch, Slowaaks en Turks.
@@ -248,7 +248,7 @@ De app is beschikbaar in het Nederlands, Engels, Pools, Duits, Frans, Spaans, It
 Orbiroad wordt gemaakt door <strong>Spiscom</strong> in Polen. <a>Neem contact op</a>
 
 = <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
-<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacybeleid</a> <a>Gebruiksregels</a> <a>Hulp en contact</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacybeleid</a> <a>Gebruiksvoorwaarden</a> <a>Hulp en contact</a>
 
 = © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
 © 2026 <a>Spiscom</a>. Kaartgegevens © <a>OpenStreetMap-bijdragers</a> (ODbL), kaarttegels: OpenFreeMap, © OpenMapTiles.
@@ -377,19 +377,19 @@ voor H.265-opnamen: een grafische kaart die dit formaat decodeert, of de HEVC-ex
 opnamen gemaakt met de Orbiroad-app
 
 = Video from H.265 (HEVC) recordings
-Beeld van H.265-opnamen (HEVC)
+H.265-opnamen (HEVC) afspelen
 
 = Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
 Nieuwere telefoons nemen meestal op in H.265. Orbiroad Viewer speelt deze opnamen af met de codec van Windows of, als die er niet is, rechtstreeks met de grafische kaart. Op de meeste computers van de laatste jaren hoef je niets te installeren. Heeft de computer geen codec en geen geschikte kaart, dan meldt het programma dat en laat het zien wat je kunt doen:
 
 = watch the recording in the free <a>VLC</a> player; the program opens it there with one button
-bekijk de opname in de gratis speler <a>VLC</a>; het programma opent hem daar met één knop
+bekijk de opname in de gratis speler <a>VLC</a>; het programma opent die daar met één klik
 
 = or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265
 of laat de telefoon opnemen in H.264, dat Windows zonder extensies afspeelt: <strong>Video → Codec → H.264 / AVC</strong>; de bestanden worden groter en bestaande opnamen blijven in H.265
 
 = or install <a>HEVC Video Extensions</a> from the Microsoft Store; it has a small one-time price, paid to Microsoft
-of installeer <a>HEVC Video Extensions</a> uit de Microsoft Store; die heeft een kleine eenmalige prijs, die je aan Microsoft betaalt
+of installeer <a>HEVC Video Extensions</a> uit de Microsoft Store; daarvoor betaal je eenmalig een klein bedrag aan Microsoft
 
 = Even without the picture you can see trips on the map, search for a place, save clips and routes, and copy from the phone.
 Ook zonder beeld kun je ritten op de kaart bekijken, een plek zoeken, fragmenten en routes opslaan en van de telefoon kopiëren.
@@ -482,7 +482,7 @@ Het programma ziet mijn telefoon niet
 Sluit de telefoon aan met een kabel, ontgrendel hem, open de usb-melding en kies bestandsoverdracht. Vraagt de telefoon om toegang tot de gegevens, sta dat dan toe. Helpt dat niet, trek de kabel dan los en sluit hem opnieuw aan. Sommige kabels laden alleen op, dus probeer ook een andere.
 
 = Where are the recordings copied to my computer?
-Waar staan de naar mijn computer gekopieerde opnamen?
+Waar staan de opnamen die ik naar mijn computer heb gekopieerd?
 
 = In the <code>Videos\Orbiroad</code> folder, unless you choose another one under “Save in” in the copy window.
 In de map <code>Videos\Orbiroad</code>, tenzij je in het kopieervenster bij „Opslaan in” een andere kiest.

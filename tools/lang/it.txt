@@ -74,7 +74,7 @@ Orbiroad Viewer: registrazioni di un luogo, una mappa con il percorso e il video
 Piè di pagina
 
 = <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
-<a>App</a> <a>Programma per PC</a> <a>Aiuto</a> <a>Privacy</a> <a>Regole</a>
+<a>App</a> <a>Programma per PC</a> <a>Aiuto</a> <a>Privacy</a> <a>Condizioni</a>
 
 = Turn your old phone into a dashcam
 Trasforma il tuo vecchio telefono in una dashcam
@@ -101,7 +101,7 @@ Il telefono registra, il computer copia i file e tu fai clic su un luogo per ved
 <span>43 secondi, con musica, in inglese. Lo schermo del telefono, l’installazione e il cavo sono ricostruiti.</span> <span><a>Guarda su YouTube</a></span>
 
 = Up and running in three steps
-Pronto in tre passi
+Pronto in tre passaggi
 
 = Mount the phone
 Fissa il telefono
@@ -134,7 +134,7 @@ Il telefono rileva gli urti da solo. Puoi salvare un evento anche con un pulsant
 Limiti di velocità e autovelox
 
 = Limits from signs read by the camera and from OpenStreetMap, offline too once you download your area. Speed camera warnings switch off automatically in countries where they are banned.
-Limiti dai cartelli letti dalla fotocamera e da OpenStreetMap, anche offline dopo aver scaricato la tua zona. Gli avvisi autovelox si disattivano da soli nei Paesi in cui sono vietati.
+Limiti letti dalla fotocamera sui cartelli e presi da OpenStreetMap, anche offline dopo aver scaricato la tua zona. Gli avvisi autovelox si disattivano da soli nei Paesi in cui sono vietati.
 
 = Loop recording
 Registrazione in loop
@@ -152,7 +152,7 @@ Quando l’auto è parcheggiata, il telefono fa la guardia e registra se rileva 
 Schermata di guida
 
 = Speed, speed limit, G-force and 0–100 timing. Units, km/h or mph, follow the country you are in.
-Velocità, limite, forza G e cronometraggio 0–100. Le unità, km/h o mph, seguono il Paese in cui ti trovi.
+Velocità, limite, forza G e cronometro 0–100. Le unità, km/h o mph, seguono il Paese in cui ti trovi.
 
 = Footage with data
 Registrazioni con i dati
@@ -164,13 +164,13 @@ Ogni file contiene data, velocità e posizione GPS. La somma SHA-256 ti permette
 Visione dal vivo
 
 = See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
-Guarda la fotocamera del telefono in un browser, nella rete di casa o tramite VPN, protetta da password.
+Guarda le immagini della fotocamera del telefono in un browser, nella rete di casa o tramite VPN, con accesso protetto da password.
 
 = Looks after an old phone
-Ha cura di un vecchio telefono
+Si prende cura del vecchio telefono
 
 = Watches battery and temperature. If the phone overheats, it lowers quality or pauses, then resumes by itself.
-Controlla batteria e temperatura. Se il telefono si surriscalda, riduce la qualità o va in pausa, poi riprende da solo.
+Controlla batteria e temperatura. Se il telefono si surriscalda, l’app riduce la qualità o va in pausa, poi riprende da sola.
 
 = See your trips on your computer
 Guarda i tuoi viaggi sul computer
@@ -191,7 +191,7 @@ Windows 10 e 11 (64 bit)
 Download: <b></b>
 
 = Free and Orbiroad Pro
-Gratis e Orbiroad Pro
+Versione gratuita e Orbiroad Pro
 
 = Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.
 Pro è un acquisto una tantum su Google Play, senza abbonamento. È gratis per i primi 7 giorni dopo l’installazione.
@@ -239,7 +239,7 @@ Limiti, cartelli e autovelox mostrati dall’app sono solo informativi. La segna
 Le tue registrazioni restano con te
 
 = We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
-Non abbiamo server, account né strumenti di analisi. Via internet passano solo le richieste della mappa per la tua zona, che puoi disattivare, e l’acquisto di Pro gestito da Google Play. <a>Leggi l’informativa sulla privacy</a>
+Non abbiamo server, non chiediamo un account e non raccogliamo dati di utilizzo. Via internet passano solo le richieste della mappa per la tua zona, che puoi disattivare, e l’acquisto di Pro su Google Play. <a>Leggi l’informativa sulla privacy</a>
 
 = The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
 L’app è disponibile in italiano, inglese, polacco, tedesco, francese, spagnolo, ucraino, russo, portoghese, ceco, slovacco, turco e olandese.
@@ -248,7 +248,7 @@ L’app è disponibile in italiano, inglese, polacco, tedesco, francese, spagnol
 Orbiroad è creata da <strong>Spiscom</strong> in Polonia. <a>Contattaci</a>
 
 = <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
-<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Informativa sulla privacy</a> <a>Regole d’uso</a> <a>Aiuto e contatti</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Informativa sulla privacy</a> <a>Condizioni d’uso</a> <a>Aiuto e contatti</a>
 
 = © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
 © 2026 <a>Spiscom</a>. Dati della mappa © <a>contributori di OpenStreetMap</a> (ODbL), riquadri della mappa: OpenFreeMap, © OpenMapTiles.
@@ -314,7 +314,7 @@ Passi di lì ogni giorno? Il programma trova ogni passaggio per il punto su cui 
 Copiare senza cercare i file
 
 = The program finds the recordings on your phone and skips the ones you already have. Copy everything new, the last few days, or events only.
-Il programma trova le registrazioni sul telefono e salta quelle che hai già. Copia tutto il nuovo, gli ultimi giorni o solo gli eventi.
+Il programma trova le registrazioni sul telefono e salta quelle che hai già. Copia tutte quelle nuove, gli ultimi giorni o solo gli eventi.
 
 = Trips on a map
 I viaggi sulla mappa
@@ -377,19 +377,19 @@ per vedere le registrazioni H.265: una scheda grafica che decodifica questo form
 registrazioni fatte con l’app Orbiroad
 
 = Video from H.265 (HEVC) recordings
-Il video delle registrazioni H.265 (HEVC)
+Riprodurre le registrazioni H.265 (HEVC)
 
 = Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
 I telefoni più recenti di solito registrano in H.265. Orbiroad Viewer riproduce queste registrazioni con il codec di Windows o, se manca, direttamente con la scheda grafica. Sulla maggior parte dei computer degli ultimi anni non c’è nulla da installare. Se il computer non ha né il codec né una scheda adatta, il programma te lo dice e mostra cosa fare:
 
 = watch the recording in the free <a>VLC</a> player; the program opens it there with one button
-guarda la registrazione nel lettore gratuito <a>VLC</a>; il programma la apre lì con un pulsante
+guarda la registrazione nel lettore gratuito <a>VLC</a>; il programma la apre lì con un clic
 
 = or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265
 oppure imposta il telefono per registrare in H.264, che Windows riproduce senza estensioni: <strong>Video → Codec → H.264 / AVC</strong>; i file saranno più grandi e le registrazioni esistenti resteranno in H.265
 
 = or install <a>HEVC Video Extensions</a> from the Microsoft Store; it has a small one-time price, paid to Microsoft
-oppure installa <a>HEVC Video Extensions</a> dal Microsoft Store; ha un piccolo prezzo una tantum, pagato a Microsoft
+oppure installa <a>HEVC Video Extensions</a> dal Microsoft Store; costa una piccola somma, da pagare una sola volta a Microsoft
 
 = Even without the picture you can see trips on the map, search for a place, save clips and routes, and copy from the phone.
 Anche senza immagine puoi vedere i viaggi sulla mappa, cercare un luogo, salvare clip e percorsi e copiare dal telefono.
@@ -488,7 +488,7 @@ Dove sono le registrazioni copiate sul computer?
 Nella cartella <code>Videos\Orbiroad</code>, a meno che tu non ne scelga un’altra in «Salva in» nella finestra di copia.
 
 = Windows warns me about the installer
-Windows mi avvisa sul programma di installazione
+Windows mostra un avviso sul programma di installazione
 
 = The installer does not have a digital signature yet. The <a>program page</a> explains what to do.
 Il programma di installazione non ha ancora una firma digitale. La <a>pagina del programma</a> spiega cosa fare.

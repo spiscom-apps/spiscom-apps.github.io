@@ -74,7 +74,7 @@ Orbiroad Viewer : vidéos d’un endroit, carte avec le trajet et lecture de la 
 Pied de page
 
 = <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
-<a>Application</a> <a>Programme PC</a> <a>Aide</a> <a>Confidentialité</a> <a>Règles</a>
+<a>Application</a> <a>Programme PC</a> <a>Aide</a> <a>Confidentialité</a> <a>Conditions</a>
 
 = Turn your old phone into a dashcam
 Transformez votre ancien téléphone en dashcam
@@ -128,7 +128,7 @@ Garde un œil sur l’essentiel
 Les moments importants sont conservés
 
 = The phone detects impacts by itself. You can also save an event with a button, a widget or a volume key. Footage from before and after is not overwritten.
-Le téléphone détecte les chocs tout seul. Vous pouvez aussi sauver un événement avec un bouton, un widget ou une touche de volume. Les images d’avant et d’après ne sont pas écrasées.
+Le téléphone détecte les chocs tout seul. Vous pouvez aussi enregistrer un événement avec un bouton, un widget ou une touche de volume. Les images d’avant et d’après ne sont pas écrasées.
 
 = Speed limits and speed cameras
 Limitations de vitesse et radars
@@ -152,7 +152,7 @@ En stationnement, le téléphone surveille et enregistre dès qu’il détecte u
 Écran de conduite
 
 = Speed, speed limit, G-force and 0–100 timing. Units, km/h or mph, follow the country you are in.
-Vitesse, limitation, force G et chronométrage 0–100. Les unités, km/h ou mph, suivent le pays où vous êtes.
+Vitesse, limitation, force G et chrono 0–100. Les unités, km/h ou mph, suivent le pays où vous êtes.
 
 = Footage with data
 Des vidéos avec données
@@ -164,7 +164,7 @@ Chaque fichier contient la date, la vitesse et la position GPS. Une empreinte SH
 Vue en direct
 
 = See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
-Regardez la caméra du téléphone dans un navigateur, sur votre réseau domestique ou par VPN, avec un mot de passe.
+Regardez l’image de la caméra du téléphone dans un navigateur, sur votre réseau domestique ou par VPN, avec un mot de passe.
 
 = Looks after an old phone
 Ménage un ancien téléphone
@@ -191,7 +191,7 @@ Windows 10 et 11 (64 bits)
 Téléchargements : <b></b>
 
 = Free and Orbiroad Pro
-Gratuit et Orbiroad Pro
+Version gratuite et Orbiroad Pro
 
 = Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.
 Pro est un achat unique sur Google Play, sans abonnement. Il est gratuit pendant les 7 premiers jours après l’installation.
@@ -215,7 +215,7 @@ Résolution
 jusqu’à 1080p
 
 = also 1440p and 4K, if the phone supports them
-aussi 1440p et 4K, si le téléphone les prend en charge
+également 1440p et 4K, si le téléphone les prend en charge
 
 = Image quality
 Qualité d’image
@@ -224,7 +224,7 @@ Qualité d’image
 basse et standard
 
 = also high
-aussi élevée
+également élevée
 
 = All other features
 Toutes les autres fonctions
@@ -239,7 +239,7 @@ Les limitations, panneaux et radars affichés par l’application sont donnés �
 Vos vidéos restent chez vous
 
 = We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
-Nous n’avons ni serveurs, ni comptes, ni outils d’analyse. Seules passent par internet les requêtes de carte pour votre zone, que vous pouvez désactiver, et l’achat de Pro, géré par Google Play. <a>Lire la politique de confidentialité</a>
+Nous n’avons pas de serveurs, ne demandons pas de compte et ne collectons aucune donnée d’utilisation. Seules passent par internet les requêtes de carte pour votre zone, que vous pouvez désactiver, et l’achat de Pro via Google Play. <a>Lire la politique de confidentialité</a>
 
 = The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
 L’application est disponible en français, anglais, polonais, allemand, espagnol, italien, ukrainien, russe, portugais, tchèque, slovaque, turc et néerlandais.
@@ -248,7 +248,7 @@ L’application est disponible en français, anglais, polonais, allemand, espagn
 Orbiroad est créée par <strong>Spiscom</strong> en Pologne. <a>Nous contacter</a>
 
 = <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
-<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Politique de confidentialité</a> <a>Règles d’utilisation</a> <a>Aide et contact</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Politique de confidentialité</a> <a>Conditions d’utilisation</a> <a>Aide et contact</a>
 
 = © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
 © 2026 <a>Spiscom</a>. Données cartographiques © <a>contributeurs OpenStreetMap</a> (ODbL), tuiles : OpenFreeMap, © OpenMapTiles.
@@ -335,7 +335,7 @@ Gardez juste ce qu’il vous faut
 Une image, un extrait sans perte de qualité ou un trajet GPX. Par défaut, l’extrait ne contient pas les données du trajet.
 
 = Tidy up your phone and computer
-De l’ordre sur le téléphone et l’ordinateur
+Faites le tri sur le téléphone et l’ordinateur
 
 = Delete copied recordings from the phone once the program has checked the copies. Copy those on your computer to another drive or move them to the Recycle Bin.
 Supprimez du téléphone les vidéos copiées une fois que le programme a vérifié les copies. Celles de l’ordinateur peuvent être copiées sur un autre disque ou mises à la Corbeille.
@@ -377,13 +377,13 @@ pour voir les vidéos H.265 : une carte graphique qui décode ce format, ou l’
 des vidéos enregistrées avec l’application Orbiroad
 
 = Video from H.265 (HEVC) recordings
-L’image des vidéos H.265 (HEVC)
+Lire les vidéos H.265 (HEVC)
 
 = Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
 Les téléphones récents enregistrent en général en H.265. Orbiroad Viewer lit ces vidéos avec le codec de Windows ou, s’il est absent, directement avec la carte graphique. Sur la plupart des ordinateurs de ces dernières années, il n’y a rien à installer. Si l’ordinateur n’a ni le codec ni une carte adaptée, le programme vous le dit et indique quoi faire :
 
 = watch the recording in the free <a>VLC</a> player; the program opens it there with one button
-regarder la vidéo dans le lecteur gratuit <a>VLC</a> ; le programme l’y ouvre avec un seul bouton
+regarder la vidéo dans le lecteur gratuit <a>VLC</a> ; le programme l’y ouvre en un clic
 
 = or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265
 ou régler le téléphone pour enregistrer en H.264, que Windows lit sans extension : <strong>Vidéo → Codec → H.264 / AVC</strong> ; les fichiers seront plus gros et les vidéos existantes resteront en H.265
@@ -440,7 +440,7 @@ Dans la liste des vidéos de l’application. Les fichiers sont à l’emplaceme
 Pourquoi la limitation est-elle fausse ou absente ?
 
 = The sign may have been hidden, dirty or poorly lit, and OpenStreetMap data can be incomplete. The app is for information only, so the road sign always takes precedence. You can add missing limits to <a>OpenStreetMap</a>.
-Le panneau était peut-être caché, sale ou mal éclairé, et les données d’OpenStreetMap peuvent être incomplètes. L’application est donnée à titre d’information : le panneau prime toujours. Vous pouvez ajouter les limitations manquantes dans <a>OpenStreetMap</a>.
+Le panneau était peut-être caché, sale ou mal éclairé, et les données d’OpenStreetMap peuvent être incomplètes. L’application est purement informative : le panneau prime toujours. Vous pouvez ajouter les limitations manquantes dans <a>OpenStreetMap</a>.
 
 = I don't see speed camera warnings
 Je ne vois pas d’alertes radars

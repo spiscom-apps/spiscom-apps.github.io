@@ -23,6 +23,7 @@ LABEL = {'en': 'Language', 'pl': 'Język', 'cs': 'Jazyk', 'de': 'Sprache', 'es':
 SAME = {'Orbiroad', 'Orbiroad Viewer', 'Google Play', 'Spiscom', 'website', 'Pro', '50 MB', '—'}
 
 INLINE = re.compile(r'</?(?:a|b|strong|code|span|br)\b|<svg/>')
+NAME = re.compile(r'\b(?:Orbiroad(?: Pro| Viewer)?|Spiscom|Pro)\b')
 SVG = re.compile(r'<svg.*?</svg>', re.S)
 TOKEN = re.compile(r'<[^>]*>|[^<]+')
 ATTR = re.compile(r'((?:alt|aria-label|data-title|data-play|data-pause)=")([^"]*)(")')
@@ -119,6 +120,21 @@ def common(text, page, lang):
     return re.sub(r'<(span|details) class="lang">.*?</\1>(?=\n)', lambda _: menu, text, count=1)
 
 
+def unprotect(text): return re.sub(r'<span translate="no">(.*?)</span>', r'\1', text)
+
+
+def protect(text):
+    """Nazwy własne poza tłumaczeniem automatycznym: tłumacz w przeglądarce potrafi zrobić z „Pro” słowo „Zawodowiec”."""
+    head, sep, body = text.partition('<body')
+    out, skip = [], None
+    for t in TOKEN.findall(sep + body):
+        tag = re.match(r'<(/?)(script|style|svg|code)\b', t)
+        if tag: skip = None if tag[1] else skip or tag[2]
+        elif t[0] != '<' and not skip: t = NAME.sub(r'<span translate="no">\g<0></span>', t)
+        out.append(t)
+    return head + ''.join(out)
+
+
 def links(text, page, lang):
     here = place(page, lang)
     def fix(m):
@@ -147,7 +163,7 @@ def main():
         p = file(url); p.parent.mkdir(parents=True, exist_ok=True)
         if not p.exists() or p.read_text('utf-8') != text: p.write_text(text, 'utf-8', newline='\n')
 
-    source = {p: file(p).read_text('utf-8') for p in PAGES}
+    source = {p: unprotect(file(p).read_text('utf-8')) for p in PAGES}
     clean = {p: re.sub(r'<(span|details) class="lang">.*?</\1>(?=\n)', '<i class="lang"></i>', t, count=1) for p, t in source.items()}
     if '--list' in sys.argv:
         found = {}
@@ -160,12 +176,12 @@ def main():
         missing = {}
         for page in PAGES:
             if not exists(page, lang): continue
-            if lang in ('en', 'pl'): text = file(place(page, lang)).read_text('utf-8')
+            if lang in ('en', 'pl'): text = unprotect(file(place(page, lang)).read_text('utf-8'))
             else:
                 text = links(translate(clean[page], tr, missing), page, lang)
                 if lang in ('ru', 'uk'): text = re.sub(r'<link rel="preload"[^\n]*\n', '', text)  # bez cyrylicy w kroju
                 text = text.replace('<i class="lang"></i>', '<span class="lang"></span>')
-            write(place(page, lang), common(text, page, lang))
+            write(place(page, lang), protect(common(text, page, lang)))
         if missing:
             bad = True
             print(f'{lang}: brak tłumaczenia:', *('  ' + k for k in missing), sep='\n')

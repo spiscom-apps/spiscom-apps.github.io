@@ -59,7 +59,7 @@ Pozastavit ukázku
 Video Orbiroad
 
 = Video still: a trip on the map and the recording from the clicked place
-Snímek z videa: trasa na mapě a záznam z místa, na které se kliklo
+Snímek z videa: trasa na mapě a záznam z vybraného místa
 
 = The “Save event” button and its on-screen confirmation
 Tlačítko „Uložit událost“ a jeho potvrzení na obrazovce
@@ -74,7 +74,7 @@ Orbiroad Viewer: záznamy z jednoho místa, mapa s trasou a video
 Zápatí
 
 = <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
-<a>Aplikace</a> <a>Program pro PC</a> <a>Nápověda</a> <a>Soukromí</a> <a>Pravidla</a>
+<a>Aplikace</a> <a>Program pro PC</a> <a>Nápověda</a> <a>Soukromí</a> <a>Podmínky</a>
 
 = Turn your old phone into a dashcam
 Proměňte starý telefon v autokameru
@@ -92,7 +92,7 @@ Android 7.0 nebo novější. 13 jazyků. Nahrává bez internetu i bez SIM karty
 Od záznamu k místu na mapě
 
 = The phone records, the computer copies the files, and you click a place to see what happened there.
-Telefon nahrává, počítač kopíruje soubory a vy kliknete na místo a vidíte, co se tam stalo.
+Telefon nahrává, počítač zkopíruje soubory a vy po kliknutí na místo uvidíte, co se tam stalo.
 
 = <span><svg/>Play video</span>
 <span><svg/>Přehrát video</span>
@@ -164,13 +164,13 @@ Každý soubor obsahuje datum, rychlost a polohu GPS. Kontrolní součet SHA-256
 Živý náhled
 
 = See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
-Sledujte kameru telefonu v prohlížeči v domácí síti nebo přes VPN, chráněnou heslem.
+Sledujte obraz z kamery telefonu v prohlížeči, v domácí síti nebo přes VPN. Přístup chrání heslo.
 
 = Looks after an old phone
 Šetří starý telefon
 
 = Watches battery and temperature. If the phone overheats, it lowers quality or pauses, then resumes by itself.
-Hlídá baterii a teplotu. Když se telefon přehřívá, sníží kvalitu nebo nahrávání pozastaví a pak samo pokračuje.
+Hlídá baterii a teplotu. Když se telefon přehřívá, aplikace sníží kvalitu nebo nahrávání pozastaví a pak ho sama obnoví.
 
 = See your trips on your computer
 Prohlížejte si trasy v počítači
@@ -191,7 +191,7 @@ Windows 10 a 11 (64bitové)
 Počet stažení: <b></b>
 
 = Free and Orbiroad Pro
-Zdarma a Orbiroad Pro
+Bezplatná verze a Orbiroad Pro
 
 = Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.
 Pro je jednorázový nákup v Google Play, bez předplatného. Prvních 7 dní po instalaci je zdarma.
@@ -239,7 +239,7 @@ Limity, značky a radary v aplikaci jsou pouze informativní. Přednost mají v�
 Vaše záznamy zůstávají u vás
 
 = We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
-Nemáme servery, účty ani analytiku. Přes internet odcházejí jen dotazy na mapu vašeho okolí, které můžete vypnout, a nákup Pro, který vyřizuje Google Play. <a>Přečtěte si zásady ochrany soukromí</a>
+Nemáme servery, nechceme po vás účet a nesbíráme údaje o používání. Přes internet jdou jen dotazy na mapu vašeho okolí, které můžete vypnout, a nákup Pro přes Google Play. <a>Přečtěte si zásady ochrany soukromí</a>
 
 = The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
 Aplikace je k dispozici v češtině, angličtině, polštině, němčině, francouzštině, španělštině, italštině, ukrajinštině, ruštině, portugalštině, slovenštině, turečtině a nizozemštině.
@@ -248,7 +248,7 @@ Aplikace je k dispozici v češtině, angličtině, polštině, němčině, fran
 Orbiroad vytváří <strong>Spiscom</strong> v Polsku. <a>Napište nám</a>
 
 = <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
-<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Zásady ochrany soukromí</a> <a>Pravidla používání</a> <a>Nápověda a kontakt</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Zásady ochrany soukromí</a> <a>Podmínky použití</a> <a>Nápověda a kontakt</a>
 
 = © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
 © 2026 <a>Spiscom</a>. Mapová data © <a>přispěvatelé OpenStreetMap</a> (ODbL), mapové dlaždice: OpenFreeMap, © OpenMapTiles.
@@ -377,7 +377,7 @@ pro záznamy H.265: grafická karta, která tento formát dekóduje, nebo rozš�
 záznamy z aplikace Orbiroad
 
 = Video from H.265 (HEVC) recordings
-Video ze záznamů H.265 (HEVC)
+Přehrávání záznamů H.265 (HEVC)
 
 = Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
 Novější telefony obvykle nahrávají v H.265. Orbiroad Viewer tyto záznamy přehrává kodekem Windows, a když chybí, přímo grafickou kartou. Na většině počítačů z posledních let není třeba nic instalovat. Pokud počítač nemá kodek ani vhodnou kartu, program to oznámí a ukáže, co dělat:
@@ -389,7 +389,7 @@ přehrajte záznam v bezplatném přehrávači <a>VLC</a>; program ho tam otevř
 nebo v telefonu nastavte nahrávání v H.264, které Windows přehraje bez rozšíření: <strong>Video → Kodek → H.264 / AVC</strong>; soubory budou větší a dosavadní záznamy zůstanou v H.265
 
 = or install <a>HEVC Video Extensions</a> from the Microsoft Store; it has a small one-time price, paid to Microsoft
-nebo nainstalujte <a>HEVC Video Extensions</a> z Microsoft Store; mají malou jednorázovou cenu, kterou platíte Microsoftu
+nebo nainstalujte <a>HEVC Video Extensions</a> z Microsoft Store; stojí malou částku, kterou jednorázově zaplatíte Microsoftu
 
 = Even without the picture you can see trips on the map, search for a place, save clips and routes, and copy from the phone.
 I bez obrazu můžete prohlížet trasy na mapě, hledat místa, ukládat výstřižky a trasy a kopírovat z telefonu.
@@ -461,7 +461,7 @@ Jak připravit starý telefon?
 Obnovte ho do továrního nastavení, nainstalujte jen Orbiroad a nechte ho připojený k nabíječce v autě. V létě nenechávejte telefon při parkování za sklem na slunci. Staré baterie špatně snášejí teplo a s nafouklou baterií telefon nepoužívejte. Nejlépe poslouží nabíječka s aspoň 2 A a paměťová karta U3 / V30, pokud má telefon slot.
 
 = I bought Pro on another phone
-Pro jsem koupil(a) na jiném telefonu
+Mám Pro koupené na jiném telefonu
 
 = Sign in to Google Play with the same Google account and open the app. The purchase is restored automatically.
 Přihlaste se do Google Play stejným účtem Google a otevřete aplikaci. Nákup se obnoví automaticky.

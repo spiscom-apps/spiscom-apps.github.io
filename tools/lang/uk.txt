@@ -2,7 +2,7 @@
 Spiscom – застосунки, що поважають вашу приватність
 
 = Spiscom makes Orbiroad, a dashcam app for Android, and Orbiroad Viewer, a Windows program for its recordings. No ads and no tracking.
-Spiscom створює Orbiroad, відеореєстратор для Android, і Orbiroad Viewer, програму для Windows для перегляду записів. Без реклами та стеження.
+Spiscom створює Orbiroad, відеореєстратор для Android, і Orbiroad Viewer, програму для перегляду записів на Windows. Без реклами та стеження.
 
 = Main
 Головне меню
@@ -23,7 +23,7 @@ Spiscom створює Orbiroad, відеореєстратор для Android, 
 <a>Про застосунок</a><a>Google Play</a><a>Допомога</a><a>Приватність</a>
 
 = A free Windows program for Orbiroad recordings. It copies them from your phone, shows trips on a map and plays the video from the place you click.
-Безкоштовна програма для Windows для записів Orbiroad. Копіює їх з телефона, показує поїздки на мапі й відтворює відео з того місця, на яке ви натиснули.
+Безкоштовна програма для перегляду записів Orbiroad на Windows. Копіює їх з телефона, показує поїздки на мапі й відтворює відео з того місця, на яке ви натиснули.
 
 = <a>About the program</a><a>Download for Windows</a><a>Support</a>
 <a>Про програму</a><a>Завантажити для Windows</a><a>Допомога</a>
@@ -74,7 +74,7 @@ Orbiroad Viewer: записи з одного місця, мапа з маршр
 Нижнє меню
 
 = <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
-<a>Застосунок</a> <a>Програма для ПК</a> <a>Допомога</a> <a>Приватність</a> <a>Правила</a>
+<a>Застосунок</a> <a>Програма для ПК</a> <a>Допомога</a> <a>Приватність</a> <a>Умови</a>
 
 = Turn your old phone into a dashcam
 Перетворіть старий телефон на відеореєстратор
@@ -149,7 +149,7 @@ Android 7.0 або новіший. 13 мов. Записує без інтерн
 Під час стоянки телефон пильнує й починає запис, коли виявляє удар або рух у кадрі.
 
 = Driving screen
-Екран для водіння
+Екран під час їзди
 
 = Speed, speed limit, G-force and 0–100 timing. Units, km/h or mph, follow the country you are in.
 Швидкість, обмеження, перевантаження G і замір 0–100. Одиниці, км/год або милі/год, залежать від країни, у якій ви перебуваєте.
@@ -161,16 +161,16 @@ Android 7.0 або новіший. 13 мов. Записує без інтерн
 У кожному файлі є дата, швидкість і координати GPS. Контрольна сума SHA-256 дає змогу перевірити, що файл не змінювали.
 
 = Live view
-Пряма трансляція
+Перегляд наживо
 
 = See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
-Дивіться камеру телефона в браузері, у домашній мережі або через VPN, під захистом пароля.
+Дивіться зображення з камери телефона в браузері, у домашній мережі або через VPN. Доступ захищено паролем.
 
 = Looks after an old phone
 Береже старий телефон
 
 = Watches battery and temperature. If the phone overheats, it lowers quality or pauses, then resumes by itself.
-Стежить за батареєю та температурою. Якщо телефон перегрівається, знижує якість або робить паузу, а потім продовжує сам.
+Стежить за батареєю та температурою. Якщо телефон перегрівається, застосунок знижує якість або робить паузу, а потім сам продовжує запис.
 
 = See your trips on your computer
 Переглядайте поїздки на комп’ютері
@@ -239,7 +239,7 @@ Pro – це разова покупка в Google Play, без підписки
 Ваші записи залишаються у вас
 
 = We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
-У нас немає серверів, облікових записів і аналітики. Через інтернет передаються лише запити мапи вашої місцевості, які можна вимкнути, і покупка Pro через Google Play. <a>Прочитайте політику приватності</a>
+У нас немає серверів, ми не вимагаємо облікового запису й не збираємо даних про використання. Через інтернет передаються лише запити мапи вашої місцевості, які можна вимкнути, і покупка Pro в Google Play. <a>Прочитайте політику приватності</a>
 
 = The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
 Застосунок доступний українською, англійською, польською, німецькою, французькою, іспанською, італійською, російською, португальською, чеською, словацькою, турецькою та нідерландською мовами.
@@ -248,7 +248,7 @@ Pro – це разова покупка в Google Play, без підписки
 Orbiroad створює <strong>Spiscom</strong> у Польщі. <a>Зв’яжіться з нами</a>
 
 = <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
-<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Політика приватності</a> <a>Правила користування</a> <a>Допомога й контакти</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Політика приватності</a> <a>Умови користування</a> <a>Допомога й контакти</a>
 
 = © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
 © 2026 <a>Spiscom</a>. Дані мапи © <a>учасники OpenStreetMap</a> (ODbL), фрагменти мапи: OpenFreeMap, © OpenMapTiles.
@@ -260,7 +260,7 @@ Google Play і YouTube – торговельні марки Google LLC. Windows
 Orbiroad Viewer – ваші поїздки та записи на комп’ютері
 
 = A free Windows program for Orbiroad recordings: copies them from your phone, shows trips on a map and plays the video from the place you click.
-Безкоштовна програма для Windows для записів Orbiroad: копіює їх з телефона, показує поїздки на мапі й відтворює відео з того місця, на яке ви натиснули.
+Безкоштовна програма для перегляду записів Orbiroad на Windows: копіює їх з телефона, показує поїздки на мапі й відтворює відео з того місця, на яке ви натиснули.
 
 = Program window: recordings from the chosen place, a map with the route and the road video
 Вікно програми: записи з вибраного місця, мапа з маршрутом і відео дороги
@@ -275,7 +275,7 @@ Orbiroad Viewer – ваші поїздки та записи на комп’ю
 Натисніть на місце й подивіться, що там записалося
 
 = Orbiroad Viewer is a free Windows program for Orbiroad users. It collects recordings from your phone and shows them on a map.
-Orbiroad Viewer – безкоштовна програма для Windows для користувачів Orbiroad. Вона збирає записи з телефона й показує їх на мапі.
+Orbiroad Viewer – безкоштовна програма для тих, хто користується Orbiroad і комп’ютером з Windows. Вона збирає записи з телефона й показує їх на мапі.
 
 = <a><svg/>Download for Windows</a> <a>Watch the video</a>
 <a><svg/>Завантажити для Windows</a> <a>Дивитися відео</a>
@@ -320,7 +320,7 @@ Orbiroad Viewer – безкоштовна програма для Windows дл�
 Поїздки на мапі
 
 = Your trips with dates, distance and speed. Show only those with events, or only the days you choose.
-Ваші поїздки з датою, відстанню та швидкістю. Показуйте лише поїздки з подіями або лише вибрані дні.
+Ваші поїздки з датою, відстанню та швидкістю. Можна показати лише поїздки з подіями або лише вибрані дні.
 
 = Video and position together
 Відео й положення разом
@@ -335,7 +335,7 @@ Orbiroad Viewer – безкоштовна програма для Windows дл�
 Один кадр, фрагмент без втрати якості або маршрут GPX. Типово фрагмент не містить даних про маршрут.
 
 = Tidy up your phone and computer
-Лад на телефоні й комп’ютері
+Порядок на телефоні й комп’ютері
 
 = Delete copied recordings from the phone once the program has checked the copies. Copy those on your computer to another drive or move them to the Recycle Bin.
 Видаляйте скопійовані записи з телефона після того, як програма перевірить копії. Записи на комп’ютері можна скопіювати на інший диск або перемістити до Кошика.
@@ -377,7 +377,7 @@ Windows 11 або Windows 10 версії 1809 чи новішої, 64-розр�
 записи, зроблені застосунком Orbiroad
 
 = Video from H.265 (HEVC) recordings
-Відео із записів H.265 (HEVC)
+Відтворення записів H.265 (HEVC)
 
 = Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
 Новіші телефони зазвичай записують у H.265. Orbiroad Viewer відтворює такі записи кодеком Windows, а якщо його немає – безпосередньо відеокартою. На більшості комп’ютерів останніх років нічого встановлювати не потрібно. Якщо немає ні кодека, ні відповідної відеокарти, програма повідомить про це й покаже, що робити:
@@ -389,7 +389,7 @@ Windows 11 або Windows 10 версії 1809 чи новішої, 64-розр�
 або налаштуйте телефон на запис у H.264, який Windows відтворює без розширень: <strong>Відео → Кодек → H.264 / AVC</strong>; файли стануть більшими, а наявні записи залишаться в H.265
 
 = or install <a>HEVC Video Extensions</a> from the Microsoft Store; it has a small one-time price, paid to Microsoft
-або встановіть <a>HEVC Video Extensions</a> з Microsoft Store; розширення має невелику разову ціну, яку ви сплачуєте Microsoft
+або встановіть <a>HEVC Video Extensions</a> з Microsoft Store; розширення коштує недорого, ви платите Microsoft один раз
 
 = Even without the picture you can see trips on the map, search for a place, save clips and routes, and copy from the phone.
 Навіть без зображення можна дивитися поїздки на мапі, шукати місце, зберігати фрагменти й маршрути та копіювати з телефона.
@@ -398,7 +398,7 @@ Windows 11 або Windows 10 версії 1809 чи новішої, 64-розр�
 Приватність і правила
 
 = The program does not send your recordings or routes anywhere. It only downloads the map background, and that server can see which area you are viewing. You can turn this off in the settings. <a>Details in the privacy policy</a>
-Програма нікуди не надсилає ваші записи та маршрути. Вона лише завантажує підкладку карти, і її сервер бачить, яку місцевість ви переглядаєте. Це можна вимкнути в налаштуваннях. <a>Докладніше в політиці приватності</a>
+Програма нікуди не надсилає ваші записи та маршрути. Вона лише завантажує підкладку мапи, і її сервер бачить, яку місцевість ви переглядаєте. Це можна вимкнути в налаштуваннях. <a>Докладніше в політиці приватності</a>
 
 = The route, speed and limits are for information only and may be inaccurate. Recordings may be subject to data protection law, so use them lawfully.
 Маршрут, швидкість і обмеження показано лише для інформації, вони можуть бути неточними. На записи може поширюватися закон про захист персональних даних, тож використовуйте їх законно.
@@ -428,7 +428,7 @@ Windows 11 або Windows 10 версії 1809 чи новішої, 64-розр�
 Запис не починається сам після підключення живлення
 
 = Android does not allow starting the camera from the background. Orbiroad works around this with the “Display over other apps” permission, which you need to grant in settings.
-Android не дозволяє запускати камеру з фону. Orbiroad розв’язує це за допомогою дозволу «Показ поверх інших програм», який потрібно надати в налаштуваннях.
+Android не дозволяє запускати камеру у фоновому режимі. Orbiroad розв’язує це за допомогою дозволу «Показ поверх інших програм», який потрібно надати в налаштуваннях.
 
 = Where are my recordings?
 Де мої записи?
@@ -461,7 +461,7 @@ Android не дозволяє запускати камеру з фону. Orbir
 Скиньте його до заводських налаштувань, установіть лише Orbiroad і тримайте підключеним до автомобільної зарядки. Улітку не залишайте телефон на стоянці за склом на сонці. Старі батареї погано переносять спеку, а з роздутою батареєю телефоном користуватися не можна. Найкраще підійдуть зарядка щонайменше 2 А і картка пам’яті U3 / V30, якщо в телефоні є слот.
 
 = I bought Pro on another phone
-Я купував(-ла) Pro на іншому телефоні
+Версію Pro куплено на іншому телефоні
 
 = Sign in to Google Play with the same Google account and open the app. The purchase is restored automatically.
 Увійдіть у Google Play з тим самим обліковим записом Google і відкрийте застосунок. Покупка відновиться автоматично.

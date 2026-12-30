@@ -74,7 +74,7 @@ Orbiroad Viewer: grabaciones de un lugar, un mapa con la ruta y el vídeo
 Pie de página
 
 = <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
-<a>Aplicación</a> <a>Programa para PC</a> <a>Ayuda</a> <a>Privacidad</a> <a>Normas</a>
+<a>Aplicación</a> <a>Programa para PC</a> <a>Ayuda</a> <a>Privacidad</a> <a>Condiciones</a>
 
 = Turn your old phone into a dashcam
 Convierte tu móvil viejo en una dashcam
@@ -110,10 +110,10 @@ Coloca el móvil
 Fíjalo al parabrisas donde no te tape la vista y conéctalo a un cargador de coche.
 
 = Just drive
-Conduce sin más
+Solo tienes que conducir
 
 = Choose to start “When power is connected”, and recording starts and stops by itself.
-Elige el inicio «Al conectar la alimentación» y la grabación empezará y terminará sola.
+Elige que empiece «Al conectar la alimentación» y la grabación se iniciará y se detendrá sola.
 
 = Find the recording
 Encuentra la grabación
@@ -134,13 +134,13 @@ El móvil detecta los impactos por sí solo. También puedes guardar un evento c
 Límites de velocidad y radares
 
 = Limits from signs read by the camera and from OpenStreetMap, offline too once you download your area. Speed camera warnings switch off automatically in countries where they are banned.
-Límites de las señales que lee la cámara y de OpenStreetMap, también sin conexión después de descargar tu zona. Los avisos de radares se desactivan solos en los países donde están prohibidos.
+Límites leídos por la cámara en las señales y tomados de OpenStreetMap, también sin conexión después de descargar tu zona. Los avisos de radares se desactivan solos en los países donde están prohibidos.
 
 = Loop recording
 Grabación en bucle
 
 = Records in the background, even with the screen off or navigation running. When space runs low, the oldest files are deleted.
-Graba en segundo plano, incluso con la pantalla apagada o el navegador en marcha. Cuando queda poco espacio, se borran los archivos más antiguos.
+Graba en segundo plano, incluso con la pantalla apagada o la navegación GPS en marcha. Cuando queda poco espacio, se borran los archivos más antiguos.
 
 = Parking mode
 Modo aparcamiento
@@ -152,7 +152,7 @@ Con el coche aparcado, el móvil vigila y graba cuando detecta un impacto o movi
 Pantalla de conducción
 
 = Speed, speed limit, G-force and 0–100 timing. Units, km/h or mph, follow the country you are in.
-Velocidad, límite, fuerza G y cronometraje 0–100. Las unidades, km/h o mph, dependen del país en el que estés.
+Velocidad, límite, fuerza G y cronómetro de 0 a 100. Las unidades, km/h o mph, dependen del país en el que estés.
 
 = Footage with data
 Grabaciones con datos
@@ -164,13 +164,13 @@ Cada archivo lleva la fecha, la velocidad y la posición GPS. La suma SHA-256 te
 Vista en directo
 
 = See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
-Mira la cámara del móvil en un navegador, en tu red doméstica o por VPN, protegida con contraseña.
+Mira la imagen de la cámara del móvil en un navegador, en tu red doméstica o por VPN, protegida con contraseña.
 
 = Looks after an old phone
-Cuida un móvil viejo
+Cuida de tu móvil viejo
 
 = Watches battery and temperature. If the phone overheats, it lowers quality or pauses, then resumes by itself.
-Vigila la batería y la temperatura. Si el móvil se calienta demasiado, baja la calidad o hace una pausa y luego continúa solo.
+Vigila la batería y la temperatura. Si el móvil se calienta demasiado, la aplicación baja la calidad o hace una pausa y luego sigue grabando sola.
 
 = See your trips on your computer
 Mira tus viajes en el ordenador
@@ -191,7 +191,7 @@ Windows 10 y 11 (64 bits)
 Descargas: <b></b>
 
 = Free and Orbiroad Pro
-Gratis y Orbiroad Pro
+Versión gratuita y Orbiroad Pro
 
 = Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.
 Pro es una compra única en Google Play, sin suscripción. Es gratis durante los 7 primeros días tras la instalación.
@@ -239,7 +239,7 @@ Los límites, las señales y los radares que muestra la aplicación son solo inf
 Tus grabaciones se quedan contigo
 
 = We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
-No tenemos servidores, cuentas ni analítica. Por internet solo salen las consultas del mapa de tu zona, que puedes desactivar, y la compra de Pro, que gestiona Google Play. <a>Lee la política de privacidad</a>
+No tenemos servidores, no te pedimos una cuenta ni recopilamos datos de uso. Por internet solo salen las consultas del mapa de tu zona, que puedes desactivar, y la compra de Pro en Google Play. <a>Lee la política de privacidad</a>
 
 = The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
 La aplicación está disponible en español, inglés, polaco, alemán, francés, italiano, ucraniano, ruso, portugués, checo, eslovaco, turco y neerlandés.
@@ -248,7 +248,7 @@ La aplicación está disponible en español, inglés, polaco, alemán, francés,
 Orbiroad está creada por <strong>Spiscom</strong> en Polonia. <a>Contáctanos</a>
 
 = <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
-<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Política de privacidad</a> <a>Normas de uso</a> <a>Ayuda y contacto</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Política de privacidad</a> <a>Condiciones de uso</a> <a>Ayuda y contacto</a>
 
 = © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
 © 2026 <a>Spiscom</a>. Datos del mapa © <a>colaboradores de OpenStreetMap</a> (ODbL), teselas del mapa: OpenFreeMap, © OpenMapTiles.
@@ -296,7 +296,7 @@ Conecta el móvil
 Usa un cable USB, desbloquea el móvil y elige la transferencia de archivos en la notificación de USB.
 
 = Copy and watch
-Copia y mira
+Copia y reproduce
 
 = Click “Copy from phone”. Your trips appear on the map and the recordings are kept on your disk.
 Haz clic en «Copiar del teléfono». Tus viajes aparecen en el mapa y las grabaciones se quedan en tu disco.
@@ -377,19 +377,19 @@ para ver grabaciones H.265: una tarjeta gráfica que decodifique ese formato o l
 grabaciones hechas con la aplicación Orbiroad
 
 = Video from H.265 (HEVC) recordings
-Vídeo de grabaciones H.265 (HEVC)
+Reproducir grabaciones H.265 (HEVC)
 
 = Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
 Los móviles más nuevos suelen grabar en H.265. Orbiroad Viewer reproduce estas grabaciones con el códec de Windows o, si no lo hay, directamente con la tarjeta gráfica. En la mayoría de los ordenadores de los últimos años no hay que instalar nada. Si el ordenador no tiene ni el códec ni una tarjeta adecuada, el programa te lo dice y te muestra qué hacer:
 
 = watch the recording in the free <a>VLC</a> player; the program opens it there with one button
-ver la grabación en el reproductor gratuito <a>VLC</a>; el programa la abre allí con un botón
+ver la grabación en el reproductor gratuito <a>VLC</a>; el programa la abre allí con un clic
 
 = or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265
 o configurar el móvil para grabar en H.264, que Windows reproduce sin extensiones: <strong>Vídeo → Códec → H.264 / AVC</strong>; los archivos ocuparán más y las grabaciones existentes seguirán en H.265
 
 = or install <a>HEVC Video Extensions</a> from the Microsoft Store; it has a small one-time price, paid to Microsoft
-o instalar <a>HEVC Video Extensions</a> desde Microsoft Store; tiene un pequeño precio único que se paga a Microsoft
+o instalar <a>HEVC Video Extensions</a> desde Microsoft Store; cuesta una pequeña cantidad que se paga una sola vez a Microsoft
 
 = Even without the picture you can see trips on the map, search for a place, save clips and routes, and copy from the phone.
 Incluso sin imagen puedes ver los viajes en el mapa, buscar un lugar, guardar fragmentos y rutas y copiar del móvil.
@@ -479,7 +479,7 @@ El ordenador no tiene el códec H.265 (HEVC) y su tarjeta gráfica no puede deco
 El programa no detecta mi móvil
 
 = Connect the phone with a cable, unlock it, open the USB notification and choose file transfer. If the phone asks for access to its data, allow it. If that does not help, unplug the cable and plug it in again. Some cables only charge, so try another one too.
-Conecta el móvil con un cable, desbloquéalo, abre la notificación de USB y elige la transferencia de archivos. Si el móvil pide acceso a sus datos, permítelo. Si no ayuda, desconecta el cable y vuelve a conectarlo. Algunos cables solo cargan, así que prueba también con otro.
+Conecta el móvil con un cable, desbloquéalo, abre la notificación de USB y elige la transferencia de archivos. Si el móvil pide acceso a sus datos, permítelo. Si no funciona, desconecta el cable y vuelve a conectarlo. Algunos cables solo cargan, así que prueba también con otro.
 
 = Where are the recordings copied to my computer?
 ¿Dónde están las grabaciones copiadas al ordenador?

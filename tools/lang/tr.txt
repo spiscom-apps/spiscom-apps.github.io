@@ -17,7 +17,7 @@ Gizliliğinize saygı duyan uygulamalar
 Reklam yok, izleme yok ve mümkün olan her yerde internete gerek yok. Verileriniz cihazınızda kalır.
 
 = Turns an old Android phone into a dashcam: records in a loop, protects events and shows speed limits.
-Eski bir Android telefonu araç kamerasına dönüştürür: döngüsel kaydeder, olayları korur ve hız sınırlarını gösterir.
+Eski bir Android telefonu araç kamerasına dönüştürür: döngüsel kayıt yapar, olayları korur ve hız sınırlarını gösterir.
 
 = <a>About the app</a><a>Google Play</a><a>Support</a><a>Privacy</a>
 <a>Uygulama hakkında</a><a>Google Play</a><a>Yardım</a><a>Gizlilik</a>
@@ -38,7 +38,7 @@ E-posta: <a>grzegorz.ginalski@o2.pl</a>
 Geliştirici: Grzegorz Ginalski (Spiscom), Malinówka, Polonya
 
 = © 2026 Spiscom. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
-© 2026 Spiscom. Harita verileri © <a>OpenStreetMap katkıda bulunanları</a> (ODbL), harita döşemeleri: OpenFreeMap, © OpenMapTiles.
+© 2026 Spiscom. Harita verileri © <a>OpenStreetMap’e katkıda bulunanlar</a> (ODbL), harita döşemeleri: OpenFreeMap, © OpenMapTiles.
 
 = Orbiroad – dashcam app for Android
 Orbiroad – Android için araç kamerası
@@ -74,13 +74,13 @@ Orbiroad Viewer: bir yere ait kayıtlar, güzergâhlı harita ve video
 Alt bilgi
 
 = <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
-<a>Uygulama</a> <a>Bilgisayar programı</a> <a>Yardım</a> <a>Gizlilik</a> <a>Kurallar</a>
+<a>Uygulama</a> <a>Bilgisayar programı</a> <a>Yardım</a> <a>Gizlilik</a> <a>Koşullar</a>
 
 = Turn your old phone into a dashcam
 Eski telefonunuzu araç kamerasına dönüştürün
 
 = Orbiroad records the road in a loop, protects the moments that matter and shows speed limits. No ads, no account, and your recordings are never uploaded.
-Orbiroad yolu döngüsel olarak kaydeder, önemli anları korur ve hız sınırlarını gösterir. Reklam yok, hesap yok ve kayıtlarınız asla internete yüklenmez.
+Orbiroad yolu döngüsel kayıtla çeker, önemli anları korur ve hız sınırlarını gösterir. Reklam yok, hesap yok ve kayıtlarınız asla internete yüklenmez.
 
 = <a>Get it on Google Play</a> <a>Watch the video</a>
 <a>Google Play’den indir</a> <a>Videoyu izle</a>
@@ -128,13 +128,13 @@ Telefondaki zaman çizelgesinde veya bilgisayarınızda: tarihe, olaya ya da har
 Önemli anlar saklanır
 
 = The phone detects impacts by itself. You can also save an event with a button, a widget or a volume key. Footage from before and after is not overwritten.
-Telefon çarpmayı kendisi algılar. Bir olayı düğmeyle, araç takımıyla (widget) veya ses tuşuyla da kaydedebilirsiniz. Öncesi ve sonrasındaki görüntülerin üzerine yazılmaz.
+Telefon çarpmayı kendisi algılar. Bir olayı düğmeyle, widget’la veya ses tuşuyla da kaydedebilirsiniz. Olayın öncesindeki ve sonrasındaki görüntülerin üzerine yazılmaz.
 
 = Speed limits and speed cameras
 Hız sınırları ve radarlar
 
 = Limits from signs read by the camera and from OpenStreetMap, offline too once you download your area. Speed camera warnings switch off automatically in countries where they are banned.
-Kameranın okuduğu levhalardan ve OpenStreetMap’ten sınırlar; bölgenizi indirdikten sonra çevrimdışı da çalışır. Radar uyarıları, yasak oldukları ülkelerde kendiliğinden kapanır.
+Kameranın levhalardan okuduğu ve OpenStreetMap’ten alınan sınırlar; bölgenizi indirdikten sonra çevrimdışı da çalışır. Radar uyarıları, yasak oldukları ülkelerde kendiliğinden kapanır.
 
 = Loop recording
 Döngüsel kayıt
@@ -164,7 +164,7 @@ Her dosyada tarih, hız ve GPS konumu bulunur. SHA-256 özeti, dosyanın değiş
 Canlı izleme
 
 = See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
-Telefonun kamerasını ev ağınızda veya VPN üzerinden, parolayla korunan bir tarayıcı sayfasında izleyin.
+Telefonun kamera görüntüsünü ev ağınızda veya VPN üzerinden tarayıcıda izleyin; erişim parolayla korunur.
 
 = Looks after an old phone
 Eski telefonu korur
@@ -215,7 +215,7 @@ kısa
 1080p’ye kadar
 
 = also 1440p and 4K, if the phone supports them
-telefon destekliyorsa 1440p ve 4K da
+ayrıca 1440p ve 4K (telefon destekliyorsa)
 
 = Image quality
 Görüntü kalitesi
@@ -224,7 +224,7 @@ Görüntü kalitesi
 düşük ve standart
 
 = also high
-yüksek de
+ayrıca yüksek
 
 = All other features
 Diğer tüm özellikler
@@ -239,7 +239,7 @@ Uygulamanın gösterdiği hız sınırları, levhalar ve radarlar yalnızca bilg
 Kayıtlarınız sizde kalır
 
 = We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
-Sunucumuz, hesabımız veya analiz aracımız yok. İnternet üzerinden yalnızca bulunduğunuz bölgenin harita sorguları (kapatabilirsiniz) ve Google Play’in yürüttüğü Pro satın alımı geçer. <a>Gizlilik politikasını okuyun</a>
+Sunucumuz yok, hesap istemiyoruz ve kullanım verisi toplamıyoruz. İnternet üzerinden yalnızca bulunduğunuz bölgenin harita sorguları (kapatabilirsiniz) ve Google Play’deki Pro satın alımı geçer. <a>Gizlilik politikasını okuyun</a>
 
 = The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
 Uygulama Türkçe, İngilizce, Lehçe, Almanca, Fransızca, İspanyolca, İtalyanca, Ukraynaca, Rusça, Portekizce, Çekçe, Slovakça ve Felemenkçe dillerinde kullanılabilir.
@@ -248,10 +248,10 @@ Uygulama Türkçe, İngilizce, Lehçe, Almanca, Fransızca, İspanyolca, İtalya
 Orbiroad, Polonya’da <strong>Spiscom</strong> tarafından geliştirilir. <a>Bize ulaşın</a>
 
 = <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
-<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Gizlilik politikası</a> <a>Kullanım kuralları</a> <a>Yardım ve iletişim</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Gizlilik politikası</a> <a>Kullanım koşulları</a> <a>Yardım ve iletişim</a>
 
 = © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
-© 2026 <a>Spiscom</a>. Harita verileri © <a>OpenStreetMap katkıda bulunanları</a> (ODbL), harita döşemeleri: OpenFreeMap, © OpenMapTiles.
+© 2026 <a>Spiscom</a>. Harita verileri © <a>OpenStreetMap’e katkıda bulunanlar</a> (ODbL), harita döşemeleri: OpenFreeMap, © OpenMapTiles.
 
 = Google Play and YouTube are trademarks of Google LLC. Windows is a trademark of Microsoft Corporation.
 Google Play ve YouTube, Google LLC’nin ticari markalarıdır. Windows, Microsoft Corporation’ın ticari markasıdır.
@@ -350,7 +350,7 @@ Kurulum programının henüz dijital imzası yok, bu yüzden Windows “Windows 
 Akıllı Uygulama Denetimi (Smart App Control) açıksa Windows programı devam seçeneği sunmadan engeller. Yalnızca bizim için kapatmayın; imzalı sürümü bekleyin.
 
 = Check that the file is genuine
-Dosyanın gerçek olduğunu kontrol edin
+Dosyanın orijinal olduğunu kontrol edin
 
 = SHA-256 checksum of the installer, version <span>0.7.0</span>:
 Kurulum programının SHA-256 özeti, sürüm <span>0.7.0</span>:
@@ -371,19 +371,19 @@ program için yaklaşık 160 MB, ayrıca kayıtlar için yer
 haritayı göstermek için ücretsiz Microsoft Edge WebView2 bileşeni; Windows 11’de zaten vardır
 
 = to see H.265 recordings: a graphics card that decodes this format, or the HEVC extension in Windows (<a>explained below</a>)
-H.265 kayıtlarını görmek için: bu biçimi çözebilen bir ekran kartı veya Windows’ta HEVC uzantısı (<a>aşağıda açıklanıyor</a>)
+H.265 kayıtlarını görmek için: bu biçimin kodunu çözebilen bir ekran kartı veya Windows’ta HEVC uzantısı (<a>aşağıda açıklanıyor</a>)
 
 = recordings made with the Orbiroad app
 Orbiroad uygulamasıyla yapılmış kayıtlar
 
 = Video from H.265 (HEVC) recordings
-H.265 (HEVC) kayıtlarının görüntüsü
+H.265 (HEVC) kayıtlarını oynatma
 
 = Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
 Yeni telefonlar genellikle H.265 ile kaydeder. Orbiroad Viewer bu kayıtları Windows kodeğiyle, o yoksa doğrudan ekran kartıyla oynatır. Son yılların çoğu bilgisayarında bir şey kurmanız gerekmez. Bilgisayarda ne kodek ne de uygun bir kart varsa program bunu bildirir ve ne yapılacağını gösterir:
 
 = watch the recording in the free <a>VLC</a> player; the program opens it there with one button
-kaydı ücretsiz <a>VLC</a> oynatıcısında izleyin; program tek düğmeyle orada açar
+kaydı ücretsiz <a>VLC</a> oynatıcısında izleyin; program kaydı tek tıkla orada açar
 
 = or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265
 veya telefonu, Windows’un uzantısız oynattığı H.264 ile kayda ayarlayın: <strong>Video → Kodek → H.264 / AVC</strong>; dosyalar büyür, mevcut kayıtlar H.265 olarak kalır
@@ -473,7 +473,7 @@ Bilgisayarınızda Orbiroad Viewer
 Haritada güzergâhı görüyorum ama görüntü yok
 
 = The computer does not have the H.265 (HEVC) codec and its graphics card cannot decode that format. The program then shows the reason and the solutions where the video would be. <a>More about H.265 recordings</a>
-Bilgisayarda H.265 (HEVC) kodeği yok ve ekran kartı bu biçimi çözemiyor. Program bu durumda videonun yerinde nedeni ve çözümleri gösterir. <a>H.265 kayıtları hakkında daha fazla bilgi</a>
+Bilgisayarda H.265 (HEVC) kodeği yok ve ekran kartı bu biçimin kodunu çözemiyor. Program bu durumda videonun yerinde nedeni ve çözümleri gösterir. <a>H.265 kayıtları hakkında daha fazla bilgi</a>
 
 = The program does not see my phone
 Program telefonumu görmüyor

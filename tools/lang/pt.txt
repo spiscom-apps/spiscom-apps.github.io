@@ -23,7 +23,7 @@ Transforma um celular Android antigo em câmera veicular: grava em loop, protege
 <a>Sobre o app</a><a>Google Play</a><a>Ajuda</a><a>Privacidade</a>
 
 = A free Windows program for Orbiroad recordings. It copies them from your phone, shows trips on a map and plays the video from the place you click.
-Um programa gratuito para Windows com as gravações do Orbiroad. Ele copia os arquivos do celular, mostra as viagens no mapa e reproduz o vídeo a partir do lugar em que você clica.
+Um programa gratuito para Windows, feito para as gravações do Orbiroad. Ele copia os arquivos do celular, mostra as viagens no mapa e reproduz o vídeo a partir do lugar em que você clica.
 
 = <a>About the program</a><a>Download for Windows</a><a>Support</a>
 <a>Sobre o programa</a><a>Baixar para Windows</a><a>Ajuda</a>
@@ -74,7 +74,7 @@ Orbiroad Viewer: gravações de um lugar, um mapa com o trajeto e o vídeo
 Rodapé
 
 = <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
-<a>App</a> <a>Programa para PC</a> <a>Ajuda</a> <a>Privacidade</a> <a>Regras</a>
+<a>App</a> <a>Programa para PC</a> <a>Ajuda</a> <a>Privacidade</a> <a>Termos</a>
 
 = Turn your old phone into a dashcam
 Transforme seu celular antigo em câmera veicular
@@ -134,7 +134,7 @@ O celular detecta impactos sozinho. Você também pode salvar um evento com um b
 Limites de velocidade e radares
 
 = Limits from signs read by the camera and from OpenStreetMap, offline too once you download your area. Speed camera warnings switch off automatically in countries where they are banned.
-Limites das placas lidas pela câmera e do OpenStreetMap, também offline depois de baixar a sua área. Os alertas de radar se desativam sozinhos nos países em que são proibidos.
+Limites lidos pela câmera nas placas e obtidos do OpenStreetMap, também offline depois de baixar a sua área. Os alertas de radar se desativam sozinhos nos países em que são proibidos.
 
 = Loop recording
 Gravação em loop
@@ -158,13 +158,13 @@ Velocidade, limite, força G e cronometragem de 0–100. As unidades, km/h ou mp
 Gravações com dados
 
 = Every file carries the date, speed and GPS position. A SHA-256 checksum lets you check that the file has not been changed.
-Cada arquivo traz a data, a velocidade e a posição GPS. A soma SHA-256 permite conferir que o arquivo não foi alterado.
+Cada arquivo traz a data, a velocidade e a posição GPS. A soma de verificação SHA-256 permite conferir se o arquivo foi alterado.
 
 = Live view
-Ao vivo
+Imagem ao vivo
 
 = See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
-Veja a câmera do celular em um navegador, na rede de casa ou por VPN, protegida por senha.
+Veja a imagem da câmera do celular em um navegador, na rede de casa ou por VPN, protegida por senha.
 
 = Looks after an old phone
 Cuida de um celular antigo
@@ -191,7 +191,7 @@ Windows 10 e 11 (64 bits)
 Downloads: <b></b>
 
 = Free and Orbiroad Pro
-Grátis e Orbiroad Pro
+Versão gratuita e Orbiroad Pro
 
 = Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.
 O Pro é uma compra única no Google Play, sem assinatura. É grátis nos primeiros 7 dias após a instalação.
@@ -239,7 +239,7 @@ Limites, placas e radares mostrados pelo app são apenas informativos. A sinaliz
 Suas gravações ficam com você
 
 = We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
-Não temos servidores, contas nem análise de uso. Pela internet só passam as consultas do mapa da sua área, que você pode desativar, e a compra do Pro, feita pelo Google Play. <a>Leia a política de privacidade</a>
+Não temos servidores, não pedimos conta e não coletamos dados de uso. Pela internet só passam as consultas do mapa da sua área, que você pode desativar, e a compra do Pro no Google Play. <a>Leia a política de privacidade</a>
 
 = The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
 O app está disponível em português, inglês, polonês, alemão, francês, espanhol, italiano, ucraniano, russo, tcheco, eslovaco, turco e holandês.
@@ -248,7 +248,7 @@ O app está disponível em português, inglês, polonês, alemão, francês, esp
 O Orbiroad é feito pela <strong>Spiscom</strong> na Polônia. <a>Fale conosco</a>
 
 = <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
-<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Política de privacidade</a> <a>Regras de uso</a> <a>Ajuda e contato</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Política de privacidade</a> <a>Termos de uso</a> <a>Ajuda e contato</a>
 
 = © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
 © 2026 <a>Spiscom</a>. Dados do mapa © <a>colaboradores do OpenStreetMap</a> (ODbL), blocos do mapa: OpenFreeMap, © OpenMapTiles.
@@ -260,7 +260,7 @@ Google Play e YouTube são marcas da Google LLC. Windows é uma marca da Microso
 Orbiroad Viewer – suas viagens e gravações no PC
 
 = A free Windows program for Orbiroad recordings: copies them from your phone, shows trips on a map and plays the video from the place you click.
-Um programa gratuito para Windows com as gravações do Orbiroad: copia os arquivos do celular, mostra as viagens no mapa e reproduz o vídeo a partir do lugar em que você clica.
+Um programa gratuito para Windows, feito para as gravações do Orbiroad: copia os arquivos do celular, mostra as viagens no mapa e reproduz o vídeo a partir do lugar em que você clica.
 
 = Program window: recordings from the chosen place, a map with the route and the road video
 Janela do programa: gravações do lugar escolhido, um mapa com o trajeto e o vídeo da estrada
@@ -335,7 +335,7 @@ Salve só o que precisa
 Uma imagem, um trecho sem perda de qualidade ou o trajeto em GPX. Por padrão, o trecho não contém dados do trajeto.
 
 = Tidy up your phone and computer
-Ordem no celular e no computador
+Celular e computador organizados
 
 = Delete copied recordings from the phone once the program has checked the copies. Copy those on your computer to another drive or move them to the Recycle Bin.
 Exclua do celular as gravações copiadas depois que o programa conferir as cópias. As do computador podem ser copiadas para outro disco ou movidas para a Lixeira.
@@ -353,7 +353,7 @@ Se o Controle de Aplicativos Inteligentes (Smart App Control) estiver ativado, o
 Confira se o arquivo é autêntico
 
 = SHA-256 checksum of the installer, version <span>0.7.0</span>:
-Soma SHA-256 do instalador, versão <span>0.7.0</span>:
+Soma de verificação SHA-256 do instalador, versão <span>0.7.0</span>:
 
 = In PowerShell, compare it with the result of <code>Get-FileHash .\OrbiroadViewer-setup.exe</code>.
 No PowerShell, compare com o resultado de <code>Get-FileHash .\OrbiroadViewer-setup.exe</code>.
@@ -377,19 +377,19 @@ para ver gravações H.265: uma placa de vídeo que decodifique esse formato ou 
 gravações feitas com o app Orbiroad
 
 = Video from H.265 (HEVC) recordings
-Vídeo das gravações H.265 (HEVC)
+Reproduzir gravações H.265 (HEVC)
 
 = Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
 Os celulares mais novos costumam gravar em H.265. O Orbiroad Viewer reproduz essas gravações com o codec do Windows ou, quando ele não existe, diretamente com a placa de vídeo. Na maioria dos computadores dos últimos anos não é preciso instalar nada. Se o computador não tiver nem o codec nem uma placa adequada, o programa avisa e mostra o que fazer:
 
 = watch the recording in the free <a>VLC</a> player; the program opens it there with one button
-assista à gravação no player gratuito <a>VLC</a>; o programa a abre lá com um botão
+assista à gravação no player gratuito <a>VLC</a>; o programa a abre lá com um clique
 
 = or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265
 ou configure o celular para gravar em H.264, que o Windows reproduz sem extensões: <strong>Vídeo → Codec → H.264 / AVC</strong>; os arquivos ficam maiores e as gravações existentes continuam em H.265
 
 = or install <a>HEVC Video Extensions</a> from the Microsoft Store; it has a small one-time price, paid to Microsoft
-ou instale as <a>HEVC Video Extensions</a> da Microsoft Store; elas têm um pequeno preço único, pago à Microsoft
+ou instale as <a>HEVC Video Extensions</a> da Microsoft Store; elas custam um valor pequeno, pago uma única vez à Microsoft
 
 = Even without the picture you can see trips on the map, search for a place, save clips and routes, and copy from the phone.
 Mesmo sem imagem, você pode ver as viagens no mapa, procurar um lugar, salvar trechos e trajetos e copiar do celular.

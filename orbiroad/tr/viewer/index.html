@@ -33,9 +33,9 @@
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="../"><img src="../../media/icon.png" alt="" width="34" height="34">Orbiroad</a>
+  <a class="brand" href="../"><img src="../../media/icon.png" alt="" width="34" height="34"><span translate="no">Orbiroad</span></a>
   <nav class="main" aria-label="Ana menü">
-    <a href="../">Uygulama</a> <a href="./" aria-current="page">Bilgisayar programı</a> <a href="../support/">Yardım</a> <a href="../../privacy/" hreflang="en">Gizlilik</a> <a href="../../terms/" hreflang="en">Kurallar</a>
+    <a href="../">Uygulama</a> <a href="./" aria-current="page">Bilgisayar programı</a> <a href="../support/">Yardım</a> <a href="../../privacy/" hreflang="en">Gizlilik</a> <a href="../../terms/" hreflang="en">Koşullar</a>
   </nav>
   <details class="lang"><summary aria-label="Dil: Türkçe">Türkçe</summary><ul><li><a href="../../viewer/" hreflang="en" lang="en">English</a></li><li><a href="../../cs/viewer/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../de/viewer/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/viewer/" hreflang="es" lang="es">Español</a></li><li><a href="../../fr/viewer/" hreflang="fr" lang="fr">Français</a></li><li><a href="../../it/viewer/" hreflang="it" lang="it">Italiano</a></li><li><a href="../../nl/viewer/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="../../pl/viewer/" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../pt/viewer/" hreflang="pt" lang="pt">Português</a></li><li><a href="../../sk/viewer/" hreflang="sk" lang="sk">Slovenčina</a></li><li><a href="./" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li><li><a href="../../ru/viewer/" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../uk/viewer/" hreflang="uk" lang="uk">Українська</a></li></ul></details>
 </div></header>
@@ -44,7 +44,7 @@
   <section class="hero page"><div class="wrap split">
     <div>
       <h1>Bir yere tıklayın, orada ne kaydedildiğini görün</h1>
-      <p class="lead">Orbiroad Viewer, Orbiroad kullanıcıları için ücretsiz bir Windows programıdır. Kayıtları telefonunuzdan alır ve haritada gösterir.</p>
+      <p class="lead"><span translate="no">Orbiroad Viewer</span>, <span translate="no">Orbiroad</span> kullanıcıları için ücretsiz bir Windows programıdır. Kayıtları telefonunuzdan alır ve haritada gösterir.</p>
       <div class="actions" id="download">
         <a class="btn" href="https://github.com/spiscom-apps/orbiroad-viewer/releases/latest/download/OrbiroadViewer-setup.exe"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 9 10 13.5 14.5 9M3.5 17h13"/></svg>Windows için indir</a> <a class="btn quiet" href="#film">Videoyu izle</a>
       </div>
@@ -99,7 +99,7 @@
     <h2>Windows uyarı gösterirse</h2>
     <p style="margin-top:18px">Kurulum programının henüz dijital imzası yok, bu yüzden Windows “Windows kişisel bilgisayarınızı korudu” diyebilir. Dosya bu sayfadan geldiyse <strong>Ek bilgi</strong>’ye, ardından <strong>Yine de çalıştır</strong>’a tıklayın.</p>
     <p>Akıllı Uygulama Denetimi (Smart App Control) açıksa Windows programı devam seçeneği sunmadan engeller. Yalnızca bizim için kapatmayın; imzalı sürümü bekleyin.</p>
-    <div class="box"><h3>Dosyanın gerçek olduğunu kontrol edin</h3>
+    <div class="box"><h3>Dosyanın orijinal olduğunu kontrol edin</h3>
       <p>Kurulum programının SHA-256 özeti, sürüm <span data-version>0.7.0</span>:</p>
       <p class="sum" data-sha>fcb8a80dccd6ebaa32d7fde1b1ddf54a7810c46107537bcf065532454c2b6725</p>
       <p>PowerShell’de <code>Get-FileHash .\OrbiroadViewer-setup.exe</code> komutunun sonucuyla karşılaştırın.</p></div>
@@ -109,14 +109,14 @@
       <li>Windows 11 veya Windows 10 sürüm 1809 ve üstü, 64 bit</li>
       <li>program için yaklaşık 160 MB, ayrıca kayıtlar için yer</li>
       <li>haritayı göstermek için ücretsiz Microsoft Edge WebView2 bileşeni; Windows 11’de zaten vardır</li>
-      <li>H.265 kayıtlarını görmek için: bu biçimi çözebilen bir ekran kartı veya Windows’ta HEVC uzantısı (<a href="#codec">aşağıda açıklanıyor</a>)</li>
-      <li>Orbiroad uygulamasıyla yapılmış kayıtlar</li>
+      <li>H.265 kayıtlarını görmek için: bu biçimin kodunu çözebilen bir ekran kartı veya Windows’ta HEVC uzantısı (<a href="#codec">aşağıda açıklanıyor</a>)</li>
+      <li><span translate="no">Orbiroad</span> uygulamasıyla yapılmış kayıtlar</li>
     </ul>
 
-    <h2 id="codec" style="margin-top:56px">H.265 (HEVC) kayıtlarının görüntüsü</h2>
-    <p style="margin-top:18px">Yeni telefonlar genellikle H.265 ile kaydeder. Orbiroad Viewer bu kayıtları Windows kodeğiyle, o yoksa doğrudan ekran kartıyla oynatır. Son yılların çoğu bilgisayarında bir şey kurmanız gerekmez. Bilgisayarda ne kodek ne de uygun bir kart varsa program bunu bildirir ve ne yapılacağını gösterir:</p>
+    <h2 id="codec" style="margin-top:56px">H.265 (HEVC) kayıtlarını oynatma</h2>
+    <p style="margin-top:18px">Yeni telefonlar genellikle H.265 ile kaydeder. <span translate="no">Orbiroad Viewer</span> bu kayıtları Windows kodeğiyle, o yoksa doğrudan ekran kartıyla oynatır. Son yılların çoğu bilgisayarında bir şey kurmanız gerekmez. Bilgisayarda ne kodek ne de uygun bir kart varsa program bunu bildirir ve ne yapılacağını gösterir:</p>
     <ul>
-      <li>kaydı ücretsiz <a href="https://www.videolan.org/vlc/" rel="noopener">VLC</a> oynatıcısında izleyin; program tek düğmeyle orada açar</li>
+      <li>kaydı ücretsiz <a href="https://www.videolan.org/vlc/" rel="noopener">VLC</a> oynatıcısında izleyin; program kaydı tek tıkla orada açar</li>
       <li>veya telefonu, Windows’un uzantısız oynattığı H.264 ile kayda ayarlayın: <strong>Video → Kodek → H.264 / AVC</strong>; dosyalar büyür, mevcut kayıtlar H.265 olarak kalır</li>
       <li>veya Microsoft Store’dan <a href="https://apps.microsoft.com/detail/9NMZLZ57R3T7" rel="noopener">HEVC Video Extensions</a> yükleyin; Microsoft’a ödenen tek seferlik küçük bir ücreti vardır</li>
     </ul>
@@ -131,9 +131,9 @@
 
 <footer class="site"><div class="wrap">
   <nav aria-label="Alt bilgi">
-    <a href="../">Orbiroad</a> <a href="./">Orbiroad Viewer</a> <a href="../../privacy/" hreflang="en">Gizlilik politikası</a> <a href="../../terms/" hreflang="en">Kullanım kuralları</a> <a href="../support/">Yardım ve iletişim</a>
+    <a href="../"><span translate="no">Orbiroad</span></a> <a href="./"><span translate="no">Orbiroad Viewer</span></a> <a href="../../privacy/" hreflang="en">Gizlilik politikası</a> <a href="../../terms/" hreflang="en">Kullanım koşulları</a> <a href="../support/">Yardım ve iletişim</a>
   </nav>
-  <p>© 2026 <a href="../../../tr/">Spiscom</a>. Harita verileri © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap katkıda bulunanları</a> (ODbL), harita döşemeleri: OpenFreeMap, © OpenMapTiles.</p>
+  <p>© 2026 <a href="../../../tr/"><span translate="no">Spiscom</span></a>. Harita verileri © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap’e katkıda bulunanlar</a> (ODbL), harita döşemeleri: OpenFreeMap, © OpenMapTiles.</p>
   <p>Google Play ve YouTube, Google LLC’nin ticari markalarıdır. Windows, Microsoft Corporation’ın ticari markasıdır.</p>
 </div></footer>
 <script src="../../../assets/site.js" defer></script>

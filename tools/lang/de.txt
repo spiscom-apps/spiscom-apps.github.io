@@ -17,7 +17,7 @@ Apps, die Ihre Privatsphäre achten
 Keine Werbung, kein Tracking und, wo immer möglich, kein Internet nötig. Ihre Daten bleiben auf Ihrem Gerät.
 
 = Turns an old Android phone into a dashcam: records in a loop, protects events and shows speed limits.
-Macht aus einem alten Android-Telefon eine Dashcam: nimmt in Schleife auf, sichert Ereignisse und zeigt Tempolimits an.
+Macht aus einem alten Android-Telefon eine Dashcam: nimmt in Endlosschleife auf, sichert Ereignisse und zeigt Tempolimits an.
 
 = <a>About the app</a><a>Google Play</a><a>Support</a><a>Privacy</a>
 <a>Über die App</a><a>Google Play</a><a>Hilfe</a><a>Datenschutz</a>
@@ -74,13 +74,13 @@ Orbiroad Viewer: Aufnahmen von einem Ort, eine Karte mit der Strecke und das Vid
 Fußzeile
 
 = <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
-<a>App</a> <a>PC-Programm</a> <a>Hilfe</a> <a>Datenschutz</a> <a>Regeln</a>
+<a>App</a> <a>PC-Programm</a> <a>Hilfe</a> <a>Datenschutz</a> <a>Bedingungen</a>
 
 = Turn your old phone into a dashcam
 Machen Sie Ihr altes Telefon zur Dashcam
 
 = Orbiroad records the road in a loop, protects the moments that matter and shows speed limits. No ads, no account, and your recordings are never uploaded.
-Orbiroad nimmt die Straße in Schleife auf, sichert wichtige Momente und zeigt Tempolimits an. Keine Werbung, kein Konto, und Ihre Aufnahmen werden nie hochgeladen.
+Orbiroad filmt die Straße in Endlosschleife, sichert wichtige Momente und zeigt Tempolimits an. Keine Werbung, kein Konto, und Ihre Aufnahmen werden nie hochgeladen.
 
 = <a>Get it on Google Play</a> <a>Watch the video</a>
 <a>Bei Google Play laden</a> <a>Video ansehen</a>
@@ -134,7 +134,7 @@ Das Telefon erkennt einen Aufprall von selbst. Sie können ein Ereignis auch mit
 Tempolimits und Blitzer
 
 = Limits from signs read by the camera and from OpenStreetMap, offline too once you download your area. Speed camera warnings switch off automatically in countries where they are banned.
-Limits von Schildern, die die Kamera liest, und aus OpenStreetMap, nach dem Herunterladen Ihres Gebiets auch offline. Blitzerwarnungen schalten sich in Ländern, in denen sie verboten sind, automatisch ab.
+Tempolimits von Schildern, die die Kamera erkennt, und aus OpenStreetMap – auch offline, sobald Sie Ihr Gebiet heruntergeladen haben. Blitzerwarnungen schalten sich in Ländern, in denen sie verboten sind, automatisch ab.
 
 = Loop recording
 Schleifenaufnahme
@@ -146,10 +146,10 @@ Nimmt im Hintergrund auf, auch bei ausgeschaltetem Bildschirm oder laufender Nav
 Parkmodus
 
 = While parked, the phone keeps watch and records when it detects an impact or movement in view.
-Beim Parken passt das Telefon auf und nimmt auf, wenn es einen Aufprall oder eine Bewegung im Bild erkennt.
+Im geparkten Auto passt das Telefon auf und nimmt auf, wenn es einen Aufprall oder eine Bewegung im Bild erkennt.
 
 = Driving screen
-Fahrbildschirm
+Ansicht beim Fahren
 
 = Speed, speed limit, G-force and 0–100 timing. Units, km/h or mph, follow the country you are in.
 Geschwindigkeit, Tempolimit, G-Kraft und Zeitmessung 0–100. Die Einheiten, km/h oder mph, richten sich nach dem Land, in dem Sie sind.
@@ -158,7 +158,7 @@ Geschwindigkeit, Tempolimit, G-Kraft und Zeitmessung 0–100. Die Einheiten, km/
 Aufnahmen mit Daten
 
 = Every file carries the date, speed and GPS position. A SHA-256 checksum lets you check that the file has not been changed.
-Jede Datei enthält Datum, Geschwindigkeit und GPS-Position. Mit der SHA-256-Prüfsumme können Sie prüfen, dass die Datei nicht verändert wurde.
+Jede Datei enthält Datum, Geschwindigkeit und GPS-Position. Mit der SHA-256-Prüfsumme können Sie feststellen, ob die Datei verändert wurde.
 
 = Live view
 Live-Ansicht
@@ -170,7 +170,7 @@ Sehen Sie das Kamerabild des Telefons im Browser, im Heimnetz oder über ein VPN
 Schont ein altes Telefon
 
 = Watches battery and temperature. If the phone overheats, it lowers quality or pauses, then resumes by itself.
-Überwacht Akku und Temperatur. Wird das Telefon zu heiß, senkt es die Qualität oder macht eine Pause und setzt dann von selbst fort.
+Überwacht Akku und Temperatur. Wird das Telefon zu heiß, senkt die App die Qualität oder macht eine Pause und nimmt danach von selbst weiter auf.
 
 = See your trips on your computer
 Sehen Sie Ihre Fahrten am Computer
@@ -179,7 +179,7 @@ Sehen Sie Ihre Fahrten am Computer
 Orbiroad Viewer ist ein kostenloses Windows-Programm. Es kopiert die Aufnahmen vom Telefon, zeigt Ihre Fahrten auf einer Karte und spielt das Video von jeder Stelle ab, die Sie anklicken.
 
 = <a><svg/>Download for Windows</a> <a>More about it</a>
-<a><svg/>Für Windows herunterladen</a> <a>Mehr darüber</a>
+<a><svg/>Für Windows herunterladen</a> <a>Mehr erfahren</a>
 
 = Version <b>0.7.0</b>
 Version <b>0.7.0</b>
@@ -191,7 +191,7 @@ Windows 10 und 11 (64 Bit)
 Downloads: <b></b>
 
 = Free and Orbiroad Pro
-Kostenlos und Orbiroad Pro
+Kostenlose Version und Orbiroad Pro
 
 = Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.
 Pro ist ein einmaliger Kauf bei Google Play, ohne Abo. In den ersten 7 Tagen nach der Installation ist Pro kostenlos.
@@ -239,7 +239,7 @@ Tempolimits, Schilder und Blitzer in der App dienen nur der Information. Verkehr
 Ihre Aufnahmen bleiben bei Ihnen
 
 = We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
-Wir haben keine Server, keine Konten und keine Analyse. Über das Internet gehen nur Kartenabfragen für Ihr Gebiet, die Sie abschalten können, und der Pro-Kauf, den Google Play abwickelt. <a>Datenschutzerklärung lesen</a>
+Wir betreiben keine Server, verlangen kein Konto und sammeln keine Nutzungsdaten. Über das Internet gehen nur Kartenabfragen für Ihr Gebiet, die Sie abschalten können, und der Kauf von Pro über Google Play. <a>Datenschutzerklärung lesen</a>
 
 = The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
 Die App gibt es auf Deutsch, Englisch, Polnisch, Französisch, Spanisch, Italienisch, Ukrainisch, Russisch, Portugiesisch, Tschechisch, Slowakisch, Türkisch und Niederländisch.
@@ -248,7 +248,7 @@ Die App gibt es auf Deutsch, Englisch, Polnisch, Französisch, Spanisch, Italien
 Orbiroad wird von <strong>Spiscom</strong> in Polen entwickelt. <a>Kontakt</a>
 
 = <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
-<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Datenschutzerklärung</a> <a>Nutzungsregeln</a> <a>Hilfe und Kontakt</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Datenschutzerklärung</a> <a>Nutzungsbedingungen</a> <a>Hilfe und Kontakt</a>
 
 = © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
 © 2026 <a>Spiscom</a>. Kartendaten © <a>OpenStreetMap-Mitwirkende</a> (ODbL), Kartenkacheln: OpenFreeMap, © OpenMapTiles.
@@ -302,7 +302,7 @@ Kopieren und ansehen
 Klicken Sie auf „Vom Telefon kopieren“. Ihre Fahrten erscheinen auf der Karte, die Aufnahmen liegen auf Ihrer Festplatte.
 
 = See it in action
-So sieht es aus
+So funktioniert es
 
 = Every recording from one place
 Alle Aufnahmen von einem Ort
@@ -320,7 +320,7 @@ Das Programm findet die Aufnahmen auf Ihrem Telefon und überspringt die, die Si
 Fahrten auf der Karte
 
 = Your trips with dates, distance and speed. Show only those with events, or only the days you choose.
-Ihre Fahrten mit Datum, Strecke und Geschwindigkeit. Zeigen Sie nur die mit Ereignissen oder nur die gewählten Tage an.
+Ihre Fahrten mit Datum, Strecke und Geschwindigkeit. Auf Wunsch sehen Sie nur Fahrten mit Ereignissen oder nur bestimmte Tage.
 
 = Video and position together
 Video und Position zusammen
@@ -377,13 +377,13 @@ für H.265-Aufnahmen: eine Grafikkarte, die dieses Format dekodiert, oder die HE
 Aufnahmen aus der App Orbiroad
 
 = Video from H.265 (HEVC) recordings
-Video aus H.265-Aufnahmen (HEVC)
+H.265-Aufnahmen (HEVC) abspielen
 
 = Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
 Neuere Telefone nehmen meist in H.265 auf. Orbiroad Viewer spielt diese Aufnahmen mit dem Windows-Codec ab oder, wenn er fehlt, direkt mit der Grafikkarte. Auf den meisten Computern der letzten Jahre müssen Sie nichts installieren. Fehlen Codec und passende Karte, sagt es Ihnen das Programm und zeigt, was Sie tun können:
 
 = watch the recording in the free <a>VLC</a> player; the program opens it there with one button
-die Aufnahme im kostenlosen Player <a>VLC</a> ansehen; das Programm öffnet sie dort mit einer Taste
+die Aufnahme im kostenlosen Player <a>VLC</a> ansehen; das Programm öffnet sie dort mit einem Klick
 
 = or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265
 oder das Telefon auf H.264 umstellen, das Windows ohne Erweiterungen abspielt: <strong>Video → Codec → H.264 / AVC</strong>; die Dateien werden größer, vorhandene Aufnahmen bleiben in H.265

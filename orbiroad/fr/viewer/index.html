@@ -33,9 +33,9 @@
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="../"><img src="../../media/icon.png" alt="" width="34" height="34">Orbiroad</a>
+  <a class="brand" href="../"><img src="../../media/icon.png" alt="" width="34" height="34"><span translate="no">Orbiroad</span></a>
   <nav class="main" aria-label="Menu principal">
-    <a href="../">Application</a> <a href="./" aria-current="page">Programme PC</a> <a href="../support/">Aide</a> <a href="../../privacy/" hreflang="en">Confidentialité</a> <a href="../../terms/" hreflang="en">Règles</a>
+    <a href="../">Application</a> <a href="./" aria-current="page">Programme PC</a> <a href="../support/">Aide</a> <a href="../../privacy/" hreflang="en">Confidentialité</a> <a href="../../terms/" hreflang="en">Conditions</a>
   </nav>
   <details class="lang"><summary aria-label="Langue: Français">Français</summary><ul><li><a href="../../viewer/" hreflang="en" lang="en">English</a></li><li><a href="../../cs/viewer/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="../../de/viewer/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/viewer/" hreflang="es" lang="es">Español</a></li><li><a href="./" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="../../it/viewer/" hreflang="it" lang="it">Italiano</a></li><li><a href="../../nl/viewer/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="../../pl/viewer/" hreflang="pl" lang="pl">Polski</a></li><li><a href="../../pt/viewer/" hreflang="pt" lang="pt">Português</a></li><li><a href="../../sk/viewer/" hreflang="sk" lang="sk">Slovenčina</a></li><li><a href="../../tr/viewer/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../../ru/viewer/" hreflang="ru" lang="ru">Русский</a></li><li><a href="../../uk/viewer/" hreflang="uk" lang="uk">Українська</a></li></ul></details>
 </div></header>
@@ -44,7 +44,7 @@
   <section class="hero page"><div class="wrap split">
     <div>
       <h1>Cliquez sur un endroit et voyez ce qui y a été filmé</h1>
-      <p class="lead">Orbiroad Viewer est un programme Windows gratuit pour les utilisateurs d’Orbiroad. Il récupère les vidéos du téléphone et les affiche sur une carte.</p>
+      <p class="lead"><span translate="no">Orbiroad Viewer</span> est un programme Windows gratuit pour les utilisateurs d’<span translate="no">Orbiroad</span>. Il récupère les vidéos du téléphone et les affiche sur une carte.</p>
       <div class="actions" id="download">
         <a class="btn" href="https://github.com/spiscom-apps/orbiroad-viewer/releases/latest/download/OrbiroadViewer-setup.exe"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 9 10 13.5 14.5 9M3.5 17h13"/></svg>Télécharger pour Windows</a> <a class="btn quiet" href="#film">Voir la vidéo</a>
       </div>
@@ -91,7 +91,7 @@
       <div><h3>Les trajets sur la carte</h3><p>Vos trajets avec date, distance et vitesse. Affichez seulement ceux avec des événements, ou seulement les jours de votre choix.</p></div>
       <div><h3>Vidéo et position ensemble</h3><p>Pendant la lecture, vous voyez la position de la voiture, la vitesse, la limitation et la force G à cet instant.</p></div>
       <div><h3>Gardez juste ce qu’il vous faut</h3><p>Une image, un extrait sans perte de qualité ou un trajet GPX. Par défaut, l’extrait ne contient pas les données du trajet.</p></div>
-      <div><h3>De l’ordre sur le téléphone et l’ordinateur</h3><p>Supprimez du téléphone les vidéos copiées une fois que le programme a vérifié les copies. Celles de l’ordinateur peuvent être copiées sur un autre disque ou mises à la Corbeille.</p></div>
+      <div><h3>Faites le tri sur le téléphone et l’ordinateur</h3><p>Supprimez du téléphone les vidéos copiées une fois que le programme a vérifié les copies. Celles de l’ordinateur peuvent être copiées sur un autre disque ou mises à la Corbeille.</p></div>
     </div>
   </div></section>
 
@@ -110,13 +110,13 @@
       <li>environ 160 Mo pour le programme, plus la place pour les vidéos</li>
       <li>le composant gratuit Microsoft Edge WebView2 pour afficher la carte ; Windows 11 l’inclut déjà</li>
       <li>pour voir les vidéos H.265 : une carte graphique qui décode ce format, ou l’extension HEVC dans Windows (<a href="#codec">explications plus bas</a>)</li>
-      <li>des vidéos enregistrées avec l’application Orbiroad</li>
+      <li>des vidéos enregistrées avec l’application <span translate="no">Orbiroad</span></li>
     </ul>
 
-    <h2 id="codec" style="margin-top:56px">L’image des vidéos H.265 (HEVC)</h2>
-    <p style="margin-top:18px">Les téléphones récents enregistrent en général en H.265. Orbiroad Viewer lit ces vidéos avec le codec de Windows ou, s’il est absent, directement avec la carte graphique. Sur la plupart des ordinateurs de ces dernières années, il n’y a rien à installer. Si l’ordinateur n’a ni le codec ni une carte adaptée, le programme vous le dit et indique quoi faire :</p>
+    <h2 id="codec" style="margin-top:56px">Lire les vidéos H.265 (HEVC)</h2>
+    <p style="margin-top:18px">Les téléphones récents enregistrent en général en H.265. <span translate="no">Orbiroad Viewer</span> lit ces vidéos avec le codec de Windows ou, s’il est absent, directement avec la carte graphique. Sur la plupart des ordinateurs de ces dernières années, il n’y a rien à installer. Si l’ordinateur n’a ni le codec ni une carte adaptée, le programme vous le dit et indique quoi faire :</p>
     <ul>
-      <li>regarder la vidéo dans le lecteur gratuit <a href="https://www.videolan.org/vlc/" rel="noopener">VLC</a> ; le programme l’y ouvre avec un seul bouton</li>
+      <li>regarder la vidéo dans le lecteur gratuit <a href="https://www.videolan.org/vlc/" rel="noopener">VLC</a> ; le programme l’y ouvre en un clic</li>
       <li>ou régler le téléphone pour enregistrer en H.264, que Windows lit sans extension : <strong>Vidéo → Codec → H.264 / AVC</strong> ; les fichiers seront plus gros et les vidéos existantes resteront en H.265</li>
       <li>ou installer <a href="https://apps.microsoft.com/detail/9NMZLZ57R3T7" rel="noopener">HEVC Video Extensions</a> depuis le Microsoft Store ; l’extension coûte une petite somme, payée une seule fois à Microsoft</li>
     </ul>
@@ -131,9 +131,9 @@
 
 <footer class="site"><div class="wrap">
   <nav aria-label="Pied de page">
-    <a href="../">Orbiroad</a> <a href="./">Orbiroad Viewer</a> <a href="../../privacy/" hreflang="en">Politique de confidentialité</a> <a href="../../terms/" hreflang="en">Règles d’utilisation</a> <a href="../support/">Aide et contact</a>
+    <a href="../"><span translate="no">Orbiroad</span></a> <a href="./"><span translate="no">Orbiroad Viewer</span></a> <a href="../../privacy/" hreflang="en">Politique de confidentialité</a> <a href="../../terms/" hreflang="en">Conditions d’utilisation</a> <a href="../support/">Aide et contact</a>
   </nav>
-  <p>© 2026 <a href="../../../fr/">Spiscom</a>. Données cartographiques © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a> (ODbL), tuiles : OpenFreeMap, © OpenMapTiles.</p>
+  <p>© 2026 <a href="../../../fr/"><span translate="no">Spiscom</span></a>. Données cartographiques © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a> (ODbL), tuiles : OpenFreeMap, © OpenMapTiles.</p>
   <p>Google Play et YouTube sont des marques de Google LLC. Windows est une marque de Microsoft Corporation.</p>
 </div></footer>
 <script src="../../../assets/site.js" defer></script>
