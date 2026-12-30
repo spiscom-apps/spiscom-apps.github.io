@@ -53,9 +53,23 @@ nav.main { display: flex; gap: 4px 22px; flex-wrap: wrap; margin-left: auto; fon
 nav.main a { color: var(--mist); text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; }
 nav.main a:hover { color: var(--white); }
 nav.main a[aria-current] { color: var(--white); border-bottom-color: var(--lane); }
-.lang { font-size: 15px; color: var(--white); }
-.lang a { color: var(--mist); }
-.lang a:hover { color: var(--white); }
+.lang { position: relative; font-size: 15px; color: var(--white); }
+.lang summary { cursor: pointer; list-style: none; padding: 6px 10px; border: 1px solid var(--line-night); border-radius: 8px; white-space: nowrap; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary::after { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 2px 3px 9px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.lang[open] summary::after { margin-bottom: -1px; transform: rotate(225deg); }
+.lang summary:hover { border-color: var(--mist); }
+.lang ul { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; margin: 0; padding: 6px; list-style: none; background: var(--night-deep); border: 1px solid var(--line-night); border-radius: 10px; box-shadow: 0 14px 34px rgb(0 0 0 / .4); columns: 2; column-gap: 4px; width: max-content; }
+.lang li { margin: 0; break-inside: avoid; }
+.lang li a { display: block; padding: 8px 14px; border-radius: 7px; color: var(--mist); text-decoration: none; }
+.lang li a:hover, .lang li a:focus-visible { background: var(--sky); color: var(--white); }
+.lang li a[aria-current] { color: var(--lane); }
+
+/* Dokumenty dostępne tylko po angielsku, gdy strona jest w innym języku. */
+html:not([lang="en"]) :is(nav, p, .links) > a[hreflang="en"]::after { content: " (EN)"; }
+
+/* Krój strony nie ma cyrylicy: rosyjski i ukraiński w całości krojem systemowym. */
+:lang(ru) body, :lang(uk) body, :is(:lang(ru), :lang(uk)) .film .play span, .lang :lang(ru), .lang :lang(uk) { font-family: "Segoe UI", system-ui, Roboto, Arial, sans-serif; }
 
 /* Przyciski */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 12px 24px; border-radius: 10px; border: 0; background: var(--lane); color: #1a1200; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }

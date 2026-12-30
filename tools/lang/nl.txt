@@ -1,0 +1,513 @@
+= Spiscom – apps that respect your privacy
+Spiscom – apps die je privacy respecteren
+
+= Spiscom makes Orbiroad, a dashcam app for Android, and Orbiroad Viewer, a Windows program for its recordings. No ads and no tracking.
+Spiscom maakt Orbiroad, een dashcam-app voor Android, en Orbiroad Viewer, een Windows-programma voor de opnamen. Zonder advertenties en zonder tracking.
+
+= Main
+Hoofdmenu
+
+= <a>Apps</a> <a>Contact</a>
+<a>Apps</a> <a>Contact</a>
+
+= Apps that respect your privacy
+Apps die je privacy respecteren
+
+= No ads, no tracking and, wherever possible, no internet needed. Your data stays on your device.
+Geen advertenties, geen tracking en waar mogelijk geen internet nodig. Je gegevens blijven op je apparaat.
+
+= Turns an old Android phone into a dashcam: records in a loop, protects events and shows speed limits.
+Maakt van een oude Android-telefoon een dashcam: neemt op in een lus, beschermt gebeurtenissen en toont snelheidslimieten.
+
+= <a>About the app</a><a>Google Play</a><a>Support</a><a>Privacy</a>
+<a>Over de app</a><a>Google Play</a><a>Hulp</a><a>Privacy</a>
+
+= A free Windows program for Orbiroad recordings. It copies them from your phone, shows trips on a map and plays the video from the place you click.
+Een gratis Windows-programma voor Orbiroad-opnamen. Het kopieert ze van je telefoon, toont ritten op een kaart en speelt de video af vanaf de plek waarop je klikt.
+
+= <a>About the program</a><a>Download for Windows</a><a>Support</a>
+<a>Over het programma</a><a>Downloaden voor Windows</a><a>Hulp</a>
+
+= Contact
+Contact
+
+= Email: <a>grzegorz.ginalski@o2.pl</a>
+E-mail: <a>grzegorz.ginalski@o2.pl</a>
+
+= Developer: Grzegorz Ginalski (Spiscom), Malinówka, Poland
+Ontwikkelaar: Grzegorz Ginalski (Spiscom), Malinówka, Polen
+
+= © 2026 Spiscom. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
+© 2026 Spiscom. Kaartgegevens © <a>OpenStreetMap-bijdragers</a> (ODbL), kaarttegels: OpenFreeMap, © OpenMapTiles.
+
+= Orbiroad – dashcam app for Android
+Orbiroad – dashcam-app voor Android
+
+= Orbiroad turns an old Android phone into a dashcam: loop recording, events, parking mode, speed limits. No ads, and your recordings are never uploaded.
+Orbiroad maakt van een oude Android-telefoon een dashcam: lusopname, gebeurtenissen, parkeermodus, snelheidslimieten. Geen advertenties, en je opnamen worden nooit geüpload.
+
+= Orbiroad screen while driving: speed, speed limit and saving an event
+Orbiroad-scherm tijdens het rijden: snelheid, limiet en het opslaan van een gebeurtenis
+
+= Play preview
+Voorbeeld afspelen
+
+= Pause preview
+Voorbeeld pauzeren
+
+= Orbiroad video
+Orbiroad-video
+
+= Video still: a trip on the map and the recording from the clicked place
+Beeld uit de video: een rit op de kaart en de opname van de aangeklikte plek
+
+= The “Save event” button and its on-screen confirmation
+De knop „Gebeurtenis opslaan” en de bevestiging op het scherm
+
+= A 90 km/h limit and a speed camera warning 300 metres ahead
+Een limiet van 90 km/h en een flitspaalwaarschuwing op 300 meter
+
+= Orbiroad Viewer: recordings from a place, a map with the route, and the video
+Orbiroad Viewer: opnamen van een plek, een kaart met de route en de video
+
+= Footer
+Voettekst
+
+= <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
+<a>App</a> <a>Pc-programma</a> <a>Hulp</a> <a>Privacy</a> <a>Regels</a>
+
+= Turn your old phone into a dashcam
+Maak van je oude telefoon een dashcam
+
+= Orbiroad records the road in a loop, protects the moments that matter and shows speed limits. No ads, no account, and your recordings are never uploaded.
+Orbiroad neemt de weg op in een lus, beschermt belangrijke momenten en toont snelheidslimieten. Geen advertenties, geen account, en je opnamen worden nooit geüpload.
+
+= <a>Get it on Google Play</a> <a>Watch the video</a>
+<a>Downloaden via Google Play</a> <a>Video bekijken</a>
+
+= Android 7.0 or newer. 13 languages. Records without internet or a SIM card.
+Android 7.0 of nieuwer. 13 talen. Neemt op zonder internet en zonder simkaart.
+
+= From recording to a place on the map
+Van opname naar plek op de kaart
+
+= The phone records, the computer copies the files, and you click a place to see what happened there.
+De telefoon neemt op, de computer kopieert de bestanden, en jij klikt op een plek om te zien wat daar gebeurde.
+
+= <span><svg/>Play video</span>
+<span><svg/>Video afspelen</span>
+
+= <span>43 seconds, with music. The phone screen, installation and cable are re-created.</span> <span><a>Watch on YouTube</a></span>
+<span>43 seconden, met muziek, in het Engels. Het telefoonscherm, de installatie en de kabel zijn nagemaakt.</span> <span><a>Bekijken op YouTube</a></span>
+
+= Up and running in three steps
+Klaar in drie stappen
+
+= Mount the phone
+Bevestig de telefoon
+
+= Fix it to the windscreen where it does not block your view, and connect it to a car charger.
+Zet hem op de voorruit waar hij je zicht niet belemmert en sluit hem aan op een autolader.
+
+= Just drive
+Ga gewoon rijden
+
+= Choose to start “When power is connected”, and recording starts and stops by itself.
+Kies starten „Bij aansluiten van stroom”, dan begint en stopt de opname vanzelf.
+
+= Find the recording
+Vind de opname
+
+= On the phone’s timeline or on your computer: by date, by event or by place on the map.
+Op de tijdlijn in de telefoon of op je computer: op datum, op gebeurtenis of op plek op de kaart.
+
+= Keeps an eye on what matters
+Houdt in de gaten wat belangrijk is
+
+= Important moments are kept
+Belangrijke momenten blijven bewaard
+
+= The phone detects impacts by itself. You can also save an event with a button, a widget or a volume key. Footage from before and after is not overwritten.
+De telefoon herkent een botsing vanzelf. Je kunt een gebeurtenis ook opslaan met een knop, een widget of een volumetoets. De beelden van ervoor en erna worden niet overschreven.
+
+= Speed limits and speed cameras
+Snelheidslimieten en flitspalen
+
+= Limits from signs read by the camera and from OpenStreetMap, offline too once you download your area. Speed camera warnings switch off automatically in countries where they are banned.
+Limieten van borden die de camera leest en uit OpenStreetMap, ook offline zodra je je gebied hebt gedownload. Flitspaalwaarschuwingen gaan vanzelf uit in landen waar ze verboden zijn.
+
+= Loop recording
+Lusopname
+
+= Records in the background, even with the screen off or navigation running. When space runs low, the oldest files are deleted.
+Neemt op de achtergrond op, ook met het scherm uit of navigatie aan. Als de ruimte opraakt, worden de oudste bestanden verwijderd.
+
+= Parking mode
+Parkeermodus
+
+= While parked, the phone keeps watch and records when it detects an impact or movement in view.
+Als je geparkeerd staat, houdt de telefoon de wacht en neemt hij op bij een botsing of beweging in beeld.
+
+= Driving screen
+Rijscherm
+
+= Speed, speed limit, G-force and 0–100 timing. Units, km/h or mph, follow the country you are in.
+Snelheid, limiet, G-kracht en 0–100-meting. De eenheden, km/h of mph, volgen het land waar je bent.
+
+= Footage with data
+Beelden met gegevens
+
+= Every file carries the date, speed and GPS position. A SHA-256 checksum lets you check that the file has not been changed.
+Elk bestand bevat de datum, snelheid en gps-positie. Met een SHA-256-controlegetal kun je nagaan dat het bestand niet is gewijzigd.
+
+= Live view
+Live beeld
+
+= See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
+Bekijk de camera van de telefoon in een browser, op je thuisnetwerk of via een VPN, beveiligd met een wachtwoord.
+
+= Looks after an old phone
+Zuinig op een oude telefoon
+
+= Watches battery and temperature. If the phone overheats, it lowers quality or pauses, then resumes by itself.
+Let op de batterij en de temperatuur. Wordt de telefoon te warm, dan verlaagt de app de kwaliteit of pauzeert, en gaat daarna vanzelf verder.
+
+= See your trips on your computer
+Bekijk je ritten op je computer
+
+= Orbiroad Viewer is a free Windows program. It copies recordings from your phone, shows your trips on a map and plays the video from any place you click.
+Orbiroad Viewer is een gratis Windows-programma. Het kopieert opnamen van je telefoon, toont je ritten op een kaart en speelt de video af van elke plek waarop je klikt.
+
+= <a><svg/>Download for Windows</a> <a>More about it</a>
+<a><svg/>Downloaden voor Windows</a> <a>Meer informatie</a>
+
+= Version <b>0.7.0</b>
+Versie <b>0.7.0</b>
+
+= Windows 10 and 11 (64-bit)
+Windows 10 en 11 (64-bits)
+
+= Downloads: <b></b>
+Downloads: <b></b>
+
+= Free and Orbiroad Pro
+Gratis en Orbiroad Pro
+
+= Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.
+Pro is een eenmalige aankoop in Google Play, zonder abonnement. De eerste 7 dagen na de installatie is Pro gratis.
+
+= Free
+Gratis
+
+= Loop length
+Lengte van de lus
+
+= short
+kort
+
+= 15 minutes to 8 hours, or all free space
+15 minuten tot 8 uur, of alle vrije ruimte
+
+= Resolution
+Resolutie
+
+= up to 1080p
+tot 1080p
+
+= also 1440p and 4K, if the phone supports them
+ook 1440p en 4K, als de telefoon dat ondersteunt
+
+= Image quality
+Beeldkwaliteit
+
+= low and standard
+laag en standaard
+
+= also high
+ook hoog
+
+= All other features
+Alle andere functies
+
+= yes
+ja
+
+= Speed limits, signs and speed cameras shown by the app are for information only. Road signs and traffic law always take precedence.
+Limieten, borden en flitspalen in de app zijn alleen ter informatie. Verkeersborden en verkeersregels gaan altijd voor.
+
+= Your recordings stay with you
+Je opnamen blijven bij jou
+
+= We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
+We hebben geen servers, accounts of analyse. Via internet gaan alleen kaartverzoeken voor je omgeving, die je kunt uitzetten, en de aankoop van Pro via Google Play. <a>Lees het privacybeleid</a>
+
+= The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
+De app is beschikbaar in het Nederlands, Engels, Pools, Duits, Frans, Spaans, Italiaans, Oekraïens, Russisch, Portugees, Tsjechisch, Slowaaks en Turks.
+
+= Orbiroad is made by <strong>Spiscom</strong> in Poland. <a>Contact us</a>
+Orbiroad wordt gemaakt door <strong>Spiscom</strong> in Polen. <a>Neem contact op</a>
+
+= <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacybeleid</a> <a>Gebruiksregels</a> <a>Hulp en contact</a>
+
+= © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
+© 2026 <a>Spiscom</a>. Kaartgegevens © <a>OpenStreetMap-bijdragers</a> (ODbL), kaarttegels: OpenFreeMap, © OpenMapTiles.
+
+= Google Play and YouTube are trademarks of Google LLC. Windows is a trademark of Microsoft Corporation.
+Google Play en YouTube zijn handelsmerken van Google LLC. Windows is een handelsmerk van Microsoft Corporation.
+
+= Orbiroad Viewer – your trips and recordings on a PC
+Orbiroad Viewer – je ritten en opnamen op de pc
+
+= A free Windows program for Orbiroad recordings: copies them from your phone, shows trips on a map and plays the video from the place you click.
+Een gratis Windows-programma voor Orbiroad-opnamen: kopieert ze van je telefoon, toont ritten op een kaart en speelt de video af vanaf de plek waarop je klikt.
+
+= Program window: recordings from the chosen place, a map with the route and the road video
+Programmavenster: opnamen van de gekozen plek, een kaart met de route en de video van de weg
+
+= Two recordings from the same place: by day and at night
+Twee opnamen van dezelfde plek: overdag en ’s nachts
+
+= Copy window: all new recordings, the last few days, or events only
+Kopieervenster: alle nieuwe opnamen, de laatste dagen of alleen gebeurtenissen
+
+= Click a place and see what was recorded there
+Klik op een plek en zie wat daar is opgenomen
+
+= Orbiroad Viewer is a free Windows program for Orbiroad users. It collects recordings from your phone and shows them on a map.
+Orbiroad Viewer is een gratis Windows-programma voor gebruikers van Orbiroad. Het haalt de opnamen van je telefoon en toont ze op een kaart.
+
+= <a><svg/>Download for Windows</a> <a>Watch the video</a>
+<a><svg/>Downloaden voor Windows</a> <a>Video bekijken</a>
+
+= Getting started
+Zo begin je
+
+= Install the program
+Installeer het programma
+
+= Run the downloaded file. You do not need an administrator account, and the program uses your computer’s language if it is one of the 13 available.
+Start het gedownloade bestand. Je hebt geen beheerdersaccount nodig, en het programma gebruikt de taal van je computer als die bij de 13 beschikbare talen hoort.
+
+= Connect the phone
+Sluit de telefoon aan
+
+= Use a USB cable, unlock the phone and choose file transfer in the USB notification.
+Gebruik een usb-kabel, ontgrendel de telefoon en kies bestandsoverdracht in de usb-melding.
+
+= Copy and watch
+Kopieer en kijk
+
+= Click “Copy from phone”. Your trips appear on the map and the recordings are kept on your disk.
+Klik op „Van telefoon kopiëren”. Je ritten verschijnen op de kaart en de opnamen blijven op je schijf staan.
+
+= See it in action
+Bekijk hoe het werkt
+
+= Every recording from one place
+Alle opnamen van één plek
+
+= Do you drive there every day? The program finds every pass through the point you click and shows a frame from that moment, with the date and speed.
+Rijd je daar elke dag? Het programma vindt elke rit langs het punt waarop je klikt en toont een beeld van dat moment, met datum en snelheid.
+
+= Copying without hunting for files
+Kopiëren zonder bestanden te zoeken
+
+= The program finds the recordings on your phone and skips the ones you already have. Copy everything new, the last few days, or events only.
+Het programma vindt de opnamen op je telefoon en slaat over wat je al hebt. Kopieer alles wat nieuw is, de laatste dagen of alleen gebeurtenissen.
+
+= Trips on a map
+Ritten op de kaart
+
+= Your trips with dates, distance and speed. Show only those with events, or only the days you choose.
+Je ritten met datum, afstand en snelheid. Toon alleen ritten met gebeurtenissen of alleen de dagen die je kiest.
+
+= Video and position together
+Video en positie samen
+
+= While the video plays you see the car’s position, speed, speed limit and G-force at that moment.
+Tijdens het afspelen zie je de positie van de auto, de snelheid, de limiet en de G-kracht op dat moment.
+
+= Save just what you need
+Bewaar alleen wat je nodig hebt
+
+= A single frame, a clip with no loss of quality, or a GPX route. By default a clip does not contain route data.
+Eén beeld, een fragment zonder kwaliteitsverlies of een GPX-route. Een fragment bevat standaard geen routegegevens.
+
+= Tidy up your phone and computer
+Orde op je telefoon en computer
+
+= Delete copied recordings from the phone once the program has checked the copies. Copy those on your computer to another drive or move them to the Recycle Bin.
+Verwijder gekopieerde opnamen van je telefoon zodra het programma de kopieën heeft gecontroleerd. De opnamen op je computer kun je naar een andere schijf kopiëren of naar de Prullenbak verplaatsen.
+
+= If Windows shows a warning
+Als Windows een waarschuwing toont
+
+= The installer does not have a digital signature yet, so Windows may say “Windows protected your PC”. If the file came from this page, click <strong>More info</strong>, then <strong>Run anyway</strong>.
+Het installatieprogramma heeft nog geen digitale handtekening, dus Windows kan melden: „Uw pc is door Windows beschermd”. Komt het bestand van deze pagina, klik dan op <strong>Meer informatie</strong> en daarna op <strong>Toch uitvoeren</strong>.
+
+= If Smart App Control is on, Windows blocks the program with no option to continue. Do not turn it off just for us; wait for the signed version.
+Als Slim app-beheer (Smart App Control) aanstaat, blokkeert Windows het programma zonder dat je verder kunt gaan. Zet het niet speciaal voor ons uit, maar wacht op de ondertekende versie.
+
+= Check that the file is genuine
+Controleer of het bestand echt is
+
+= SHA-256 checksum of the installer, version <span>0.7.0</span>:
+SHA-256-controlegetal van het installatieprogramma, versie <span>0.7.0</span>:
+
+= In PowerShell, compare it with the result of <code>Get-FileHash .\OrbiroadViewer-setup.exe</code>.
+Vergelijk het in PowerShell met het resultaat van <code>Get-FileHash .\OrbiroadViewer-setup.exe</code>.
+
+= Requirements
+Vereisten
+
+= Windows 11, or Windows 10 version 1809 or newer, 64-bit
+Windows 11, of Windows 10 versie 1809 of nieuwer, 64-bits
+
+= about 160 MB for the program, plus space for recordings
+ongeveer 160 MB voor het programma, plus ruimte voor opnamen
+
+= the free Microsoft Edge WebView2 component to show the map; Windows 11 already includes it
+het gratis onderdeel Microsoft Edge WebView2 om de kaart te tonen; in Windows 11 zit het er al in
+
+= to see H.265 recordings: a graphics card that decodes this format, or the HEVC extension in Windows (<a>explained below</a>)
+voor H.265-opnamen: een grafische kaart die dit formaat decodeert, of de HEVC-extensie in Windows (<a>uitleg hieronder</a>)
+
+= recordings made with the Orbiroad app
+opnamen gemaakt met de Orbiroad-app
+
+= Video from H.265 (HEVC) recordings
+Beeld van H.265-opnamen (HEVC)
+
+= Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
+Nieuwere telefoons nemen meestal op in H.265. Orbiroad Viewer speelt deze opnamen af met de codec van Windows of, als die er niet is, rechtstreeks met de grafische kaart. Op de meeste computers van de laatste jaren hoef je niets te installeren. Heeft de computer geen codec en geen geschikte kaart, dan meldt het programma dat en laat het zien wat je kunt doen:
+
+= watch the recording in the free <a>VLC</a> player; the program opens it there with one button
+bekijk de opname in de gratis speler <a>VLC</a>; het programma opent hem daar met één knop
+
+= or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265
+of laat de telefoon opnemen in H.264, dat Windows zonder extensies afspeelt: <strong>Video → Codec → H.264 / AVC</strong>; de bestanden worden groter en bestaande opnamen blijven in H.265
+
+= or install <a>HEVC Video Extensions</a> from the Microsoft Store; it has a small one-time price, paid to Microsoft
+of installeer <a>HEVC Video Extensions</a> uit de Microsoft Store; die heeft een kleine eenmalige prijs, die je aan Microsoft betaalt
+
+= Even without the picture you can see trips on the map, search for a place, save clips and routes, and copy from the phone.
+Ook zonder beeld kun je ritten op de kaart bekijken, een plek zoeken, fragmenten en routes opslaan en van de telefoon kopiëren.
+
+= Privacy and rules
+Privacy en regels
+
+= The program does not send your recordings or routes anywhere. It only downloads the map background, and that server can see which area you are viewing. You can turn this off in the settings. <a>Details in the privacy policy</a>
+Het programma stuurt je opnamen en routes nergens heen. Het downloadt alleen de kaartachtergrond, en die server ziet welk gebied je bekijkt. Je kunt dit uitzetten in de instellingen. <a>Details in het privacybeleid</a>
+
+= The route, speed and limits are for information only and may be inaccurate. Recordings may be subject to data protection law, so use them lawfully.
+Route, snelheid en limieten zijn alleen ter informatie en kunnen onnauwkeurig zijn. Opnamen kunnen onder de privacywetgeving vallen, dus gebruik ze volgens de wet.
+
+= Licences of the components used are in the program folder and in the “About” window. <a>Help with the program</a>
+De licenties van de gebruikte onderdelen staan in de programmamap en in het venster „Over”. <a>Hulp bij het programma</a>
+
+= Support – Orbiroad
+Hulp – Orbiroad
+
+= Answers about the Orbiroad app and Orbiroad Viewer, and how to contact the developer.
+Antwoorden over de Orbiroad-app en Orbiroad Viewer, en hoe je de ontwikkelaar bereikt.
+
+= Support
+Hulp
+
+= Frequently asked questions
+Veelgestelde vragen
+
+= Recording stops after a while
+De opname stopt na een tijdje
+
+= Some manufacturers (Samsung, Xiaomi, Huawei) aggressively put apps to sleep. In Android settings, turn off battery optimisation for Orbiroad (Apps → Orbiroad → Battery → Unrestricted). On Xiaomi phones, also enable autostart.
+Sommige fabrikanten (Samsung, Xiaomi, Huawei) zetten apps heel snel in de slaapstand. Zet in de Android-instellingen de batterijoptimalisatie voor Orbiroad uit (Apps → Orbiroad → Batterij → Onbeperkt). Zet op Xiaomi-telefoons ook automatisch starten aan.
+
+= Recording does not start on its own when power is connected
+De opname start niet vanzelf als de stroom wordt aangesloten
+
+= Android does not allow starting the camera from the background. Orbiroad works around this with the “Display over other apps” permission, which you need to grant in settings.
+Android staat niet toe dat de camera vanaf de achtergrond wordt gestart. Orbiroad lost dit op met het recht „Weergeven boven andere apps”, dat je in de instellingen moet geven.
+
+= Where are my recordings?
+Waar zijn mijn opnamen?
+
+= In the app's recordings browser. The files are in your chosen storage location: phone storage, SD card or a selected folder. “Save to gallery” puts a copy in <code>Movies/Orbiroad</code>.
+In de lijst met opnamen in de app. De bestanden staan op de gekozen plek: telefoongeheugen, SD-kaart of een gekozen map. „Opslaan in galerij” zet een kopie in <code>Movies/Orbiroad</code>.
+
+= Why is the speed limit wrong or missing?
+Waarom klopt de limiet niet of ontbreekt hij?
+
+= The sign may have been hidden, dirty or poorly lit, and OpenStreetMap data can be incomplete. The app is for information only, so the road sign always takes precedence. You can add missing limits to <a>OpenStreetMap</a>.
+Het bord was misschien bedekt, vuil of slecht verlicht, en de gegevens van OpenStreetMap kunnen onvolledig zijn. De app is alleen ter informatie, dus het verkeersbord gaat altijd voor. Ontbrekende limieten kun je toevoegen in <a>OpenStreetMap</a>.
+
+= I don't see speed camera warnings
+Ik zie geen flitspaalwaarschuwingen
+
+= In automatic mode, warnings are turned off in countries where they are prohibited or restricted: Germany, France, Switzerland, Cyprus and North Macedonia.
+In de automatische modus staan de waarschuwingen uit in landen waar ze verboden of beperkt zijn: Duitsland, Frankrijk, Zwitserland, Cyprus en Noord-Macedonië.
+
+= Do I need a SIM card or internet?
+Heb ik een simkaart of internet nodig?
+
+= No. Recording, incidents, parking mode and sign recognition work without a SIM card or network. You need internet only once, to download the speed limit and speed camera map over Wi-Fi (Settings → “Download an area for offline use”). You can turn off fetching missing areas while driving. Buying Pro requires a connection to Google Play.
+Nee. Opnemen, gebeurtenissen, de parkeermodus en bordherkenning werken zonder simkaart en zonder netwerk. Internet heb je maar één keer nodig, om via wifi de kaart met limieten en flitspalen te downloaden (Instellingen → „Gebied downloaden voor offline gebruik”). Het ophalen van ontbrekende gebieden tijdens het rijden kun je uitzetten. Voor de aankoop van Pro is verbinding met Google Play nodig.
+
+= How do I prepare an old phone?
+Hoe maak ik een oude telefoon klaar?
+
+= Reset it to factory settings, install only Orbiroad and keep it connected to a car charger. In summer, don't leave the phone behind the windscreen in the sun while parked. Old batteries tolerate heat poorly, and if the battery is swollen, don't use the phone. A charger of at least 2 A and a U3 / V30 memory card, if the phone has a slot, work best.
+Zet hem terug naar de fabrieksinstellingen, installeer alleen Orbiroad en houd hem aangesloten op een autolader. Laat de telefoon in de zomer niet in de zon achter de voorruit liggen als je geparkeerd staat. Oude batterijen kunnen slecht tegen warmte, en met een opgezwollen batterij moet je de telefoon niet gebruiken. Het beste werken een lader van minstens 2 A en, als de telefoon een sleuf heeft, een U3 / V30-geheugenkaart.
+
+= I bought Pro on another phone
+Ik heb Pro op een andere telefoon gekocht
+
+= Sign in to Google Play with the same Google account and open the app. The purchase is restored automatically.
+Meld je bij Google Play aan met hetzelfde Google-account en open de app. De aankoop wordt automatisch hersteld.
+
+= Orbiroad Viewer on your computer
+Orbiroad Viewer op je computer
+
+= I can see the route on the map but there is no picture
+Ik zie de route op de kaart, maar geen beeld
+
+= The computer does not have the H.265 (HEVC) codec and its graphics card cannot decode that format. The program then shows the reason and the solutions where the video would be. <a>More about H.265 recordings</a>
+De computer heeft geen H.265-codec (HEVC) en de grafische kaart kan dat formaat niet decoderen. Het programma toont dan op de plek van de video de oorzaak en de oplossingen. <a>Meer over H.265-opnamen</a>
+
+= The program does not see my phone
+Het programma ziet mijn telefoon niet
+
+= Connect the phone with a cable, unlock it, open the USB notification and choose file transfer. If the phone asks for access to its data, allow it. If that does not help, unplug the cable and plug it in again. Some cables only charge, so try another one too.
+Sluit de telefoon aan met een kabel, ontgrendel hem, open de usb-melding en kies bestandsoverdracht. Vraagt de telefoon om toegang tot de gegevens, sta dat dan toe. Helpt dat niet, trek de kabel dan los en sluit hem opnieuw aan. Sommige kabels laden alleen op, dus probeer ook een andere.
+
+= Where are the recordings copied to my computer?
+Waar staan de naar mijn computer gekopieerde opnamen?
+
+= In the <code>Videos\Orbiroad</code> folder, unless you choose another one under “Save in” in the copy window.
+In de map <code>Videos\Orbiroad</code>, tenzij je in het kopieervenster bij „Opslaan in” een andere kiest.
+
+= Windows warns me about the installer
+Windows waarschuwt me voor het installatieprogramma
+
+= The installer does not have a digital signature yet. The <a>program page</a> explains what to do.
+Het installatieprogramma heeft nog geen digitale handtekening. Op de <a>programmapagina</a> staat wat je kunt doen.
+
+= I see the route but not the map
+Ik zie de route, maar geen kaart
+
+= The map background needs the internet. Check your connection and the “Show the map background from the internet” option in the program settings.
+De kaartachtergrond heeft internet nodig. Controleer je verbinding en de optie „Kaartachtergrond van internet tonen” in de programma-instellingen.
+
+= E-mail: <a>grzegorz.ginalski@o2.pl</a>
+E-mail: <a>grzegorz.ginalski@o2.pl</a>
+
+= When reporting a problem, include your phone model, Android version and app version (Settings → About; long-press the version to copy it). Please do not send recordings showing other people unless they are needed.
+Vermeld bij een probleem het telefoonmodel, de Android-versie en de app-versie (Instellingen → Over; houd de versie lang ingedrukt om die te kopiëren). Stuur geen opnamen waarop andere mensen te zien zijn, tenzij dat echt nodig is.
+
+= Developer
+Ontwikkelaar
+
+= Spiscom – Grzegorz Ginalski<br> Malinówka, Poland
+Spiscom – Grzegorz Ginalski<br> Malinówka, Polen
+

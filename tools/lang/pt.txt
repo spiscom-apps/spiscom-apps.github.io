@@ -1,0 +1,513 @@
+= Spiscom – apps that respect your privacy
+Spiscom – aplicativos que respeitam sua privacidade
+
+= Spiscom makes Orbiroad, a dashcam app for Android, and Orbiroad Viewer, a Windows program for its recordings. No ads and no tracking.
+A Spiscom cria o Orbiroad, uma câmera veicular para Android, e o Orbiroad Viewer, um programa Windows para as gravações. Sem anúncios e sem rastreamento.
+
+= Main
+Menu principal
+
+= <a>Apps</a> <a>Contact</a>
+<a>Aplicativos</a> <a>Contato</a>
+
+= Apps that respect your privacy
+Aplicativos que respeitam sua privacidade
+
+= No ads, no tracking and, wherever possible, no internet needed. Your data stays on your device.
+Sem anúncios, sem rastreamento e, sempre que possível, sem precisar de internet. Seus dados ficam no seu dispositivo.
+
+= Turns an old Android phone into a dashcam: records in a loop, protects events and shows speed limits.
+Transforma um celular Android antigo em câmera veicular: grava em loop, protege eventos e mostra os limites de velocidade.
+
+= <a>About the app</a><a>Google Play</a><a>Support</a><a>Privacy</a>
+<a>Sobre o app</a><a>Google Play</a><a>Ajuda</a><a>Privacidade</a>
+
+= A free Windows program for Orbiroad recordings. It copies them from your phone, shows trips on a map and plays the video from the place you click.
+Um programa gratuito para Windows com as gravações do Orbiroad. Ele copia os arquivos do celular, mostra as viagens no mapa e reproduz o vídeo a partir do lugar em que você clica.
+
+= <a>About the program</a><a>Download for Windows</a><a>Support</a>
+<a>Sobre o programa</a><a>Baixar para Windows</a><a>Ajuda</a>
+
+= Contact
+Contato
+
+= Email: <a>grzegorz.ginalski@o2.pl</a>
+E-mail: <a>grzegorz.ginalski@o2.pl</a>
+
+= Developer: Grzegorz Ginalski (Spiscom), Malinówka, Poland
+Desenvolvedor: Grzegorz Ginalski (Spiscom), Malinówka, Polônia
+
+= © 2026 Spiscom. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
+© 2026 Spiscom. Dados do mapa © <a>colaboradores do OpenStreetMap</a> (ODbL), blocos do mapa: OpenFreeMap, © OpenMapTiles.
+
+= Orbiroad – dashcam app for Android
+Orbiroad – câmera veicular para Android
+
+= Orbiroad turns an old Android phone into a dashcam: loop recording, events, parking mode, speed limits. No ads, and your recordings are never uploaded.
+O Orbiroad transforma um celular Android antigo em câmera veicular: gravação em loop, eventos, modo estacionamento, limites de velocidade. Sem anúncios, e suas gravações nunca são enviadas pela internet.
+
+= Orbiroad screen while driving: speed, speed limit and saving an event
+Tela do Orbiroad ao dirigir: velocidade, limite e salvamento de um evento
+
+= Play preview
+Reproduzir a prévia
+
+= Pause preview
+Pausar a prévia
+
+= Orbiroad video
+Vídeo do Orbiroad
+
+= Video still: a trip on the map and the recording from the clicked place
+Imagem do vídeo: uma viagem no mapa e a gravação do lugar clicado
+
+= The “Save event” button and its on-screen confirmation
+O botão “Salvar evento” e a confirmação na tela
+
+= A 90 km/h limit and a speed camera warning 300 metres ahead
+Limite de 90 km/h e alerta de radar a 300 metros
+
+= Orbiroad Viewer: recordings from a place, a map with the route, and the video
+Orbiroad Viewer: gravações de um lugar, um mapa com o trajeto e o vídeo
+
+= Footer
+Rodapé
+
+= <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
+<a>App</a> <a>Programa para PC</a> <a>Ajuda</a> <a>Privacidade</a> <a>Regras</a>
+
+= Turn your old phone into a dashcam
+Transforme seu celular antigo em câmera veicular
+
+= Orbiroad records the road in a loop, protects the moments that matter and shows speed limits. No ads, no account, and your recordings are never uploaded.
+O Orbiroad grava a estrada em loop, protege os momentos importantes e mostra os limites de velocidade. Sem anúncios, sem conta, e suas gravações nunca são enviadas pela internet.
+
+= <a>Get it on Google Play</a> <a>Watch the video</a>
+<a>Baixar no Google Play</a> <a>Ver o vídeo</a>
+
+= Android 7.0 or newer. 13 languages. Records without internet or a SIM card.
+Android 7.0 ou mais recente. 13 idiomas. Grava sem internet e sem chip.
+
+= From recording to a place on the map
+Da gravação ao lugar no mapa
+
+= The phone records, the computer copies the files, and you click a place to see what happened there.
+O celular grava, o computador copia os arquivos e você clica em um lugar para ver o que aconteceu ali.
+
+= <span><svg/>Play video</span>
+<span><svg/>Reproduzir vídeo</span>
+
+= <span>43 seconds, with music. The phone screen, installation and cable are re-created.</span> <span><a>Watch on YouTube</a></span>
+<span>43 segundos, com música, em inglês. A tela do celular, a instalação e o cabo foram recriados.</span> <span><a>Ver no YouTube</a></span>
+
+= Up and running in three steps
+Pronto em três passos
+
+= Mount the phone
+Fixe o celular
+
+= Fix it to the windscreen where it does not block your view, and connect it to a car charger.
+Coloque-o no para-brisa onde não atrapalhe a visão e ligue-o a um carregador veicular.
+
+= Just drive
+É só dirigir
+
+= Choose to start “When power is connected”, and recording starts and stops by itself.
+Escolha iniciar “Ao conectar a energia”, e a gravação começa e para sozinha.
+
+= Find the recording
+Encontre a gravação
+
+= On the phone’s timeline or on your computer: by date, by event or by place on the map.
+Na linha do tempo do celular ou no computador: por data, por evento ou por lugar no mapa.
+
+= Keeps an eye on what matters
+De olho no que importa
+
+= Important moments are kept
+Os momentos importantes ficam guardados
+
+= The phone detects impacts by itself. You can also save an event with a button, a widget or a volume key. Footage from before and after is not overwritten.
+O celular detecta impactos sozinho. Você também pode salvar um evento com um botão, um widget ou uma tecla de volume. As imagens de antes e depois não são sobrescritas.
+
+= Speed limits and speed cameras
+Limites de velocidade e radares
+
+= Limits from signs read by the camera and from OpenStreetMap, offline too once you download your area. Speed camera warnings switch off automatically in countries where they are banned.
+Limites das placas lidas pela câmera e do OpenStreetMap, também offline depois de baixar a sua área. Os alertas de radar se desativam sozinhos nos países em que são proibidos.
+
+= Loop recording
+Gravação em loop
+
+= Records in the background, even with the screen off or navigation running. When space runs low, the oldest files are deleted.
+Grava em segundo plano, mesmo com a tela desligada ou a navegação em uso. Quando o espaço fica curto, os arquivos mais antigos são apagados.
+
+= Parking mode
+Modo estacionamento
+
+= While parked, the phone keeps watch and records when it detects an impact or movement in view.
+Com o carro estacionado, o celular fica de guarda e grava quando detecta um impacto ou movimento na imagem.
+
+= Driving screen
+Tela de direção
+
+= Speed, speed limit, G-force and 0–100 timing. Units, km/h or mph, follow the country you are in.
+Velocidade, limite, força G e cronometragem de 0–100. As unidades, km/h ou mph, seguem o país em que você está.
+
+= Footage with data
+Gravações com dados
+
+= Every file carries the date, speed and GPS position. A SHA-256 checksum lets you check that the file has not been changed.
+Cada arquivo traz a data, a velocidade e a posição GPS. A soma SHA-256 permite conferir que o arquivo não foi alterado.
+
+= Live view
+Ao vivo
+
+= See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
+Veja a câmera do celular em um navegador, na rede de casa ou por VPN, protegida por senha.
+
+= Looks after an old phone
+Cuida de um celular antigo
+
+= Watches battery and temperature. If the phone overheats, it lowers quality or pauses, then resumes by itself.
+Vigia a bateria e a temperatura. Se o celular esquentar demais, o app reduz a qualidade ou faz uma pausa e depois continua sozinho.
+
+= See your trips on your computer
+Veja suas viagens no computador
+
+= Orbiroad Viewer is a free Windows program. It copies recordings from your phone, shows your trips on a map and plays the video from any place you click.
+O Orbiroad Viewer é um programa gratuito para Windows. Ele copia as gravações do celular, mostra suas viagens no mapa e reproduz o vídeo de qualquer lugar em que você clicar.
+
+= <a><svg/>Download for Windows</a> <a>More about it</a>
+<a><svg/>Baixar para Windows</a> <a>Saiba mais</a>
+
+= Version <b>0.7.0</b>
+Versão <b>0.7.0</b>
+
+= Windows 10 and 11 (64-bit)
+Windows 10 e 11 (64 bits)
+
+= Downloads: <b></b>
+Downloads: <b></b>
+
+= Free and Orbiroad Pro
+Grátis e Orbiroad Pro
+
+= Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.
+O Pro é uma compra única no Google Play, sem assinatura. É grátis nos primeiros 7 dias após a instalação.
+
+= Free
+Grátis
+
+= Loop length
+Duração do loop
+
+= short
+curta
+
+= 15 minutes to 8 hours, or all free space
+de 15 minutos a 8 horas, ou todo o espaço livre
+
+= Resolution
+Resolução
+
+= up to 1080p
+até 1080p
+
+= also 1440p and 4K, if the phone supports them
+também 1440p e 4K, se o celular for compatível
+
+= Image quality
+Qualidade da imagem
+
+= low and standard
+baixa e padrão
+
+= also high
+também alta
+
+= All other features
+Todos os outros recursos
+
+= yes
+sim
+
+= Speed limits, signs and speed cameras shown by the app are for information only. Road signs and traffic law always take precedence.
+Limites, placas e radares mostrados pelo app são apenas informativos. A sinalização e as leis de trânsito sempre têm prioridade.
+
+= Your recordings stay with you
+Suas gravações ficam com você
+
+= We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
+Não temos servidores, contas nem análise de uso. Pela internet só passam as consultas do mapa da sua área, que você pode desativar, e a compra do Pro, feita pelo Google Play. <a>Leia a política de privacidade</a>
+
+= The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
+O app está disponível em português, inglês, polonês, alemão, francês, espanhol, italiano, ucraniano, russo, tcheco, eslovaco, turco e holandês.
+
+= Orbiroad is made by <strong>Spiscom</strong> in Poland. <a>Contact us</a>
+O Orbiroad é feito pela <strong>Spiscom</strong> na Polônia. <a>Fale conosco</a>
+
+= <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Política de privacidade</a> <a>Regras de uso</a> <a>Ajuda e contato</a>
+
+= © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
+© 2026 <a>Spiscom</a>. Dados do mapa © <a>colaboradores do OpenStreetMap</a> (ODbL), blocos do mapa: OpenFreeMap, © OpenMapTiles.
+
+= Google Play and YouTube are trademarks of Google LLC. Windows is a trademark of Microsoft Corporation.
+Google Play e YouTube são marcas da Google LLC. Windows é uma marca da Microsoft Corporation.
+
+= Orbiroad Viewer – your trips and recordings on a PC
+Orbiroad Viewer – suas viagens e gravações no PC
+
+= A free Windows program for Orbiroad recordings: copies them from your phone, shows trips on a map and plays the video from the place you click.
+Um programa gratuito para Windows com as gravações do Orbiroad: copia os arquivos do celular, mostra as viagens no mapa e reproduz o vídeo a partir do lugar em que você clica.
+
+= Program window: recordings from the chosen place, a map with the route and the road video
+Janela do programa: gravações do lugar escolhido, um mapa com o trajeto e o vídeo da estrada
+
+= Two recordings from the same place: by day and at night
+Duas gravações do mesmo lugar: de dia e à noite
+
+= Copy window: all new recordings, the last few days, or events only
+Janela de cópia: todas as gravações novas, os últimos dias ou só os eventos
+
+= Click a place and see what was recorded there
+Clique em um lugar e veja o que foi gravado ali
+
+= Orbiroad Viewer is a free Windows program for Orbiroad users. It collects recordings from your phone and shows them on a map.
+O Orbiroad Viewer é um programa gratuito para Windows feito para quem usa o Orbiroad. Ele reúne as gravações do celular e as mostra no mapa.
+
+= <a><svg/>Download for Windows</a> <a>Watch the video</a>
+<a><svg/>Baixar para Windows</a> <a>Ver o vídeo</a>
+
+= Getting started
+Como começar
+
+= Install the program
+Instale o programa
+
+= Run the downloaded file. You do not need an administrator account, and the program uses your computer’s language if it is one of the 13 available.
+Abra o arquivo baixado. Você não precisa de uma conta de administrador, e o programa usa o idioma do seu computador se ele for um dos 13 disponíveis.
+
+= Connect the phone
+Conecte o celular
+
+= Use a USB cable, unlock the phone and choose file transfer in the USB notification.
+Use um cabo USB, desbloqueie o celular e escolha a transferência de arquivos na notificação USB.
+
+= Copy and watch
+Copie e assista
+
+= Click “Copy from phone”. Your trips appear on the map and the recordings are kept on your disk.
+Clique em “Copiar do telefone”. Suas viagens aparecem no mapa e as gravações ficam no seu disco.
+
+= See it in action
+Veja como funciona
+
+= Every recording from one place
+Todas as gravações de um lugar
+
+= Do you drive there every day? The program finds every pass through the point you click and shows a frame from that moment, with the date and speed.
+Você passa por ali todo dia? O programa encontra cada passagem pelo ponto em que você clica e mostra uma imagem daquele momento, com data e velocidade.
+
+= Copying without hunting for files
+Copiar sem procurar arquivos
+
+= The program finds the recordings on your phone and skips the ones you already have. Copy everything new, the last few days, or events only.
+O programa encontra as gravações no celular e pula as que você já tem. Copie tudo o que é novo, os últimos dias ou só os eventos.
+
+= Trips on a map
+Viagens no mapa
+
+= Your trips with dates, distance and speed. Show only those with events, or only the days you choose.
+Suas viagens com data, distância e velocidade. Mostre só as que têm eventos ou só os dias que você escolher.
+
+= Video and position together
+Vídeo e posição juntos
+
+= While the video plays you see the car’s position, speed, speed limit and G-force at that moment.
+Enquanto o vídeo toca, você vê a posição do carro, a velocidade, o limite e a força G naquele momento.
+
+= Save just what you need
+Salve só o que precisa
+
+= A single frame, a clip with no loss of quality, or a GPX route. By default a clip does not contain route data.
+Uma imagem, um trecho sem perda de qualidade ou o trajeto em GPX. Por padrão, o trecho não contém dados do trajeto.
+
+= Tidy up your phone and computer
+Ordem no celular e no computador
+
+= Delete copied recordings from the phone once the program has checked the copies. Copy those on your computer to another drive or move them to the Recycle Bin.
+Exclua do celular as gravações copiadas depois que o programa conferir as cópias. As do computador podem ser copiadas para outro disco ou movidas para a Lixeira.
+
+= If Windows shows a warning
+Se o Windows mostrar um aviso
+
+= The installer does not have a digital signature yet, so Windows may say “Windows protected your PC”. If the file came from this page, click <strong>More info</strong>, then <strong>Run anyway</strong>.
+O instalador ainda não tem assinatura digital, por isso o Windows pode mostrar “O Windows protegeu o computador”. Se o arquivo veio desta página, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.
+
+= If Smart App Control is on, Windows blocks the program with no option to continue. Do not turn it off just for us; wait for the signed version.
+Se o Controle de Aplicativos Inteligentes (Smart App Control) estiver ativado, o Windows bloqueia o programa sem opção de continuar. Não o desative só por nossa causa: espere a versão assinada.
+
+= Check that the file is genuine
+Confira se o arquivo é autêntico
+
+= SHA-256 checksum of the installer, version <span>0.7.0</span>:
+Soma SHA-256 do instalador, versão <span>0.7.0</span>:
+
+= In PowerShell, compare it with the result of <code>Get-FileHash .\OrbiroadViewer-setup.exe</code>.
+No PowerShell, compare com o resultado de <code>Get-FileHash .\OrbiroadViewer-setup.exe</code>.
+
+= Requirements
+Requisitos
+
+= Windows 11, or Windows 10 version 1809 or newer, 64-bit
+Windows 11, ou Windows 10 versão 1809 ou mais recente, de 64 bits
+
+= about 160 MB for the program, plus space for recordings
+cerca de 160 MB para o programa, mais espaço para as gravações
+
+= the free Microsoft Edge WebView2 component to show the map; Windows 11 already includes it
+o componente gratuito Microsoft Edge WebView2 para mostrar o mapa; o Windows 11 já o inclui
+
+= to see H.265 recordings: a graphics card that decodes this format, or the HEVC extension in Windows (<a>explained below</a>)
+para ver gravações H.265: uma placa de vídeo que decodifique esse formato ou a extensão HEVC no Windows (<a>explicação abaixo</a>)
+
+= recordings made with the Orbiroad app
+gravações feitas com o app Orbiroad
+
+= Video from H.265 (HEVC) recordings
+Vídeo das gravações H.265 (HEVC)
+
+= Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
+Os celulares mais novos costumam gravar em H.265. O Orbiroad Viewer reproduz essas gravações com o codec do Windows ou, quando ele não existe, diretamente com a placa de vídeo. Na maioria dos computadores dos últimos anos não é preciso instalar nada. Se o computador não tiver nem o codec nem uma placa adequada, o programa avisa e mostra o que fazer:
+
+= watch the recording in the free <a>VLC</a> player; the program opens it there with one button
+assista à gravação no player gratuito <a>VLC</a>; o programa a abre lá com um botão
+
+= or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265
+ou configure o celular para gravar em H.264, que o Windows reproduz sem extensões: <strong>Vídeo → Codec → H.264 / AVC</strong>; os arquivos ficam maiores e as gravações existentes continuam em H.265
+
+= or install <a>HEVC Video Extensions</a> from the Microsoft Store; it has a small one-time price, paid to Microsoft
+ou instale as <a>HEVC Video Extensions</a> da Microsoft Store; elas têm um pequeno preço único, pago à Microsoft
+
+= Even without the picture you can see trips on the map, search for a place, save clips and routes, and copy from the phone.
+Mesmo sem imagem, você pode ver as viagens no mapa, procurar um lugar, salvar trechos e trajetos e copiar do celular.
+
+= Privacy and rules
+Privacidade e regras
+
+= The program does not send your recordings or routes anywhere. It only downloads the map background, and that server can see which area you are viewing. You can turn this off in the settings. <a>Details in the privacy policy</a>
+O programa não envia suas gravações nem seus trajetos para lugar nenhum. Ele só baixa o fundo do mapa, e esse servidor vê qual área você está olhando. Você pode desativar isso nas configurações. <a>Detalhes na política de privacidade</a>
+
+= The route, speed and limits are for information only and may be inaccurate. Recordings may be subject to data protection law, so use them lawfully.
+O trajeto, a velocidade e os limites são apenas informativos e podem ser imprecisos. As gravações podem estar sujeitas à lei de proteção de dados, então use-as de forma legal.
+
+= Licences of the components used are in the program folder and in the “About” window. <a>Help with the program</a>
+As licenças dos componentes usados estão na pasta do programa e na janela “Sobre”. <a>Ajuda com o programa</a>
+
+= Support – Orbiroad
+Ajuda – Orbiroad
+
+= Answers about the Orbiroad app and Orbiroad Viewer, and how to contact the developer.
+Respostas sobre o app Orbiroad e o Orbiroad Viewer, e como falar com o desenvolvedor.
+
+= Support
+Ajuda
+
+= Frequently asked questions
+Perguntas frequentes
+
+= Recording stops after a while
+A gravação para depois de um tempo
+
+= Some manufacturers (Samsung, Xiaomi, Huawei) aggressively put apps to sleep. In Android settings, turn off battery optimisation for Orbiroad (Apps → Orbiroad → Battery → Unrestricted). On Xiaomi phones, also enable autostart.
+Alguns fabricantes (Samsung, Xiaomi, Huawei) suspendem os apps de forma agressiva. Nas configurações do Android, desative a otimização de bateria para o Orbiroad (Apps → Orbiroad → Bateria → Sem restrições). Em celulares Xiaomi, ative também o início automático.
+
+= Recording does not start on its own when power is connected
+A gravação não começa sozinha ao conectar a energia
+
+= Android does not allow starting the camera from the background. Orbiroad works around this with the “Display over other apps” permission, which you need to grant in settings.
+O Android não permite iniciar a câmera em segundo plano. O Orbiroad contorna isso com a permissão “Sobrepor a outros apps”, que você precisa conceder nas configurações.
+
+= Where are my recordings?
+Onde estão minhas gravações?
+
+= In the app's recordings browser. The files are in your chosen storage location: phone storage, SD card or a selected folder. “Save to gallery” puts a copy in <code>Movies/Orbiroad</code>.
+Na lista de gravações do app. Os arquivos ficam no local escolhido: memória do celular, cartão SD ou uma pasta selecionada. “Salvar na galeria” coloca uma cópia em <code>Movies/Orbiroad</code>.
+
+= Why is the speed limit wrong or missing?
+Por que o limite está errado ou não aparece?
+
+= The sign may have been hidden, dirty or poorly lit, and OpenStreetMap data can be incomplete. The app is for information only, so the road sign always takes precedence. You can add missing limits to <a>OpenStreetMap</a>.
+A placa podia estar encoberta, suja ou mal iluminada, e os dados do OpenStreetMap podem estar incompletos. O app é apenas informativo, então a placa sempre tem prioridade. Você pode adicionar limites que faltam no <a>OpenStreetMap</a>.
+
+= I don't see speed camera warnings
+Não vejo alertas de radar
+
+= In automatic mode, warnings are turned off in countries where they are prohibited or restricted: Germany, France, Switzerland, Cyprus and North Macedonia.
+No modo automático, os alertas ficam desativados nos países em que são proibidos ou restritos: Alemanha, França, Suíça, Chipre e Macedônia do Norte.
+
+= Do I need a SIM card or internet?
+Preciso de chip ou internet?
+
+= No. Recording, incidents, parking mode and sign recognition work without a SIM card or network. You need internet only once, to download the speed limit and speed camera map over Wi-Fi (Settings → “Download an area for offline use”). You can turn off fetching missing areas while driving. Buying Pro requires a connection to Google Play.
+Não. A gravação, os eventos, o modo estacionamento e a leitura de placas funcionam sem chip e sem rede. Você só precisa de internet uma vez, para baixar por Wi-Fi o mapa de limites e radares (Configurações → “Baixar uma área para uso offline”). Você pode desativar o download de áreas que faltam enquanto dirige. A compra do Pro exige conexão com o Google Play.
+
+= How do I prepare an old phone?
+Como preparo um celular antigo?
+
+= Reset it to factory settings, install only Orbiroad and keep it connected to a car charger. In summer, don't leave the phone behind the windscreen in the sun while parked. Old batteries tolerate heat poorly, and if the battery is swollen, don't use the phone. A charger of at least 2 A and a U3 / V30 memory card, if the phone has a slot, work best.
+Restaure as configurações de fábrica, instale só o Orbiroad e mantenha-o ligado a um carregador veicular. No verão, não deixe o celular atrás do para-brisa no sol com o carro estacionado. Baterias velhas toleram mal o calor e, se a bateria estiver estufada, não use o celular. O ideal é um carregador de pelo menos 2 A e, se o celular tiver entrada, um cartão de memória U3 / V30.
+
+= I bought Pro on another phone
+Comprei o Pro em outro celular
+
+= Sign in to Google Play with the same Google account and open the app. The purchase is restored automatically.
+Entre no Google Play com a mesma conta Google e abra o app. A compra é restaurada automaticamente.
+
+= Orbiroad Viewer on your computer
+Orbiroad Viewer no computador
+
+= I can see the route on the map but there is no picture
+Vejo o trajeto no mapa, mas não a imagem
+
+= The computer does not have the H.265 (HEVC) codec and its graphics card cannot decode that format. The program then shows the reason and the solutions where the video would be. <a>More about H.265 recordings</a>
+O computador não tem o codec H.265 (HEVC) e a placa de vídeo não consegue decodificar esse formato. O programa então mostra o motivo e as soluções no lugar do vídeo. <a>Mais sobre gravações H.265</a>
+
+= The program does not see my phone
+O programa não encontra meu celular
+
+= Connect the phone with a cable, unlock it, open the USB notification and choose file transfer. If the phone asks for access to its data, allow it. If that does not help, unplug the cable and plug it in again. Some cables only charge, so try another one too.
+Conecte o celular com um cabo, desbloqueie-o, abra a notificação USB e escolha a transferência de arquivos. Se o celular pedir acesso aos dados, permita. Se não adiantar, desconecte o cabo e conecte de novo. Alguns cabos só carregam, então experimente outro também.
+
+= Where are the recordings copied to my computer?
+Onde estão as gravações copiadas para o computador?
+
+= In the <code>Videos\Orbiroad</code> folder, unless you choose another one under “Save in” in the copy window.
+Na pasta <code>Videos\Orbiroad</code>, a menos que você escolha outra em “Salvar em” na janela de cópia.
+
+= Windows warns me about the installer
+O Windows me alerta sobre o instalador
+
+= The installer does not have a digital signature yet. The <a>program page</a> explains what to do.
+O instalador ainda não tem assinatura digital. A <a>página do programa</a> explica o que fazer.
+
+= I see the route but not the map
+Vejo o trajeto, mas não o mapa
+
+= The map background needs the internet. Check your connection and the “Show the map background from the internet” option in the program settings.
+O fundo do mapa precisa de internet. Verifique a conexão e a opção “Mostrar o fundo do mapa da internet” nas configurações do programa.
+
+= E-mail: <a>grzegorz.ginalski@o2.pl</a>
+E-mail: <a>grzegorz.ginalski@o2.pl</a>
+
+= When reporting a problem, include your phone model, Android version and app version (Settings → About; long-press the version to copy it). Please do not send recordings showing other people unless they are needed.
+Ao relatar um problema, informe o modelo do celular, a versão do Android e a do app (Configurações → Sobre; mantenha a versão pressionada para copiá-la). Não envie gravações em que apareçam outras pessoas, a menos que sejam necessárias.
+
+= Developer
+Desenvolvedor
+
+= Spiscom – Grzegorz Ginalski<br> Malinówka, Poland
+Spiscom – Grzegorz Ginalski<br> Malinówka, Polônia
+

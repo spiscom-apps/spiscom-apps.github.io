@@ -8,7 +8,7 @@ const $$ = s => document.querySelectorAll(s);
 
 // Film: nic nie jest pobierane z YouTube, dopóki ktoś nie kliknie „odtwórz”.
 for (const film of $$('[data-film]')) {
-  const id = YOUTUBE[lang];
+  const id = YOUTUBE[lang] || YOUTUBE.en;
   const link = document.querySelector('[data-youtube-link]');
   if (id && link) { link.href = `https://www.youtube.com/watch?v=${id}`; link.closest('[hidden]')?.removeAttribute('hidden'); }
   film.querySelector('.play').addEventListener('click', () => {

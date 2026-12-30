@@ -1,0 +1,513 @@
+= Spiscom – apps that respect your privacy
+Spiscom – приложения, которые уважают вашу приватность
+
+= Spiscom makes Orbiroad, a dashcam app for Android, and Orbiroad Viewer, a Windows program for its recordings. No ads and no tracking.
+Spiscom создаёт Orbiroad, видеорегистратор для Android, и Orbiroad Viewer, программу для Windows для просмотра записей. Без рекламы и слежки.
+
+= Main
+Главное меню
+
+= <a>Apps</a> <a>Contact</a>
+<a>Приложения</a> <a>Контакты</a>
+
+= Apps that respect your privacy
+Приложения, которые уважают вашу приватность
+
+= No ads, no tracking and, wherever possible, no internet needed. Your data stays on your device.
+Без рекламы, без слежки и, где это возможно, без интернета. Ваши данные остаются на вашем устройстве.
+
+= Turns an old Android phone into a dashcam: records in a loop, protects events and shows speed limits.
+Превращает старый Android-телефон в видеорегистратор: пишет по кругу, защищает события и показывает ограничения скорости.
+
+= <a>About the app</a><a>Google Play</a><a>Support</a><a>Privacy</a>
+<a>О приложении</a><a>Google Play</a><a>Помощь</a><a>Конфиденциальность</a>
+
+= A free Windows program for Orbiroad recordings. It copies them from your phone, shows trips on a map and plays the video from the place you click.
+Бесплатная программа для Windows для записей Orbiroad. Копирует их с телефона, показывает поездки на карте и воспроизводит видео с того места, на которое вы нажали.
+
+= <a>About the program</a><a>Download for Windows</a><a>Support</a>
+<a>О программе</a><a>Скачать для Windows</a><a>Помощь</a>
+
+= Contact
+Контакты
+
+= Email: <a>grzegorz.ginalski@o2.pl</a>
+Эл. почта: <a>grzegorz.ginalski@o2.pl</a>
+
+= Developer: Grzegorz Ginalski (Spiscom), Malinówka, Poland
+Разработчик: Grzegorz Ginalski (Spiscom), Malinówka, Польша
+
+= © 2026 Spiscom. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
+© 2026 Spiscom. Данные карты © <a>участники OpenStreetMap</a> (ODbL), фрагменты карты: OpenFreeMap, © OpenMapTiles.
+
+= Orbiroad – dashcam app for Android
+Orbiroad – видеорегистратор для Android
+
+= Orbiroad turns an old Android phone into a dashcam: loop recording, events, parking mode, speed limits. No ads, and your recordings are never uploaded.
+Orbiroad превращает старый Android-телефон в видеорегистратор: циклическая запись, события, парковочный режим, ограничения скорости. Без рекламы, и ваши записи никуда не отправляются.
+
+= Orbiroad screen while driving: speed, speed limit and saving an event
+Экран Orbiroad во время движения: скорость, ограничение и сохранение события
+
+= Play preview
+Воспроизвести превью
+
+= Pause preview
+Приостановить превью
+
+= Orbiroad video
+Видео об Orbiroad
+
+= Video still: a trip on the map and the recording from the clicked place
+Кадр из видео: поездка на карте и запись из выбранного места
+
+= The “Save event” button and its on-screen confirmation
+Кнопка «Сохранить событие» и её подтверждение на экране
+
+= A 90 km/h limit and a speed camera warning 300 metres ahead
+Ограничение 90 км/ч и предупреждение о камере через 300 метров
+
+= Orbiroad Viewer: recordings from a place, a map with the route, and the video
+Orbiroad Viewer: записи из одного места, карта с маршрутом и видео
+
+= Footer
+Нижнее меню
+
+= <a>App</a> <a>PC program</a> <a>Support</a> <a>Privacy</a> <a>Terms</a>
+<a>Приложение</a> <a>Программа для ПК</a> <a>Помощь</a> <a>Приватность</a> <a>Правила</a>
+
+= Turn your old phone into a dashcam
+Превратите старый телефон в видеорегистратор
+
+= Orbiroad records the road in a loop, protects the moments that matter and shows speed limits. No ads, no account, and your recordings are never uploaded.
+Orbiroad записывает дорогу по кругу, защищает важные моменты и показывает ограничения скорости. Без рекламы, без аккаунта, и ваши записи никуда не отправляются.
+
+= <a>Get it on Google Play</a> <a>Watch the video</a>
+<a>Скачать в Google Play</a> <a>Смотреть видео</a>
+
+= Android 7.0 or newer. 13 languages. Records without internet or a SIM card.
+Android 7.0 или новее. 13 языков. Записывает без интернета и без SIM-карты.
+
+= From recording to a place on the map
+От записи к месту на карте
+
+= The phone records, the computer copies the files, and you click a place to see what happened there.
+Телефон записывает, компьютер копирует файлы, а вы нажимаете на место и видите, что там произошло.
+
+= <span><svg/>Play video</span>
+<span><svg/>Воспроизвести видео</span>
+
+= <span>43 seconds, with music. The phone screen, installation and cable are re-created.</span> <span><a>Watch on YouTube</a></span>
+<span>43 секунды, с музыкой, на английском. Экран телефона, установка и кабель воссозданы.</span> <span><a>Смотреть на YouTube</a></span>
+
+= Up and running in three steps
+Три шага – и в путь
+
+= Mount the phone
+Закрепите телефон
+
+= Fix it to the windscreen where it does not block your view, and connect it to a car charger.
+Установите его на лобовое стекло так, чтобы он не закрывал обзор, и подключите к автомобильной зарядке.
+
+= Just drive
+Просто поезжайте
+
+= Choose to start “When power is connected”, and recording starts and stops by itself.
+Выберите запуск «После подключения питания» – запись будет начинаться и останавливаться сама.
+
+= Find the recording
+Найдите запись
+
+= On the phone’s timeline or on your computer: by date, by event or by place on the map.
+На шкале времени в телефоне или на компьютере: по дате, по событию или по месту на карте.
+
+= Keeps an eye on what matters
+Следит за важным
+
+= Important moments are kept
+Важные моменты сохраняются
+
+= The phone detects impacts by itself. You can also save an event with a button, a widget or a volume key. Footage from before and after is not overwritten.
+Телефон сам определяет удар. Событие можно сохранить и кнопкой, виджетом или клавишей громкости. Запись до и после него не перезаписывается.
+
+= Speed limits and speed cameras
+Ограничения скорости и камеры
+
+= Limits from signs read by the camera and from OpenStreetMap, offline too once you download your area. Speed camera warnings switch off automatically in countries where they are banned.
+Ограничения со знаков, которые читает камера, и из OpenStreetMap, а после загрузки вашего района – и без сети. Предупреждения о камерах сами отключаются в странах, где они запрещены.
+
+= Loop recording
+Циклическая запись
+
+= Records in the background, even with the screen off or navigation running. When space runs low, the oldest files are deleted.
+Записывает в фоне, даже при выключенном экране или включённой навигации. Когда место заканчивается, удаляются самые старые файлы.
+
+= Parking mode
+Парковочный режим
+
+= While parked, the phone keeps watch and records when it detects an impact or movement in view.
+На стоянке телефон следит за обстановкой и начинает запись при ударе или движении в кадре.
+
+= Driving screen
+Экран для вождения
+
+= Speed, speed limit, G-force and 0–100 timing. Units, km/h or mph, follow the country you are in.
+Скорость, ограничение, перегрузка G и замер 0–100. Единицы, км/ч или мили/ч, зависят от страны, в которой вы находитесь.
+
+= Footage with data
+Записи с данными
+
+= Every file carries the date, speed and GPS position. A SHA-256 checksum lets you check that the file has not been changed.
+В каждом файле есть дата, скорость и координаты GPS. Контрольная сумма SHA-256 позволяет проверить, что файл не изменялся.
+
+= Live view
+Прямой эфир
+
+= See the phone’s camera in a browser on your home network or over a VPN, protected by a password.
+Смотрите камеру телефона в браузере, в домашней сети или через VPN, под защитой пароля.
+
+= Looks after an old phone
+Бережёт старый телефон
+
+= Watches battery and temperature. If the phone overheats, it lowers quality or pauses, then resumes by itself.
+Следит за батареей и температурой. Если телефон перегревается, снижает качество или делает паузу, а затем продолжает сам.
+
+= See your trips on your computer
+Смотрите поездки на компьютере
+
+= Orbiroad Viewer is a free Windows program. It copies recordings from your phone, shows your trips on a map and plays the video from any place you click.
+Orbiroad Viewer – бесплатная программа для Windows. Она копирует записи с телефона, показывает ваши поездки на карте и воспроизводит видео из любого места, на которое вы нажмёте.
+
+= <a><svg/>Download for Windows</a> <a>More about it</a>
+<a><svg/>Скачать для Windows</a> <a>Подробнее</a>
+
+= Version <b>0.7.0</b>
+Версия <b>0.7.0</b>
+
+= Windows 10 and 11 (64-bit)
+Windows 10 и 11 (64-разрядные)
+
+= Downloads: <b></b>
+Скачиваний: <b></b>
+
+= Free and Orbiroad Pro
+Бесплатная версия и Orbiroad Pro
+
+= Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.
+Pro – это разовая покупка в Google Play, без подписки. Первые 7 дней после установки – бесплатно.
+
+= Free
+Бесплатно
+
+= Loop length
+Длина цикла
+
+= short
+короткая
+
+= 15 minutes to 8 hours, or all free space
+от 15 минут до 8 часов или всё свободное место
+
+= Resolution
+Разрешение
+
+= up to 1080p
+до 1080p
+
+= also 1440p and 4K, if the phone supports them
+также 1440p и 4K, если телефон их поддерживает
+
+= Image quality
+Качество изображения
+
+= low and standard
+низкое и стандартное
+
+= also high
+также высокое
+
+= All other features
+Все остальные функции
+
+= yes
+да
+
+= Speed limits, signs and speed cameras shown by the app are for information only. Road signs and traffic law always take precedence.
+Ограничения, знаки и камеры в приложении показаны только для информации. Дорожные знаки и правила движения всегда важнее.
+
+= Your recordings stay with you
+Ваши записи остаются у вас
+
+= We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a>Read the privacy policy</a>
+У нас нет серверов, аккаунтов и аналитики. Через интернет передаются только запросы карты вашего района, которые можно отключить, и покупка Pro через Google Play. <a>Прочитайте политику конфиденциальности</a>
+
+= The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.
+Приложение доступно на русском, английском, польском, немецком, французском, испанском, итальянском, украинском, португальском, чешском, словацком, турецком и нидерландском языках.
+
+= Orbiroad is made by <strong>Spiscom</strong> in Poland. <a>Contact us</a>
+Orbiroad создаёт <strong>Spiscom</strong> в Польше. <a>Свяжитесь с нами</a>
+
+= <a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Privacy policy</a> <a>Terms of use</a> <a>Support and contact</a>
+<a>Orbiroad</a> <a>Orbiroad Viewer</a> <a>Политика конфиденциальности</a> <a>Правила использования</a> <a>Помощь и контакты</a>
+
+= © 2026 <a>Spiscom</a>. Map data © <a>OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.
+© 2026 <a>Spiscom</a>. Данные карты © <a>участники OpenStreetMap</a> (ODbL), фрагменты карты: OpenFreeMap, © OpenMapTiles.
+
+= Google Play and YouTube are trademarks of Google LLC. Windows is a trademark of Microsoft Corporation.
+Google Play и YouTube – товарные знаки Google LLC. Windows – товарный знак Microsoft Corporation.
+
+= Orbiroad Viewer – your trips and recordings on a PC
+Orbiroad Viewer – ваши поездки и записи на компьютере
+
+= A free Windows program for Orbiroad recordings: copies them from your phone, shows trips on a map and plays the video from the place you click.
+Бесплатная программа для Windows для записей Orbiroad: копирует их с телефона, показывает поездки на карте и воспроизводит видео с того места, на которое вы нажали.
+
+= Program window: recordings from the chosen place, a map with the route and the road video
+Окно программы: записи из выбранного места, карта с маршрутом и видео дороги
+
+= Two recordings from the same place: by day and at night
+Две записи из одного места: днём и ночью
+
+= Copy window: all new recordings, the last few days, or events only
+Окно копирования: все новые записи, последние дни или только события
+
+= Click a place and see what was recorded there
+Нажмите на место и посмотрите, что там записалось
+
+= Orbiroad Viewer is a free Windows program for Orbiroad users. It collects recordings from your phone and shows them on a map.
+Orbiroad Viewer – бесплатная программа для Windows для пользователей Orbiroad. Она собирает записи с телефона и показывает их на карте.
+
+= <a><svg/>Download for Windows</a> <a>Watch the video</a>
+<a><svg/>Скачать для Windows</a> <a>Смотреть видео</a>
+
+= Getting started
+С чего начать
+
+= Install the program
+Установите программу
+
+= Run the downloaded file. You do not need an administrator account, and the program uses your computer’s language if it is one of the 13 available.
+Запустите скачанный файл. Учётная запись администратора не нужна, а программа использует язык вашего компьютера, если он есть среди 13 доступных.
+
+= Connect the phone
+Подключите телефон
+
+= Use a USB cable, unlock the phone and choose file transfer in the USB notification.
+Возьмите USB-кабель, разблокируйте телефон и выберите передачу файлов в уведомлении USB.
+
+= Copy and watch
+Скопируйте и смотрите
+
+= Click “Copy from phone”. Your trips appear on the map and the recordings are kept on your disk.
+Нажмите «Скопировать с телефона». Поездки появятся на карте, а записи останутся на вашем диске.
+
+= See it in action
+Посмотрите, как это работает
+
+= Every recording from one place
+Все записи из одного места
+
+= Do you drive there every day? The program finds every pass through the point you click and shows a frame from that moment, with the date and speed.
+Ездите там каждый день? Программа найдёт каждый проезд через точку, на которую вы нажали, и покажет кадр этого момента с датой и скоростью.
+
+= Copying without hunting for files
+Копирование без поиска файлов
+
+= The program finds the recordings on your phone and skips the ones you already have. Copy everything new, the last few days, or events only.
+Программа находит записи на телефоне и пропускает те, что у вас уже есть. Копируйте всё новое, последние дни или только события.
+
+= Trips on a map
+Поездки на карте
+
+= Your trips with dates, distance and speed. Show only those with events, or only the days you choose.
+Ваши поездки с датой, расстоянием и скоростью. Показывайте только поездки с событиями или только выбранные дни.
+
+= Video and position together
+Видео и положение вместе
+
+= While the video plays you see the car’s position, speed, speed limit and G-force at that moment.
+Во время воспроизведения вы видите положение машины, скорость, ограничение и перегрузку G в этот момент.
+
+= Save just what you need
+Сохраняйте только нужное
+
+= A single frame, a clip with no loss of quality, or a GPX route. By default a clip does not contain route data.
+Один кадр, фрагмент без потери качества или маршрут GPX. По умолчанию фрагмент не содержит данных о маршруте.
+
+= Tidy up your phone and computer
+Порядок на телефоне и компьютере
+
+= Delete copied recordings from the phone once the program has checked the copies. Copy those on your computer to another drive or move them to the Recycle Bin.
+Удаляйте скопированные записи с телефона после того, как программа проверит копии. Записи на компьютере можно скопировать на другой диск или переместить в Корзину.
+
+= If Windows shows a warning
+Если Windows показывает предупреждение
+
+= The installer does not have a digital signature yet, so Windows may say “Windows protected your PC”. If the file came from this page, click <strong>More info</strong>, then <strong>Run anyway</strong>.
+У установщика пока нет цифровой подписи, поэтому Windows может сообщить «Система Windows защитила ваш компьютер». Если файл скачан с этой страницы, нажмите <strong>Подробнее</strong>, затем <strong>Выполнить в любом случае</strong>.
+
+= If Smart App Control is on, Windows blocks the program with no option to continue. Do not turn it off just for us; wait for the signed version.
+Если включено интеллектуальное управление приложениями (Smart App Control), Windows блокирует программу без возможности продолжить. Не отключайте его только ради нас – дождитесь подписанной версии.
+
+= Check that the file is genuine
+Проверьте, что файл подлинный
+
+= SHA-256 checksum of the installer, version <span>0.7.0</span>:
+Контрольная сумма SHA-256 установщика, версия <span>0.7.0</span>:
+
+= In PowerShell, compare it with the result of <code>Get-FileHash .\OrbiroadViewer-setup.exe</code>.
+В PowerShell сравните её с результатом команды <code>Get-FileHash .\OrbiroadViewer-setup.exe</code>.
+
+= Requirements
+Требования
+
+= Windows 11, or Windows 10 version 1809 or newer, 64-bit
+Windows 11 или Windows 10 версии 1809 и новее, 64-разрядная
+
+= about 160 MB for the program, plus space for recordings
+около 160 МБ для программы и место для записей
+
+= the free Microsoft Edge WebView2 component to show the map; Windows 11 already includes it
+бесплатный компонент Microsoft Edge WebView2 для показа карты; в Windows 11 он уже есть
+
+= to see H.265 recordings: a graphics card that decodes this format, or the HEVC extension in Windows (<a>explained below</a>)
+для записей H.265: видеокарта, которая декодирует этот формат, или расширение HEVC в Windows (<a>пояснение ниже</a>)
+
+= recordings made with the Orbiroad app
+записи, сделанные приложением Orbiroad
+
+= Video from H.265 (HEVC) recordings
+Видео из записей H.265 (HEVC)
+
+= Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:
+Новые телефоны обычно записывают в H.265. Orbiroad Viewer воспроизводит такие записи кодеком Windows, а если его нет – прямо видеокартой. На большинстве компьютеров последних лет ничего устанавливать не нужно. Если нет ни кодека, ни подходящей видеокарты, программа сообщит об этом и покажет, что делать:
+
+= watch the recording in the free <a>VLC</a> player; the program opens it there with one button
+посмотрите запись в бесплатном плеере <a>VLC</a>; программа откроет её там одной кнопкой
+
+= or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265
+или настройте телефон на запись в H.264, который Windows воспроизводит без расширений: <strong>Видео → Кодек → H.264 / AVC</strong>; файлы станут больше, а существующие записи останутся в H.265
+
+= or install <a>HEVC Video Extensions</a> from the Microsoft Store; it has a small one-time price, paid to Microsoft
+или установите <a>HEVC Video Extensions</a> из Microsoft Store; у расширения небольшая разовая цена, которую вы платите Microsoft
+
+= Even without the picture you can see trips on the map, search for a place, save clips and routes, and copy from the phone.
+Даже без изображения можно смотреть поездки на карте, искать место, сохранять фрагменты и маршруты и копировать с телефона.
+
+= Privacy and rules
+Конфиденциальность и правила
+
+= The program does not send your recordings or routes anywhere. It only downloads the map background, and that server can see which area you are viewing. You can turn this off in the settings. <a>Details in the privacy policy</a>
+Программа никуда не отправляет ваши записи и маршруты. Она только загружает подложку карты, и её сервер видит, какой район вы просматриваете. Это можно отключить в настройках. <a>Подробности в политике конфиденциальности</a>
+
+= The route, speed and limits are for information only and may be inaccurate. Recordings may be subject to data protection law, so use them lawfully.
+Маршрут, скорость и ограничения показаны только для информации и могут быть неточными. На записи может распространяться закон о защите персональных данных, поэтому используйте их законно.
+
+= Licences of the components used are in the program folder and in the “About” window. <a>Help with the program</a>
+Лицензии использованных компонентов находятся в папке программы и в окне «О программе». <a>Помощь по программе</a>
+
+= Support – Orbiroad
+Помощь – Orbiroad
+
+= Answers about the Orbiroad app and Orbiroad Viewer, and how to contact the developer.
+Ответы о приложении Orbiroad и программе Orbiroad Viewer и контакты разработчика.
+
+= Support
+Помощь
+
+= Frequently asked questions
+Частые вопросы
+
+= Recording stops after a while
+Запись через некоторое время останавливается
+
+= Some manufacturers (Samsung, Xiaomi, Huawei) aggressively put apps to sleep. In Android settings, turn off battery optimisation for Orbiroad (Apps → Orbiroad → Battery → Unrestricted). On Xiaomi phones, also enable autostart.
+Некоторые производители (Samsung, Xiaomi, Huawei) очень быстро усыпляют приложения. В настройках Android отключите оптимизацию батареи для Orbiroad (Приложения → Orbiroad → Батарея → Без ограничений). На телефонах Xiaomi включите ещё и автозапуск.
+
+= Recording does not start on its own when power is connected
+Запись не начинается сама при подключении питания
+
+= Android does not allow starting the camera from the background. Orbiroad works around this with the “Display over other apps” permission, which you need to grant in settings.
+Android не разрешает запускать камеру из фона. Orbiroad решает это с помощью разрешения «Поверх других приложений», которое нужно дать в настройках.
+
+= Where are my recordings?
+Где мои записи?
+
+= In the app's recordings browser. The files are in your chosen storage location: phone storage, SD card or a selected folder. “Save to gallery” puts a copy in <code>Movies/Orbiroad</code>.
+В списке записей приложения. Файлы лежат в выбранном месте: в памяти телефона, на SD-карте или в указанной папке. «Сохранить в галерею» помещает копию в <code>Movies/Orbiroad</code>.
+
+= Why is the speed limit wrong or missing?
+Почему ограничение неверное или его нет?
+
+= The sign may have been hidden, dirty or poorly lit, and OpenStreetMap data can be incomplete. The app is for information only, so the road sign always takes precedence. You can add missing limits to <a>OpenStreetMap</a>.
+Знак мог быть закрыт, загрязнён или плохо освещён, а данные OpenStreetMap могут быть неполными. Приложение служит только для информации, поэтому дорожный знак всегда важнее. Недостающие ограничения можно добавить в <a>OpenStreetMap</a>.
+
+= I don't see speed camera warnings
+Я не вижу предупреждений о камерах
+
+= In automatic mode, warnings are turned off in countries where they are prohibited or restricted: Germany, France, Switzerland, Cyprus and North Macedonia.
+В автоматическом режиме предупреждения отключены в странах, где они запрещены или ограничены: в Германии, Франции, Швейцарии, на Кипре и в Северной Македонии.
+
+= Do I need a SIM card or internet?
+Нужны ли SIM-карта или интернет?
+
+= No. Recording, incidents, parking mode and sign recognition work without a SIM card or network. You need internet only once, to download the speed limit and speed camera map over Wi-Fi (Settings → “Download an area for offline use”). You can turn off fetching missing areas while driving. Buying Pro requires a connection to Google Play.
+Нет. Запись, события, парковочный режим и распознавание знаков работают без SIM-карты и сети. Интернет нужен только один раз, чтобы загрузить по Wi-Fi карту ограничений и камер (Настройки → «Загрузить район для работы без сети»). Загрузку недостающих районов во время движения можно отключить. Для покупки Pro нужно соединение с Google Play.
+
+= How do I prepare an old phone?
+Как подготовить старый телефон?
+
+= Reset it to factory settings, install only Orbiroad and keep it connected to a car charger. In summer, don't leave the phone behind the windscreen in the sun while parked. Old batteries tolerate heat poorly, and if the battery is swollen, don't use the phone. A charger of at least 2 A and a U3 / V30 memory card, if the phone has a slot, work best.
+Сбросьте его до заводских настроек, установите только Orbiroad и держите подключённым к автомобильной зарядке. Летом не оставляйте телефон на стоянке за стеклом на солнце. Старые батареи плохо переносят жару, а со вздувшейся батареей телефоном пользоваться нельзя. Лучше всего подойдут зарядка не менее 2 А и карта памяти U3 / V30, если в телефоне есть слот.
+
+= I bought Pro on another phone
+Я покупал(а) Pro на другом телефоне
+
+= Sign in to Google Play with the same Google account and open the app. The purchase is restored automatically.
+Войдите в Google Play с тем же аккаунтом Google и откройте приложение. Покупка восстановится автоматически.
+
+= Orbiroad Viewer on your computer
+Orbiroad Viewer на компьютере
+
+= I can see the route on the map but there is no picture
+Я вижу маршрут на карте, но нет изображения
+
+= The computer does not have the H.265 (HEVC) codec and its graphics card cannot decode that format. The program then shows the reason and the solutions where the video would be. <a>More about H.265 recordings</a>
+На компьютере нет кодека H.265 (HEVC), а его видеокарта не умеет декодировать этот формат. Тогда программа показывает на месте видео причину и решения. <a>Подробнее о записях H.265</a>
+
+= The program does not see my phone
+Программа не видит мой телефон
+
+= Connect the phone with a cable, unlock it, open the USB notification and choose file transfer. If the phone asks for access to its data, allow it. If that does not help, unplug the cable and plug it in again. Some cables only charge, so try another one too.
+Подключите телефон кабелем, разблокируйте его, откройте уведомление USB и выберите передачу файлов. Если телефон запросит доступ к данным, разрешите его. Если не помогло, отключите кабель и подключите снова. Некоторые кабели только заряжают, поэтому попробуйте и другой.
+
+= Where are the recordings copied to my computer?
+Где лежат записи, скопированные на компьютер?
+
+= In the <code>Videos\Orbiroad</code> folder, unless you choose another one under “Save in” in the copy window.
+В папке <code>Videos\Orbiroad</code>, если в окне копирования в пункте «Сохранять в» вы не выбрали другую.
+
+= Windows warns me about the installer
+Windows предупреждает об установщике
+
+= The installer does not have a digital signature yet. The <a>program page</a> explains what to do.
+У установщика пока нет цифровой подписи. Что делать, объясняет <a>страница программы</a>.
+
+= I see the route but not the map
+Я вижу маршрут, но не карту
+
+= The map background needs the internet. Check your connection and the “Show the map background from the internet” option in the program settings.
+Для подложки карты нужен интернет. Проверьте соединение и параметр «Показывать подложку карты из интернета» в настройках программы.
+
+= E-mail: <a>grzegorz.ginalski@o2.pl</a>
+Эл. почта: <a>grzegorz.ginalski@o2.pl</a>
+
+= When reporting a problem, include your phone model, Android version and app version (Settings → About; long-press the version to copy it). Please do not send recordings showing other people unless they are needed.
+Сообщая о проблеме, укажите модель телефона, версию Android и версию приложения (Настройки → О приложении; чтобы скопировать версию, нажмите на неё и удерживайте). Пожалуйста, не присылайте записи, на которых видны другие люди, если в этом нет необходимости.
+
+= Developer
+Разработчик
+
+= Spiscom – Grzegorz Ginalski<br> Malinówka, Poland
+Spiscom – Grzegorz Ginalski<br> Malinówka, Польша
+
