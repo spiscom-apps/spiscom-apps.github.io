@@ -1,6 +1,6 @@
 // Ustawienia strony. Po wgraniu filmu na YouTube wystarczy wpisać tu identyfikatory
 // (część adresu po „watch?v=”). Dopóki są puste, odtwarza się film z tej strony.
-const YOUTUBE = { pl: '', en: '' };
+const YOUTUBE = { pl: '4WRJX3izx6k', en: 'Qar8EPz_Bks' };
 const REPO = 'spiscom-apps/orbiroad-viewer';
 
 const lang = document.documentElement.lang;
