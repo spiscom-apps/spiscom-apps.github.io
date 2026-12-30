@@ -3,79 +3,141 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Orbiroad – dashcam for Android · Spiscom</title>
-<meta name="description" content="Orbiroad turns an old Android phone into a dashcam. Works offline, with no ads, no account and no uploads: loop recording, incidents, parking mode, speed limit signs and OpenStreetMap data.">
-<link rel="icon" href="../assets/spiscom-mark.svg" type="image/svg+xml">
+<title>Orbiroad – dashcam app for Android</title>
+<meta name="description" content="Orbiroad turns an old Android phone into a dashcam: loop recording, events, parking mode, speed limits. No ads, and your recordings are never uploaded.">
+<meta name="theme-color" content="#0f1b2d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Orbiroad – dashcam app for Android">
+<meta property="og:description" content="Orbiroad turns an old Android phone into a dashcam: loop recording, events, parking mode, speed limits. No ads, and your recordings are never uploaded.">
+<meta property="og:image" content="https://spiscom-apps.github.io/orbiroad/media/og-en.jpg">
+<meta property="og:url" content="https://spiscom-apps.github.io/orbiroad/">
+<link rel="icon" href="media/icon.png" type="image/png">
+<link rel="canonical" href="https://spiscom-apps.github.io/orbiroad/">
+<link rel="alternate" hreflang="en" href="https://spiscom-apps.github.io/orbiroad/">
+<link rel="alternate" hreflang="pl" href="https://spiscom-apps.github.io/orbiroad/pl/">
+<link rel="preload" href="../assets/fonts/roboto-flex.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="alternate" hreflang="pl" href="pl/">
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="./"><img src="../assets/spiscom-mark.svg" alt="">Orbiroad</a>
-  <nav class="main">
+  <a class="brand" href="./"><img src="media/icon.png" alt="" width="34" height="34">Orbiroad</a>
+  <nav class="main" aria-label="Main">
     <a href="./" aria-current="page">App</a>
+    <a href="viewer/">PC program</a>
+    <a href="support/">Support</a>
     <a href="privacy/">Privacy</a>
     <a href="terms/">Terms</a>
-    <a href="support/">Support</a>
   </nav>
-  <span class="lang">EN · <a href="pl/" hreflang="pl">PL</a></span>
+  <span class="lang">EN · <a href="pl/" hreflang="pl" lang="pl" aria-label="Polski">PL</a></span>
 </div></header>
 
-<main class="wrap">
-  <section class="hero">
-    <p class="tag">Android app · 7.0 and newer</p>
-    <h1>Turn your old phone into a dashcam</h1>
-    <p class="lead">The phone sitting in your drawer can record every drive. Orbiroad can run completely offline: no ads, no account and no data sent anywhere.
-      Your recordings stay on your phone.</p>
-    <p><span class="btn todo">Google Play – link after release</span></p>
-  </section>
+<main>
+  <section class="hero"><div class="wrap split">
+    <div>
+      <h1>Turn your old phone into a dashcam</h1>
+      <p class="lead">Orbiroad records the road in a loop, protects the moments that matter and shows speed limits. No ads, no account, and your recordings are never uploaded.</p>
+      <div class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.spiscom.orbiroad">Get it on Google Play</a>
+        <a class="btn quiet" href="#film">Watch the video</a>
+      </div>
+      <p class="under">Android 7.0 or newer. 13 languages. Records without internet or a SIM card.</p>
+    </div>
+    <div class="phone">
+      <video src="media/phone-en.mp4" poster="media/phone-en.webp" width="1200" height="540" muted loop playsinline preload="metadata" aria-label="Orbiroad screen while driving: speed, speed limit and saving an event"></video>
+      <button type="button" data-play="Play preview" data-pause="Pause preview" hidden></button>
+    </div>
+  </div></section>
 
-  <div class="cards">
-    <div class="card"><h3>A second life for an old phone</h3><p>Runs on Android 7.0 and newer, including phones that are years old, with no SIM card and no internet. Use a phone you already own instead of buying a dashcam.</p></div>
-    <div class="card"><h3>Fully offline</h3><p>Recording, incidents, parking mode and sign recognition work without internet. Download the speed limit and speed camera map once over Wi-Fi and use it offline.</p></div>
-    <div class="card"><h3>No ads, no tracking</h3><p>No ads, no analytics, no account and no servers of ours. Recordings never leave your phone. The only connection is the optional OpenStreetMap download, which you can turn off.</p></div>
-  </div>
+  <section class="band" id="film"><div class="wrap">
+    <div class="head"><h2>From recording to a place on the map</h2>
+      <p>The phone records, the computer copies the files, and you click a place to see what happened there.</p></div>
+    <div class="film" data-film="media/film-en.mp4" data-title="Orbiroad video">
+      <button class="play" type="button"><img src="media/film-en.webp" alt="Video still: a trip on the map and the recording from the clicked place" width="1600" height="900" loading="lazy"><span><svg viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M5 2.8v16.4c0 .8.9 1.3 1.6.9l13-8.2c.6-.4.6-1.4 0-1.8l-13-8.2C5.9 1.5 5 2 5 2.8z"/></svg>Play video</span></button>
+      <noscript><video src="media/film-en.mp4" poster="media/film-en.webp" controls preload="none"></video></noscript>
+    </div>
+    <div class="filmnote"><span>43 seconds, with music. The phone screen, installation and cable are re-created.</span>
+      <span hidden><a data-youtube-link href="https://www.youtube.com/">Watch on YouTube</a></span></div>
+  </div></section>
 
-  <h2>How it works with an old phone</h2>
-  <ol>
-    <li>Install Orbiroad, mount the phone on the windscreen and connect it to a car charger.</li>
-    <li>In “Start recording”, choose “When power is connected”. Recording starts by itself when the socket gets power and stops when power is disconnected.</li>
-    <li>Recordings are saved in a loop and the oldest are deleted automatically. After an impact, the clip is protected from overwriting.</li>
-  </ol>
-  <p>The app watches the battery and temperature: when the phone overheats it lowers quality, and at critical temperature it pauses and then resumes recording on its own.</p>
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <div class="head"><h2>Up and running in three steps</h2></div>
+    <ol class="steps">
+      <li><h3>Mount the phone</h3><p>Fix it to the windscreen where it does not block your view, and connect it to a car charger.</p></li>
+      <li><h3>Just drive</h3><p>Choose to start “When power is connected”, and recording starts and stops by itself.</p></li>
+      <li><h3>Find the recording</h3><p>On the phone’s timeline or on your computer: by date, by event or by place on the map.</p></li>
+    </ol>
+  </div></section>
 
-  <h2>Features</h2>
+  <section class="band" style="background:var(--white)"><div class="wrap">
+    <div class="head"><h2>Keeps an eye on what matters</h2></div>
+    <div class="duo">
+      <figure><img src="media/phone-en.webp" width="1616" height="728" loading="lazy" alt="The “Save event” button and its on-screen confirmation">
+        <figcaption><h3>Important moments are kept</h3><p>The phone detects impacts by itself. You can also save an event with a button, a widget or a volume key. Footage from before and after is not overwritten.</p></figcaption></figure>
+      <figure><img src="media/camera-en.webp" width="1200" height="540" loading="lazy" alt="A 90 km/h limit and a speed camera warning 300 metres ahead">
+        <figcaption><h3>Speed limits and speed cameras</h3><p>Limits from signs read by the camera and from OpenStreetMap, offline too once you download your area. Speed camera warnings switch off automatically in countries where they are banned.</p></figcaption></figure>
+    </div>
+    <div class="features">
+      <div><h3>Loop recording</h3><p>Records in the background, even with the screen off or navigation running. When space runs low, the oldest files are deleted.</p></div>
+      <div><h3>Parking mode</h3><p>While parked, the phone keeps watch and records when it detects an impact or movement in view.</p></div>
+      <div><h3>Driving screen</h3><p>Speed, speed limit, G-force and 0–100 timing. Units, km/h or mph, follow the country you are in.</p></div>
+      <div><h3>Footage with data</h3><p>Every file carries the date, speed and GPS position. A SHA-256 checksum lets you check that the file has not been changed.</p></div>
+      <div><h3>Live view</h3><p>See the phone’s camera in a browser on your home network or over a VPN, protected by a password.</p></div>
+      <div><h3>Looks after an old phone</h3><p>Watches battery and temperature. If the phone overheats, it lowers quality or pauses, then resumes by itself.</p></div>
+    </div>
+  </div></section>
 
-  <div class="cards">
-    <div class="card"><h3>Loop recording</h3><p>720p – 4K, H.265 / H.264, 1–5 min files with no gaps, storage and age limits, recording in the background with the screen off.</p></div>
-    <div class="card"><h3>Incidents</h3><p>Impact detection, on-screen button, widget, volume keys. Footage before and after the incident is protected from overwriting.</p></div>
-    <div class="card"><h3>Parking mode</h3><p>Low-power accelerometer watch or motion detection in the frame. An impact saves a clip with pre-event buffer.</p></div>
-    <div class="card"><h3>Signs and map</h3><p>Speed limit signs read by the camera, limits and speed cameras from OpenStreetMap, offline map.</p></div>
-    <div class="card"><h3>Driving screen</h3><p>Speed, G-meter, 0–100 timing, break reminder, km/h or mph by country.</p></div>
-    <div class="card"><h3>Footage as evidence</h3><p>GPS in every file, overlay with date and speed, SRT/GPX export, SHA-256 verification.</p></div>
-  </div>
+  <section class="band night"><div class="wrap split">
+    <div>
+      <h2>See your trips on your computer</h2>
+      <p class="lead" style="margin-top:18px">Orbiroad Viewer is a free Windows program. It copies recordings from your phone, shows your trips on a map and plays the video from any place you click.</p>
+      <div class="actions">
+        <a class="btn" href="viewer/#download"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 9 10 13.5 14.5 9M3.5 17h13"/></svg>Download for Windows</a>
+        <a class="btn quiet" href="viewer/">More about it</a>
+      </div>
+      <ul class="facts">
+        <li>Version <b data-version>0.7.0</b></li>
+        <li><b data-size>50 MB</b></li>
+        <li>Windows 10 and 11 (64-bit)</li>
+        <li data-downloads hidden>Downloads: <b></b></li>
+      </ul>
+    </div>
+    <a class="window" href="viewer/"><img src="media/viewer-play-en.webp" width="1744" height="981" loading="lazy" alt="Orbiroad Viewer: recordings from a place, a map with the route, and the video"></a>
+  </div></section>
 
-  <h2>Free and Orbiroad Pro</h2>
-  <p>All features are free, including signs, map, speed cameras, parking mode and live view. A one-time Orbiroad Pro purchase, with no subscription, adds:</p>
-  <div class="table-scroll"><table>
-    <tr><th></th><th>Free</th><th>Pro</th></tr>
-    <tr><td>Loop length</td><td>10 min</td><td>15 min – 8 h or all free space</td></tr>
-    <tr><td>Resolution</td><td>up to 1080p</td><td>also 1440p and 4K</td></tr>
-    <tr><td>Quality</td><td>low, standard</td><td>also high</td></tr>
-  </table></div>
-  <p>Pro is free for the first 7 days after installation.</p>
+  <section class="band"><div class="wrap">
+    <div class="head"><h2>Free and Orbiroad Pro</h2>
+      <p>Pro is a one-time purchase on Google Play, with no subscription. It is free for the first 7 days after installation.</p></div>
+    <div class="plans table-scroll"><table>
+      <thead><tr><td></td><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Loop length</th><td>short</td><td>15 minutes to 8 hours, or all free space</td></tr>
+        <tr><th scope="row">Resolution</th><td>up to 1080p</td><td>also 1440p and 4K, if the phone supports them</td></tr>
+        <tr><th scope="row">Image quality</th><td>low and standard</td><td>also high</td></tr>
+        <tr><th scope="row">All other features</th><td>yes</td><td>yes</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box warn">Speed limits, signs and speed cameras shown by the app are for information only. Road signs and traffic law always take precedence.</div>
+  </div></section>
 
-  <div class="box warn">Speed limits, signs and speed cameras shown by the app are for information only. Road signs and traffic law always take precedence.</div>
-
-  <p>Available in 12 languages: English, Polish, German, French, Spanish, Italian, Ukrainian, Portuguese, Czech, Slovak, Turkish and Dutch.</p>
-
-  <h2>About the developer</h2>
-  <p>Orbiroad is made by <strong>Spiscom</strong>. Company details and contact: <a href="support/#contact">Support</a>.</p>
+  <section class="band" style="background:var(--white)"><div class="wrap">
+    <div class="head" style="margin-bottom:0"><h2>Your recordings stay with you</h2>
+      <p>We have no servers, accounts or analytics. The only things sent over the internet are map requests for your area, which you can turn off, and the Pro purchase handled by Google Play. <a href="privacy/">Read the privacy policy</a></p>
+      <p>The app is available in English, Polish, German, French, Spanish, Italian, Ukrainian, Russian, Portuguese, Czech, Slovak, Turkish and Dutch.</p>
+      <p>Orbiroad is made by <strong>Spiscom</strong> in Poland. <a href="support/#contact">Contact us</a></p></div>
+  </div></section>
 </main>
 
 <footer class="site"><div class="wrap">
-  © 2026 <a href="../">Spiscom</a> · <a href="privacy/">Privacy policy</a> · <a href="terms/">Terms of use</a> · <a href="support/">Support</a><br>
-  Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Google Play is a trademark of Google LLC.
+  <nav aria-label="Footer">
+    <a href="./">Orbiroad</a>
+    <a href="viewer/">Orbiroad Viewer</a>
+    <a href="privacy/">Privacy policy</a>
+    <a href="terms/">Terms of use</a>
+    <a href="support/">Support and contact</a>
+  </nav>
+  <p>© 2026 <a href="../">Spiscom</a>. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.</p>
+  <p>Google Play and YouTube are trademarks of Google LLC. Windows is a trademark of Microsoft Corporation.</p>
 </div></footer>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

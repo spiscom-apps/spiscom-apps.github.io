@@ -4,26 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy – Orbiroad</title>
-<meta name="description" content="What data the Orbiroad app processes, where it is stored and when it leaves the phone.">
-<link rel="icon" href="../../assets/spiscom-mark.svg" type="image/svg+xml">
+<meta name="description" content="What data the Orbiroad app and Orbiroad Viewer process, where it is stored and when it leaves your device.">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="icon" href="../media/icon.png" type="image/png">
+<link rel="canonical" href="https://spiscom-apps.github.io/orbiroad/privacy/">
+<link rel="alternate" hreflang="en" href="https://spiscom-apps.github.io/orbiroad/privacy/">
+<link rel="alternate" hreflang="pl" href="https://spiscom-apps.github.io/orbiroad/pl/privacy/">
+<link rel="preload" href="../../assets/fonts/roboto-flex.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/style.css">
-<link rel="alternate" hreflang="pl" href="../pl/privacy/">
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="../"><img src="../../assets/spiscom-mark.svg" alt="">Orbiroad</a>
-  <nav class="main">
+  <a class="brand" href="../"><img src="../media/icon.png" alt="" width="34" height="34">Orbiroad</a>
+  <nav class="main" aria-label="Main">
     <a href="../">App</a>
+    <a href="../viewer/">PC program</a>
+    <a href="../support/">Support</a>
     <a href="./" aria-current="page">Privacy</a>
     <a href="../terms/">Terms</a>
-    <a href="../support/">Support</a>
   </nav>
-  <span class="lang">EN · <a href="../pl/privacy/" hreflang="pl">PL</a></span>
+  <span class="lang">EN · <a href="../pl/privacy/" hreflang="pl" lang="pl" aria-label="Polski">PL</a></span>
 </div></header>
 
-<main class="wrap">
+<main class="wrap doc">
   <h1>Orbiroad privacy policy</h1>
-  <p class="meta">Version 4 · effective 17 December 2026 · applies to the Orbiroad Android app (<code>com.spiscom.orbiroad</code>)</p>
+  <p class="meta">Version 5 · effective 30 December 2026 · applies to the Orbiroad app for Android (<code>com.spiscom.orbiroad</code>), <a href="#viewer">Orbiroad Viewer</a> for Windows and <a href="#website">this website</a></p>
 
   <h2>1. Who is responsible</h2>
   <p>Orbiroad is published by <strong>Grzegorz Ginalski</strong> under the name Spiscom, Malinówka, Poland.<br>
@@ -114,13 +119,37 @@
   <p>Live view requires a password and accepts connections only from private addresses and VPN networks. A recording's SHA-256 checksum confirms that the file has not been changed since it was saved.
   Keep your phone's screen lock on, because recordings are accessible to anyone with access to the device.</p>
 
-  <h2>11. Changes</h2>
+  <h2 id="viewer">11. Orbiroad Viewer for Windows</h2>
+  <p>Orbiroad Viewer runs on your computer. It has no account, ads or analytics, and it <strong>does not send recordings, routes or any other data to Spiscom</strong>.</p>
+  <ul>
+    <li><strong>Recordings.</strong> The program reads files from the folder you choose and from a phone connected by cable. Copies are saved in the folder you select. Recordings are deleted from the phone only after you confirm and after each copy has been checked. Recordings on the computer are also deleted only after you confirm: they are moved to the Recycle Bin, and on a drive without one the program asks separately before deleting them permanently.</li>
+    <li><strong>Map background.</strong> The program downloads it from the OpenFreeMap server (<code>tiles.openfreemap.org</code>, operator based in Hungary, delivered through Cloudflare). The server receives your IP address, standard browser data and which map area you are viewing, usually the area of your trips. It does not receive your routes or recordings. You can turn this off with “Show the map background from the internet”; the program then works without the internet.</li>
+    <li><strong>Microsoft component.</strong> The map is displayed by Microsoft Edge WebView2, a Windows component covered by Microsoft’s privacy terms (<a href="https://privacy.microsoft.com/">privacy.microsoft.com</a>).</li>
+    <li><strong>Data on your computer.</strong> Settings and the map cache are kept in <code>%LOCALAPPDATA%\Orbiroad Viewer</code>. Uninstalling the program deletes this folder. Copied recordings stay on your disk.</li>
+    <li><strong>Sharing.</strong> By default a saved clip does not contain route data, but the date, speed and coordinates may be visible in the picture itself.</li>
+  </ul>
+
+  <h2 id="website">12. This website</h2>
+  <ul>
+    <li>The website uses no cookies, ads or analytics. It is hosted on GitHub Pages (GitHub, Inc., USA), which may log visitors’ IP addresses for security purposes.</li>
+    <li>You download the Orbiroad Viewer installer from GitHub. GitHub only gives us the total number of downloads. To show it, your browser asks <code>api.github.com</code>, which sees your IP address. Terms: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</li>
+    <li>If the video on this website comes from YouTube, it loads only after you click “Play video”. Google then receives your IP address and may store data in your browser. Terms: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+  </ul>
+
+  <h2>13. Changes to this policy</h2>
   <p>We will announce significant changes on this page and in the app. Each version has a number and an effective date.</p>
 </main>
 
 <footer class="site"><div class="wrap">
-  © 2026 <a href="../../">Spiscom</a> · <a href="./">Privacy policy</a> · <a href="../terms/">Terms of use</a> · <a href="../support/">Support</a><br>
-  Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).
+  <nav aria-label="Footer">
+    <a href="../">Orbiroad</a>
+    <a href="../viewer/">Orbiroad Viewer</a>
+    <a href="./">Privacy policy</a>
+    <a href="../terms/">Terms of use</a>
+    <a href="../support/">Support and contact</a>
+  </nav>
+  <p>© 2026 <a href="../../">Spiscom</a>. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.</p>
+  <p>Google Play and YouTube are trademarks of Google LLC. Windows is a trademark of Microsoft Corporation.</p>
 </div></footer>
 </body>
 </html>

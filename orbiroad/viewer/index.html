@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbiroad Viewer – your trips and recordings on a PC</title>
+<meta name="description" content="A free Windows program for Orbiroad recordings: copies them from your phone, shows trips on a map and plays the video from the place you click.">
+<meta name="theme-color" content="#0f1b2d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Orbiroad Viewer – your trips and recordings on a PC">
+<meta property="og:description" content="A free Windows program for Orbiroad recordings: copies them from your phone, shows trips on a map and plays the video from the place you click.">
+<meta property="og:image" content="https://spiscom-apps.github.io/orbiroad/media/og-en.jpg">
+<meta property="og:url" content="https://spiscom-apps.github.io/orbiroad/viewer/">
+<link rel="icon" href="../media/icon.png" type="image/png">
+<link rel="canonical" href="https://spiscom-apps.github.io/orbiroad/viewer/">
+<link rel="alternate" hreflang="en" href="https://spiscom-apps.github.io/orbiroad/viewer/">
+<link rel="alternate" hreflang="pl" href="https://spiscom-apps.github.io/orbiroad/pl/viewer/">
+<link rel="preload" href="../../assets/fonts/roboto-flex.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../"><img src="../media/icon.png" alt="" width="34" height="34">Orbiroad</a>
+  <nav class="main" aria-label="Main">
+    <a href="../">App</a>
+    <a href="./" aria-current="page">PC program</a>
+    <a href="../support/">Support</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="../terms/">Terms</a>
+  </nav>
+  <span class="lang">EN · <a href="../pl/viewer/" hreflang="pl" lang="pl" aria-label="Polski">PL</a></span>
+</div></header>
+
+<main>
+  <section class="hero page"><div class="wrap split">
+    <div>
+      <h1>Click a place and see what was recorded there</h1>
+      <p class="lead">Orbiroad Viewer is a free Windows program for Orbiroad users. It collects recordings from your phone and shows them on a map.</p>
+      <div class="actions" id="download">
+        <a class="btn" href="https://github.com/spiscom-apps/orbiroad-viewer/releases/latest/download/OrbiroadViewer-setup.exe"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 9 10 13.5 14.5 9M3.5 17h13"/></svg>Download for Windows</a>
+        <a class="btn quiet" href="#film">Watch the video</a>
+      </div>
+      <ul class="facts">
+        <li>Version <b data-version>0.7.0</b></li>
+        <li><b data-size>50 MB</b></li>
+        <li>Windows 10 and 11 (64-bit)</li>
+        <li data-downloads hidden>Downloads: <b></b></li>
+      </ul>
+    </div>
+    <div class="window"><img src="../media/viewer-play-en.webp" width="1744" height="981" alt="Program window: recordings from the chosen place, a map with the route and the road video"></div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="head"><h2>Getting started</h2></div>
+    <ol class="steps">
+      <li><h3>Install the program</h3><p>Run the downloaded file. You do not need an administrator account, and the program uses your computer’s language if it is one of the 13 available.</p></li>
+      <li><h3>Connect the phone</h3><p>Use a USB cable, unlock the phone and choose file transfer in the USB notification.</p></li>
+      <li><h3>Copy and watch</h3><p>Click “Copy from phone”. Your trips appear on the map and the recordings are kept on your disk.</p></li>
+    </ol>
+  </div></section>
+
+  <section class="band night" id="film"><div class="wrap">
+    <div class="head"><h2>See it in action</h2></div>
+    <div class="film" data-film="../media/film-en.mp4" data-title="Orbiroad video">
+      <button class="play" type="button"><img src="../media/film-en.webp" alt="Video still: a trip on the map and the recording from the clicked place" width="1600" height="900" loading="lazy"><span><svg viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M5 2.8v16.4c0 .8.9 1.3 1.6.9l13-8.2c.6-.4.6-1.4 0-1.8l-13-8.2C5.9 1.5 5 2 5 2.8z"/></svg>Play video</span></button>
+      <noscript><video src="../media/film-en.mp4" poster="../media/film-en.webp" controls preload="none"></video></noscript>
+    </div>
+    <div class="filmnote"><span>43 seconds, with music. The phone screen, installation and cable are re-created.</span>
+      <span hidden><a data-youtube-link href="https://www.youtube.com/">Watch on YouTube</a></span></div>
+  </div></section>
+
+  <section class="band" style="background:var(--white)"><div class="wrap">
+    <div class="split" style="margin-bottom:56px">
+      <div><h2>Every recording from one place</h2>
+        <p class="lead" style="margin-top:18px;color:var(--ink-soft)">Do you drive there every day? The program finds every pass through the point you click and shows a frame from that moment, with the date and speed.</p></div>
+      <div class="window"><img src="../media/viewer-place-en.webp" width="1016" height="632" loading="lazy" alt="Two recordings from the same place: by day and at night"></div>
+    </div>
+    <div class="split flip" style="margin-bottom:64px">
+      <div class="window"><img src="../media/viewer-copy-en.webp" width="884" height="617" loading="lazy" alt="Copy window: all new recordings, the last few days, or events only"></div>
+      <div><h2>Copying without hunting for files</h2>
+        <p class="lead" style="margin-top:18px;color:var(--ink-soft)">The program finds the recordings on your phone and skips the ones you already have. Copy everything new, the last few days, or events only.</p></div>
+    </div>
+    <div class="features two">
+      <div><h3>Trips on a map</h3><p>Your trips with dates, distance and speed. Show only those with events, or only the days you choose.</p></div>
+      <div><h3>Video and position together</h3><p>While the video plays you see the car’s position, speed, speed limit and G-force at that moment.</p></div>
+      <div><h3>Save just what you need</h3><p>A single frame, a clip with no loss of quality, or a GPX route. By default a clip does not contain route data.</p></div>
+      <div><h3>Tidy up your phone and computer</h3><p>Delete copied recordings from the phone once the program has checked the copies. Copy those on your computer to another drive or move them to the Recycle Bin.</p></div>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap" style="max-width:860px">
+    <h2>If Windows shows a warning</h2>
+    <p style="margin-top:18px">The installer does not have a digital signature yet, so Windows may say “Windows protected your PC”. If the file came from this page, click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+    <p>If Smart App Control is on, Windows blocks the program with no option to continue. Do not turn it off just for us; wait for the signed version.</p>
+    <div class="box"><h3>Check that the file is genuine</h3>
+      <p>SHA-256 checksum of the installer, version <span data-version>0.7.0</span>:</p>
+      <p class="sum" data-sha>fcb8a80dccd6ebaa32d7fde1b1ddf54a7810c46107537bcf065532454c2b6725</p>
+      <p>In PowerShell, compare it with the result of <code>Get-FileHash .\OrbiroadViewer-setup.exe</code>.</p></div>
+
+    <h2 style="margin-top:56px">Requirements</h2>
+    <ul style="margin-top:18px">
+      <li>Windows 11, or Windows 10 version 1809 or newer, 64-bit</li>
+      <li>about 160 MB for the program, plus space for recordings</li>
+      <li>the free Microsoft Edge WebView2 component to show the map; Windows 11 already includes it</li>
+      <li>to see H.265 recordings: a graphics card that decodes this format, or the HEVC extension in Windows (<a href="#codec">explained below</a>)</li>
+      <li>recordings made with the Orbiroad app</li>
+    </ul>
+
+    <h2 id="codec" style="margin-top:56px">Video from H.265 (HEVC) recordings</h2>
+    <p style="margin-top:18px">Newer phones usually record in H.265. Orbiroad Viewer plays these recordings with the Windows codec or, when there is none, directly with the graphics card. On most computers from recent years there is nothing to install. If the computer has neither the codec nor a suitable card, the program tells you and shows what to do:</p>
+    <ul>
+      <li>watch the recording in the free <a href="https://www.videolan.org/vlc/" rel="noopener">VLC</a> player; the program opens it there with one button</li>
+      <li>or set the phone to record in H.264, which Windows plays without extensions: <strong>Video → Codec → H.264 / AVC</strong>; the files will be larger, and existing recordings stay in H.265</li>
+      <li>or install <a href="https://apps.microsoft.com/detail/9NMZLZ57R3T7" rel="noopener">HEVC Video Extensions</a> from the Microsoft Store; it has a small one-time price, paid to Microsoft</li>
+    </ul>
+    <p>Even without the picture you can see trips on the map, search for a place, save clips and routes, and copy from the phone.</p>
+
+    <h2 style="margin-top:56px">Privacy and rules</h2>
+    <p style="margin-top:18px">The program does not send your recordings or routes anywhere. It only downloads the map background, and that server can see which area you are viewing. You can turn this off in the settings. <a href="../privacy/#viewer">Details in the privacy policy</a></p>
+    <p>The route, speed and limits are for information only and may be inaccurate. Recordings may be subject to data protection law, so use them lawfully.</p>
+    <p>Licences of the components used are in the program folder and in the “About” window. <a href="../support/#viewer">Help with the program</a></p>
+  </div></section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="../">Orbiroad</a>
+    <a href="./">Orbiroad Viewer</a>
+    <a href="../privacy/">Privacy policy</a>
+    <a href="../terms/">Terms of use</a>
+    <a href="../support/">Support and contact</a>
+  </nav>
+  <p>© 2026 <a href="../../">Spiscom</a>. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.</p>
+  <p>Google Play and YouTube are trademarks of Google LLC. Windows is a trademark of Microsoft Corporation.</p>
+</div></footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

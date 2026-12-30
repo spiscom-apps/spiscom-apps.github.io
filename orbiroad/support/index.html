@@ -4,23 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support – Orbiroad</title>
-<link rel="icon" href="../../assets/spiscom-mark.svg" type="image/svg+xml">
+<meta name="description" content="Answers about the Orbiroad app and Orbiroad Viewer, and how to contact the developer.">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="icon" href="../media/icon.png" type="image/png">
+<link rel="canonical" href="https://spiscom-apps.github.io/orbiroad/support/">
+<link rel="alternate" hreflang="en" href="https://spiscom-apps.github.io/orbiroad/support/">
+<link rel="alternate" hreflang="pl" href="https://spiscom-apps.github.io/orbiroad/pl/support/">
+<link rel="preload" href="../../assets/fonts/roboto-flex.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/style.css">
-<link rel="alternate" hreflang="pl" href="../pl/support/">
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="../"><img src="../../assets/spiscom-mark.svg" alt="">Orbiroad</a>
-  <nav class="main">
+  <a class="brand" href="../"><img src="../media/icon.png" alt="" width="34" height="34">Orbiroad</a>
+  <nav class="main" aria-label="Main">
     <a href="../">App</a>
+    <a href="../viewer/">PC program</a>
+    <a href="./" aria-current="page">Support</a>
     <a href="../privacy/">Privacy</a>
     <a href="../terms/">Terms</a>
-    <a href="./" aria-current="page">Support</a>
   </nav>
-  <span class="lang">EN · <a href="../pl/support/" hreflang="pl">PL</a></span>
+  <span class="lang">EN · <a href="../pl/support/" hreflang="pl" lang="pl" aria-label="Polski">PL</a></span>
 </div></header>
 
-<main class="wrap">
+<main class="wrap doc">
   <h1>Support</h1>
 
   <h2>Frequently asked questions</h2>
@@ -53,6 +59,22 @@
   <h3>I bought Pro on another phone</h3>
   <p>Sign in to Google Play with the same Google account and open the app. The purchase is restored automatically.</p>
 
+  <h2 id="viewer">Orbiroad Viewer on your computer</h2>
+
+  <h3>I can see the route on the map but there is no picture</h3>
+  <p>The computer does not have the H.265 (HEVC) codec and its graphics card cannot decode that format. The program then shows the reason and the solutions where the video would be. <a href="../viewer/#codec">More about H.265 recordings</a></p>
+  <h3>The program does not see my phone</h3>
+  <p>Connect the phone with a cable, unlock it, open the USB notification and choose file transfer. If the phone asks for access to its data, allow it. If that does not help, unplug the cable and plug it in again. Some cables only charge, so try another one too.</p>
+
+  <h3>Where are the recordings copied to my computer?</h3>
+  <p>In the <code>Videos\Orbiroad</code> folder, unless you choose another one under “Save in” in the copy window.</p>
+
+  <h3>Windows warns me about the installer</h3>
+  <p>The installer does not have a digital signature yet. The <a href="../viewer/">program page</a> explains what to do.</p>
+
+  <h3>I see the route but not the map</h3>
+  <p>The map background needs the internet. Check your connection and the “Show the map background from the internet” option in the program settings.</p>
+
   <h2 id="contact">Contact</h2>
   <p>E-mail: <a href="mailto:grzegorz.ginalski@o2.pl">grzegorz.ginalski@o2.pl</a></p>
   <p>When reporting a problem, include your phone model, Android version and app version (Settings → About; long-press the version to copy it). Please do not send recordings showing other people unless they are needed.</p>
@@ -63,7 +85,15 @@
 </main>
 
 <footer class="site"><div class="wrap">
-  © 2026 <a href="../../">Spiscom</a> · <a href="../privacy/">Privacy policy</a> · <a href="../terms/">Terms of use</a> · <a href="./">Support</a>
+  <nav aria-label="Footer">
+    <a href="../">Orbiroad</a>
+    <a href="../viewer/">Orbiroad Viewer</a>
+    <a href="../privacy/">Privacy policy</a>
+    <a href="../terms/">Terms of use</a>
+    <a href="./">Support and contact</a>
+  </nav>
+  <p>© 2026 <a href="../../">Spiscom</a>. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), map tiles: OpenFreeMap, © OpenMapTiles.</p>
+  <p>Google Play and YouTube are trademarks of Google LLC. Windows is a trademark of Microsoft Corporation.</p>
 </div></footer>
 </body>
 </html>

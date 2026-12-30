@@ -3,78 +3,141 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Orbiroad – wideorejestrator na Androida · Spiscom</title>
-<meta name="description" content="Orbiroad zamienia stary telefon z Androidem w kamerę samochodową. Działa offline, bez reklam, bez konta i bez przesyłania nagrań: pętla, zdarzenia, tryb parkingowy, odczyt znaków i mapa OpenStreetMap.">
-<link rel="icon" href="../../assets/spiscom-mark.svg" type="image/svg+xml">
+<title>Orbiroad – wideorejestrator na Androida</title>
+<meta name="description" content="Orbiroad zamienia stary telefon z Androidem w kamerę samochodową: pętla, zdarzenia, tryb parkingowy, ograniczenia prędkości. Bez reklam i bez wysyłania nagrań.">
+<meta name="theme-color" content="#0f1b2d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Orbiroad – wideorejestrator na Androida">
+<meta property="og:description" content="Orbiroad zamienia stary telefon z Androidem w kamerę samochodową: pętla, zdarzenia, tryb parkingowy, ograniczenia prędkości. Bez reklam i bez wysyłania nagrań.">
+<meta property="og:image" content="https://spiscom-apps.github.io/orbiroad/media/og-pl.jpg">
+<meta property="og:url" content="https://spiscom-apps.github.io/orbiroad/pl/">
+<link rel="icon" href="../media/icon.png" type="image/png">
+<link rel="canonical" href="https://spiscom-apps.github.io/orbiroad/pl/">
+<link rel="alternate" hreflang="en" href="https://spiscom-apps.github.io/orbiroad/">
+<link rel="alternate" hreflang="pl" href="https://spiscom-apps.github.io/orbiroad/pl/">
+<link rel="preload" href="../../assets/fonts/roboto-flex.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="./"><img src="../../assets/spiscom-mark.svg" alt="">Orbiroad</a>
-  <nav class="main">
+  <a class="brand" href="./"><img src="../media/icon.png" alt="" width="34" height="34">Orbiroad</a>
+  <nav class="main" aria-label="Główne">
     <a href="./" aria-current="page">Aplikacja</a>
+    <a href="viewer/">Program na komputer</a>
+    <a href="support/">Pomoc</a>
     <a href="privacy/">Prywatność</a>
     <a href="terms/">Zasady</a>
-    <a href="support/">Pomoc</a>
   </nav>
-  <span class="lang"><a href="../" hreflang="en">EN</a> · PL</span>
+  <span class="lang"><a href="../" hreflang="en" lang="en" aria-label="English">EN</a> · PL</span>
 </div></header>
 
-<main class="wrap">
-  <section class="hero">
-    <p class="tag">Aplikacja na Androida · od wersji 7.0</p>
-    <h1>Zamień stary telefon w kamerę samochodową</h1>
-    <p class="lead">Telefon, który leży w szufladzie, może nagrywać każdą Twoją jazdę. Orbiroad może działać całkowicie offline: bez reklam, bez konta i bez przesyłania danych.
-      Twoje nagrania zostają w telefonie.</p>
-    <p><span class="btn todo">Google Play – link po publikacji</span></p>
-  </section>
+<main>
+  <section class="hero"><div class="wrap split">
+    <div>
+      <h1>Zamień stary telefon w kamerę samochodową</h1>
+      <p class="lead">Orbiroad nagrywa drogę w pętli, zabezpiecza ważne chwile i pokazuje ograniczenia prędkości. Bez reklam, bez konta i bez wysyłania nagrań.</p>
+      <div class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.spiscom.orbiroad&amp;hl=pl">Pobierz z Google Play</a>
+        <a class="btn quiet" href="#film">Zobacz film</a>
+      </div>
+      <p class="under">Android 7.0 lub nowszy. 13 języków. Nagrywa bez internetu i bez karty SIM.</p>
+    </div>
+    <div class="phone">
+      <video src="../media/phone-pl.mp4" poster="../media/phone-pl.webp" width="1200" height="540" muted loop playsinline preload="metadata" aria-label="Ekran Orbiroad podczas jazdy: prędkość, ograniczenie i zapis zdarzenia"></video>
+      <button type="button" data-play="Odtwórz podgląd" data-pause="Zatrzymaj podgląd" hidden></button>
+    </div>
+  </div></section>
 
-  <div class="cards">
-    <div class="card"><h3>Drugie życie starego telefonu</h3><p>Działa od Androida 7.0, także na telefonach sprzed lat, bez karty SIM i bez internetu. Zamiast kupować rejestrator, wykorzystaj telefon, który już masz.</p></div>
-    <div class="card"><h3>Całkowicie offline</h3><p>Nagrywanie, zdarzenia, tryb parkingowy i odczyt znaków działają bez internetu. Mapę ograniczeń i fotoradarów pobierzesz raz przez Wi-Fi i używasz bez sieci.</p></div>
-    <div class="card"><h3>Bez reklam i śledzenia</h3><p>Bez reklam, bez analityki, bez konta i bez naszych serwerów. Nagrania nigdy nie opuszczają telefonu. Jedyne połączenie to opcjonalne pobieranie mapy OpenStreetMap, które możesz wyłączyć.</p></div>
-  </div>
+  <section class="band" id="film"><div class="wrap">
+    <div class="head"><h2>Od nagrania do miejsca na mapie</h2>
+      <p>Telefon nagrywa, komputer kopiuje pliki, a Ty klikasz miejsce i widzisz, co się tam wydarzyło.</p></div>
+    <div class="film" data-film="../media/film-pl.mp4" data-title="Film o Orbiroad">
+      <button class="play" type="button"><img src="../media/film-pl.webp" alt="Kadr z filmu: mapa przejazdu i nagranie z klikniętego miejsca" width="1600" height="900" loading="lazy"><span><svg viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M5 2.8v16.4c0 .8.9 1.3 1.6.9l13-8.2c.6-.4.6-1.4 0-1.8l-13-8.2C5.9 1.5 5 2 5 2.8z"/></svg>Odtwórz film</span></button>
+      <noscript><video src="../media/film-pl.mp4" poster="../media/film-pl.webp" controls preload="none"></video></noscript>
+    </div>
+    <div class="filmnote"><span>43 sekundy, z muzyką. Ekran telefonu, instalacja i podłączanie kabla są odtworzone.</span>
+      <span hidden><a data-youtube-link href="https://www.youtube.com/">Obejrzyj na YouTube</a></span></div>
+  </div></section>
 
-  <h2>Jak to działa ze starym telefonem</h2>
-  <ol>
-    <li>Zainstaluj Orbiroad, zamocuj telefon na szybie i podłącz go do ładowarki samochodowej.</li>
-    <li>W ustawieniu „Uruchamianie nagrywania” wybierz „Po podłączeniu zasilania”. Nagrywanie rusza samo, gdy w gniazdku pojawia się prąd, i kończy się po odłączeniu zasilania.</li>
-    <li>Nagrania zapisują się w pętli, a najstarsze są usuwane automatycznie. Po uderzeniu nagranie jest chronione przed nadpisaniem.</li>
-  </ol>
-  <p>Aplikacja pilnuje baterii i temperatury: przy przegrzaniu obniża jakość, a przy krytycznej temperaturze robi przerwę i sama wznawia nagrywanie.</p>
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <div class="head"><h2>Trzy kroki i gotowe</h2></div>
+    <ol class="steps">
+      <li><h3>Zamocuj telefon</h3><p>Przymocuj go do szyby tak, żeby nie zasłaniał drogi, i podłącz do ładowarki samochodowej.</p></li>
+      <li><h3>Po prostu jedź</h3><p>Wybierz start „Po podłączeniu zasilania”, a nagrywanie będzie ruszać i kończyć się samo.</p></li>
+      <li><h3>Znajdź nagranie</h3><p>W telefonie na osi czasu albo na komputerze: po dacie, zdarzeniu lub miejscu na mapie.</p></li>
+    </ol>
+  </div></section>
 
-  <h2>Funkcje</h2>
+  <section class="band" style="background:var(--white)"><div class="wrap">
+    <div class="head"><h2>Pilnuje tego, co ważne na drodze</h2></div>
+    <div class="duo">
+      <figure><img src="../media/phone-pl.webp" width="1616" height="728" loading="lazy" alt="Przycisk „Zapisz zdarzenie” i potwierdzenie na ekranie">
+        <figcaption><h3>Ważne chwile zostają</h3><p>Uderzenie telefon wykrywa sam. Zdarzenie zapiszesz też przyciskiem, widżetem albo klawiszem głośności. Obraz sprzed i po zdarzeniu nie zostanie nadpisany.</p></figcaption></figure>
+      <figure><img src="../media/camera-pl.webp" width="1200" height="540" loading="lazy" alt="Ograniczenie 90 km/h i ostrzeżenie o fotoradarze za 300 metrów">
+        <figcaption><h3>Ograniczenia i fotoradary</h3><p>Limity ze znaków odczytanych kamerą i z OpenStreetMap, także offline po pobraniu okolicy. Ostrzeżenia o fotoradarach wyłączają się same w krajach, w których są zabronione.</p></figcaption></figure>
+    </div>
+    <div class="features">
+      <div><h3>Nagrywanie w pętli</h3><p>Nagrywa w tle, także przy wygaszonym ekranie i włączonej nawigacji. Gdy kończy się miejsce, najstarsze pliki usuwają się same.</p></div>
+      <div><h3>Tryb parkingowy</h3><p>Na postoju telefon czuwa i nagrywa, gdy wykryje uderzenie albo ruch przed kamerą.</p></div>
+      <div><h3>Ekran jazdy</h3><p>Prędkość, ograniczenie, przeciążenia i pomiar 0–100. Jednostki, km/h lub mph, dobierają się do kraju.</p></div>
+      <div><h3>Nagranie z danymi</h3><p>W każdym pliku są data, prędkość i pozycja GPS. Suma SHA-256 pozwala sprawdzić, że plik nie był zmieniany.</p></div>
+      <div><h3>Podgląd na żywo</h3><p>Obraz z telefonu zobaczysz w przeglądarce w sieci domowej albo przez VPN, po podaniu hasła.</p></div>
+      <div><h3>Dba o stary telefon</h3><p>Pilnuje baterii i temperatury. Przy przegrzaniu obniża jakość albo robi przerwę, a potem sama wznawia nagrywanie.</p></div>
+    </div>
+  </div></section>
 
-  <div class="cards">
-    <div class="card"><h3>Nagrywanie w pętli</h3><p>720p – 4K, H.265 / H.264, pliki po 1–5 min bez przerw, limity miejsca i wieku, nagrywanie w tle przy wygaszonym ekranie.</p></div>
-    <div class="card"><h3>Zdarzenia</h3><p>Wykrywanie uderzeń, przycisk, widżet, klawisze głośności. Nagranie sprzed i po zdarzeniu jest chronione przed nadpisaniem.</p></div>
-    <div class="card"><h3>Tryb parkingowy</h3><p>Czuwanie na akcelerometrze albo wykrywanie ruchu w kadrze. Uderzenie zapisuje nagranie z buforem.</p></div>
-    <div class="card"><h3>Znaki i mapa</h3><p>Odczyt znaków ograniczenia prędkości z kamery, limity i fotoradary z OpenStreetMap, mapa offline.</p></div>
-    <div class="card"><h3>Ekran jazdy</h3><p>Prędkość, G-metr, pomiar 0–100, przypomnienie o przerwie, km/h lub mph według kraju.</p></div>
-    <div class="card"><h3>Nagrania jako dowód</h3><p>GPS w każdym pliku, nakładka z datą i prędkością, eksport SRT/GPX, sprawdzanie SHA-256.</p></div>
-  </div>
+  <section class="band night"><div class="wrap split">
+    <div>
+      <h2>Obejrzyj swoje trasy na komputerze</h2>
+      <p class="lead" style="margin-top:18px">Orbiroad Viewer to darmowy program na Windows. Kopiuje nagrania z telefonu, pokazuje trasy na mapie i film z miejsca, które klikniesz.</p>
+      <div class="actions">
+        <a class="btn" href="viewer/#download"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 9 10 13.5 14.5 9M3.5 17h13"/></svg>Pobierz na Windows</a>
+        <a class="btn quiet" href="viewer/">Więcej o programie</a>
+      </div>
+      <ul class="facts">
+        <li>Wersja <b data-version>0.7.0</b></li>
+        <li><b data-size>50 MB</b></li>
+        <li>Windows 10 i 11 (64-bit)</li>
+        <li data-downloads hidden>Liczba pobrań: <b></b></li>
+      </ul>
+    </div>
+    <a class="window" href="viewer/"><img src="../media/viewer-play-pl.webp" width="1744" height="981" loading="lazy" alt="Orbiroad Viewer: lista nagrań z miejsca, mapa z trasą i film"></a>
+  </div></section>
 
-  <h2>Wersja darmowa i Orbiroad Pro</h2>
-  <p>Za darmo działają wszystkie funkcje: znaki, mapa, fotoradary, tryb parkingowy i podgląd na żywo. Jednorazowy zakup Orbiroad Pro, bez abonamentu, dodaje:</p>
-  <div class="table-scroll"><table>
-    <tr><th></th><th>Darmowa</th><th>Pro</th></tr>
-    <tr><td>Długość pętli</td><td>10 min</td><td>15 min – 8 h albo całe wolne miejsce</td></tr>
-    <tr><td>Rozdzielczość</td><td>do 1080p</td><td>także 1440p i 4K</td></tr>
-    <tr><td>Jakość</td><td>niska, standardowa</td><td>także wysoka</td></tr>
-  </table></div>
-  <p>Przez pierwsze 7 dni po instalacji Pro działa bez opłat.</p>
+  <section class="band"><div class="wrap">
+    <div class="head"><h2>Wersja darmowa i Orbiroad Pro</h2>
+      <p>Pro to jednorazowy zakup w Google Play, bez abonamentu. Przez pierwsze 7 dni od instalacji działa bez opłat.</p></div>
+    <div class="plans table-scroll"><table>
+      <thead><tr><td></td><th scope="col">Darmowa</th><th scope="col">Pro</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Długość pętli</th><td>krótka</td><td>od 15 minut do 8 godzin albo całe wolne miejsce</td></tr>
+        <tr><th scope="row">Rozdzielczość</th><td>do 1080p</td><td>także 1440p i 4K, jeśli telefon je obsługuje</td></tr>
+        <tr><th scope="row">Jakość obrazu</th><td>niska i standardowa</td><td>także wysoka</td></tr>
+        <tr><th scope="row">Wszystkie pozostałe funkcje</th><td>tak</td><td>tak</td></tr>
+      </tbody>
+    </table></div>
+    <div class="box warn">Ograniczenia prędkości, znaki i fotoradary w aplikacji mają charakter wyłącznie informacyjny. Zawsze obowiązują znaki na drodze i przepisy ruchu drogowego.</div>
+  </div></section>
 
-  <div class="box warn">Ograniczenia prędkości, znaki i fotoradary w aplikacji mają charakter wyłącznie informacyjny. Zawsze obowiązują znaki na drodze i przepisy ruchu drogowego.</div>
-
-  <p>Aplikacja jest dostępna w 12 językach: polskim, angielskim, niemieckim, francuskim, hiszpańskim, włoskim, ukraińskim, portugalskim, czeskim, słowackim, tureckim i niderlandzkim.</p>
-
-  <h2>O wydawcy</h2>
-  <p>Orbiroad tworzy <strong>Spiscom</strong>. Dane firmy i kontakt: <a href="support/#kontakt">Pomoc i kontakt</a>.</p>
+  <section class="band" style="background:var(--white)"><div class="wrap">
+    <div class="head" style="margin-bottom:0"><h2>Twoje nagrania zostają u Ciebie</h2>
+      <p>Nie mamy serwerów, kont ani analityki. Do internetu trafiają tylko zapytania o mapę okolicy, które możesz wyłączyć, oraz obsługa zakupu Pro przez Google Play. <a href="privacy/">Przeczytaj politykę prywatności</a></p>
+      <p>Aplikacja działa po polsku, angielsku, niemiecku, francusku, hiszpańsku, włosku, ukraińsku, rosyjsku, portugalsku, czesku, słowacku, turecku i niderlandzku.</p>
+      <p>Orbiroad tworzy <strong>Spiscom</strong>, Polska. <a href="support/#kontakt">Napisz do nas</a></p></div>
+  </div></section>
 </main>
 
 <footer class="site"><div class="wrap">
-  © 2026 <a href="../../pl/">Spiscom</a> · <a href="privacy/">Polityka prywatności</a> · <a href="terms/">Zasady korzystania</a> · <a href="support/">Pomoc</a><br>
-  Dane mapy © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Google Play jest znakiem towarowym Google LLC.
+  <nav aria-label="Stopka">
+    <a href="./">Orbiroad</a>
+    <a href="viewer/">Orbiroad Viewer</a>
+    <a href="privacy/">Polityka prywatności</a>
+    <a href="terms/">Zasady korzystania</a>
+    <a href="support/">Pomoc i kontakt</a>
+  </nav>
+  <p>© 2026 <a href="../../pl/">Spiscom</a>. Dane mapy © <a href="https://www.openstreetmap.org/copyright">autorzy OpenStreetMap</a> (ODbL), podkład mapy: OpenFreeMap, © OpenMapTiles.</p>
+  <p>Google Play i YouTube są znakami towarowymi Google LLC, a Windows – Microsoft Corporation.</p>
 </div></footer>
+<script src="../../assets/site.js" defer></script>
 </body>
 </html>

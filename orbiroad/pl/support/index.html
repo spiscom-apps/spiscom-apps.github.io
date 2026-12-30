@@ -4,22 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pomoc i kontakt – Orbiroad</title>
-<link rel="icon" href="../../../assets/spiscom-mark.svg" type="image/svg+xml">
+<meta name="description" content="Odpowiedzi na pytania o aplikację Orbiroad i program Orbiroad Viewer oraz kontakt z wydawcą.">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="icon" href="../../media/icon.png" type="image/png">
+<link rel="canonical" href="https://spiscom-apps.github.io/orbiroad/pl/support/">
+<link rel="alternate" hreflang="en" href="https://spiscom-apps.github.io/orbiroad/support/">
+<link rel="alternate" hreflang="pl" href="https://spiscom-apps.github.io/orbiroad/pl/support/">
+<link rel="preload" href="../../../assets/fonts/roboto-flex.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="../"><img src="../../../assets/spiscom-mark.svg" alt="">Orbiroad</a>
-  <nav class="main">
+  <a class="brand" href="../"><img src="../../media/icon.png" alt="" width="34" height="34">Orbiroad</a>
+  <nav class="main" aria-label="Główne">
     <a href="../">Aplikacja</a>
+    <a href="../viewer/">Program na komputer</a>
+    <a href="./" aria-current="page">Pomoc</a>
     <a href="../privacy/">Prywatność</a>
     <a href="../terms/">Zasady</a>
-    <a href="./" aria-current="page">Pomoc</a>
   </nav>
-  <span class="lang"><a href="../../support/" hreflang="en">EN</a> · PL</span>
+  <span class="lang"><a href="../../support/" hreflang="en" lang="en" aria-label="English">EN</a> · PL</span>
 </div></header>
 
-<main class="wrap">
+<main class="wrap doc">
   <h1>Pomoc</h1>
 
   <h2>Najczęstsze pytania</h2>
@@ -52,6 +59,22 @@
   <h3>Kupiłem Pro na innym telefonie</h3>
   <p>Zaloguj się na tym samym koncie Google w Google Play i otwórz aplikację. Zakup zostanie odczytany automatycznie.</p>
 
+  <h2 id="viewer">Orbiroad Viewer na komputerze</h2>
+
+  <h3>Widzę trasę na mapie, ale nie ma obrazu</h3>
+  <p>Komputer nie ma kodeka H.265 (HEVC), a jego karta graficzna nie dekoduje tego formatu. Program pokazuje wtedy powód i rozwiązania w miejscu filmu. <a href="../viewer/#codec">Więcej o nagraniach H.265</a></p>
+  <h3>Program nie widzi telefonu</h3>
+  <p>Podłącz telefon kablem, odblokuj go, otwórz powiadomienie o USB i wybierz przesyłanie plików. Jeśli telefon zapyta o dostęp do danych, zezwól. Gdy to nie pomoże, odłącz kabel i podłącz go ponownie. Niektóre kable służą tylko do ładowania, więc spróbuj też innego.</p>
+
+  <h3>Gdzie są nagrania skopiowane na komputer?</h3>
+  <p>W folderze <code>Wideo\Orbiroad</code>, chyba że w oknie kopiowania wybierzesz inny w polu „Zapisz w”.</p>
+
+  <h3>Windows ostrzega przed instalacją</h3>
+  <p>Instalator nie ma jeszcze podpisu cyfrowego. Co wtedy zrobić, opisujemy na <a href="../viewer/">stronie programu</a>.</p>
+
+  <h3>Widać trasę, ale nie widać mapy</h3>
+  <p>Podkład mapy wymaga internetu. Sprawdź połączenie i opcję „Pokazuj podkład mapy z internetu” w ustawieniach programu.</p>
+
   <h2 id="kontakt">Kontakt</h2>
   <p>E-mail: <a href="mailto:grzegorz.ginalski@o2.pl">grzegorz.ginalski@o2.pl</a></p>
   <p>Przy zgłoszeniu problemu podaj model telefonu, wersję Androida i wersję aplikacji (Ustawienia → O aplikacji; długie przytrzymanie kopiuje numer wersji). Nie wysyłaj nagrań z danymi innych osób, jeśli nie są potrzebne.</p>
@@ -62,7 +85,15 @@
 </main>
 
 <footer class="site"><div class="wrap">
-  © 2026 <a href="../../../pl/">Spiscom</a> · <a href="../privacy/">Polityka prywatności</a> · <a href="../terms/">Zasady korzystania</a> · <a href="./">Pomoc</a>
+  <nav aria-label="Stopka">
+    <a href="../">Orbiroad</a>
+    <a href="../viewer/">Orbiroad Viewer</a>
+    <a href="../privacy/">Polityka prywatności</a>
+    <a href="../terms/">Zasady korzystania</a>
+    <a href="./">Pomoc i kontakt</a>
+  </nav>
+  <p>© 2026 <a href="../../../pl/">Spiscom</a>. Dane mapy © <a href="https://www.openstreetmap.org/copyright">autorzy OpenStreetMap</a> (ODbL), podkład mapy: OpenFreeMap, © OpenMapTiles.</p>
+  <p>Google Play i YouTube są znakami towarowymi Google LLC, a Windows – Microsoft Corporation.</p>
 </div></footer>
 </body>
 </html>
